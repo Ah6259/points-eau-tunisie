@@ -222,7 +222,7 @@
 221	Điều khoản sử dụng
 222	Các trang «Quyền riêng tư» và «Điều khoản sử dụng», chung cho tất cả các trang web của chúng tôi, nằm ở cuối mỗi trang.
 223	Các điểm lấy nước qua con số
-224	Các điểm lấy nước trên bản đồ ở Tunisia, theo loại và theo nguồn, được đếm từ cùng dữ liệu với bản đồ.
+224	Các điểm lấy nước trên bản đồ ở Tunisia, theo loại, theo nguồn và theo tỉnh, được đếm từ cùng dữ liệu với bản đồ.
 225	Loại điểm lấy nước
 226	Số lượng
 227	Tổng ở Tunisia
@@ -233,4 +233,32 @@
 232	OpenStreetMap (bản đồ tự do)
 233	Hiệp hội AJEM (các majel ở Djerba)
 234	Do khách truy cập báo
-235	Các điểm lấy nước qua con số: dưới bản đồ, số điểm lấy nước ở Tunisia theo loại và theo nguồn, kèm ngày của số liệu.
+235	Các điểm lấy nước qua con số: dưới bản đồ, số điểm lấy nước ở Tunisia theo loại, theo nguồn và theo tỉnh, kèm ngày của số liệu.
+236	Theo tỉnh
+237	Tỉnh
+238	Chưa phân loại
+239	Tỉnh của mỗi điểm được tính theo vị trí của nó: điểm nằm trong ranh giới chính thức của tỉnh (OpenStreetMap). Chỉ liệt kê các tỉnh có ít nhất một điểm lấy nước trên bản đồ.
+240	Ariana
+241	Ben Arous
+242	Bizerte
+243	Béja
+244	Gabès
+245	Gafsa
+246	Jendouba
+247	Kairouan
+248	Kasserine
+249	Kébili
+250	La Manouba
+251	Le Kef
+252	Mahdia
+253	Monastir
+254	Médenine
+255	Nabeul
+256	Sfax
+257	Sidi Bouzid
+258	Siliana
+259	Sousse
+260	Tataouine
+261	Tozeur
+262	Tunis
+263	Zaghouan

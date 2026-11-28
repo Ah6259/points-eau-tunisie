@@ -19,6 +19,7 @@ SABOTAGES = [
     ("coran-et-eau/index.html", 'data-t="de" lang="de" dir="ltr">… und aus', 'data-t="xx" lang="de" dir="ltr">… und aus', "traduction allemande d'un verset perdue"),
     (".github/workflows/osm.yml", '"17 2 1 1,4,7,10 *"', '"17 2 * * 1"', "robot OpenStreetMap remis chaque semaine"),
     ("index.html", "photo-type-puits.jpg", "photo-type-absente.jpg", "photo d'un type de point d'eau manquante"),
+    ("ar/index.html", '<span data-l="ar">صفاقس</span></td><td class="m">', '<span data-l="ar">صفاقس</span></td><td class="m">1', "« en chiffres » : nombre faux pour Sfax dans l'accueil arabe (somme par gouvernorat ≠ total)"),
 ]
 IGNORER = shutil.ignore_patterns("node_modules", ".git", "_icone", "__pycache__")
 

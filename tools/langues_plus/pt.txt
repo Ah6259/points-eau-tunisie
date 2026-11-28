@@ -222,7 +222,7 @@
 221	Termos de utilização
 222	As páginas «Privacidade» e «Termos de utilização», comuns a todos os nossos sites, estão no fundo de cada página.
 223	Os pontos de água em números
-224	Os pontos de água do mapa na Tunísia, por tipo e por fonte, contados a partir dos mesmos dados do mapa.
+224	Os pontos de água do mapa na Tunísia, por tipo, por fonte e por governadoria, contados a partir dos mesmos dados do mapa.
 225	Tipo de ponto de água
 226	Número
 227	Total na Tunísia
@@ -233,4 +233,32 @@
 232	OpenStreetMap (mapa livre)
 233	Associação AJEM (majels de Djerba)
 234	Assinalados pelos visitantes
-235	Os pontos de água em números: sob o mapa, o número de pontos de água na Tunísia por tipo e por fonte, com a data dos números.
+235	Os pontos de água em números: sob o mapa, o número de pontos de água na Tunísia por tipo, por fonte e por governadoria, com a data dos números.
+236	Por governadoria
+237	Governadoria
+238	Não classificado
+239	A governadoria de cada ponto é calculada pela sua posição: o ponto está dentro do limite oficial da governadoria (OpenStreetMap). Só são listadas as governadorias com pelo menos um ponto de água no mapa.
+240	Ariana
+241	Ben Arous
+242	Bizerte
+243	Béja
+244	Gabès
+245	Gafsa
+246	Jendouba
+247	Cairuão
+248	Kasserine
+249	Kébili
+250	La Manouba
+251	Le Kef
+252	Mahdia
+253	Monastir
+254	Médenine
+255	Nabeul
+256	Sfax
+257	Sidi Bouzid
+258	Siliana
+259	Sousse
+260	Tataouine
+261	Tozeur
+262	Tunes
+263	Zaghouan

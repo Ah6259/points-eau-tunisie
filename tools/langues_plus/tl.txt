@@ -222,7 +222,7 @@
 221	Mga tuntunin ng paggamit
 222	Ang mga pahinang «Privacy» at «Mga tuntunin ng paggamit», na pareho para sa lahat ng aming site, ay nasa ibaba ng bawat pahina.
 223	Ang mga mapagkukunan ng tubig sa bilang
-224	Ang mga mapagkukunan ng tubig sa mapa sa Tunisia, ayon sa uri at pinagmulan, binilang mula sa parehong datos ng mapa.
+224	Ang mga mapagkukunan ng tubig sa mapa sa Tunisia, ayon sa uri, pinagmulan at gobernorado, binilang mula sa parehong datos ng mapa.
 225	Uri ng mapagkukunan ng tubig
 226	Bilang
 227	Kabuuan sa Tunisia
@@ -233,4 +233,32 @@
 232	OpenStreetMap (malayang mapa)
 233	Samahang AJEM (mga majel ng Djerba)
 234	Iniulat ng mga bisita
-235	Ang mga mapagkukunan ng tubig sa bilang: sa ilalim ng mapa, ang bilang ng mga mapagkukunan ng tubig sa Tunisia ayon sa uri at pinagmulan, kasama ang petsa ng mga bilang.
+235	Ang mga mapagkukunan ng tubig sa bilang: sa ilalim ng mapa, ang bilang ng mga mapagkukunan ng tubig sa Tunisia ayon sa uri, pinagmulan at gobernorado, kasama ang petsa ng mga bilang.
+236	Ayon sa gobernorado
+237	Gobernorado
+238	Hindi nakauri
+239	Kinakalkula ang gobernorado ng bawat punto mula sa posisyon nito: nasa loob ng opisyal na hangganan ng gobernorado ang punto (OpenStreetMap). Ang mga gobernoradong may kahit isang mapagkukunan ng tubig sa mapa lamang ang nakalista.
+240	Ariana
+241	Ben Arous
+242	Bizerte
+243	Béja
+244	Gabès
+245	Gafsa
+246	Jendouba
+247	Kairouan
+248	Kasserine
+249	Kébili
+250	La Manouba
+251	Le Kef
+252	Mahdia
+253	Monastir
+254	Médenine
+255	Nabeul
+256	Sfax
+257	Sidi Bouzid
+258	Siliana
+259	Sousse
+260	Tataouine
+261	Tozeur
+262	Tunis
+263	Zaghouan

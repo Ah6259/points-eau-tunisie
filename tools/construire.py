@@ -8,7 +8,7 @@ L'accueil (index.html) est écrit à la main ; sa version ?v= est remplacée ici
 import json, os, re, shutil, sys
 
 ICI = os.path.dirname(os.path.abspath(__file__)); RACINE = os.path.dirname(ICI)
-VERSION = "20261128a"           # à changer à chaque modification des fichiers assets/ (le test vérifie une seule version)
+VERSION = "20261128b"           # à changer à chaque modification des fichiers assets/ (le test vérifie une seule version)
 
 
 def titre_seo(t, maxi=70):
@@ -44,6 +44,7 @@ BASE = "https://eau.clicvia.com/"
 sys.path.insert(0, ICI)
 import pages_langues as PL  # noqa: E402
 import langues_plus  # noqa: E402
+import gouvernorats  # noqa: E402  (28/11/2026 : gouvernorat d’un point d’après sa position, copie de Mosquées)
 LANGUES = PL.LANGUES            # une vraie page par langue : ar/, en/, tr/, id/, ur/, de/, es/ (tools/pages_langues.py, 12/10/2026)
 CSP = ("default-src 'self'; script-src 'self' https://gc.zgo.at https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; "
        "font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://tile.openstreetmap.org https://*.tile.openstreetmap.org https://cdnjs.cloudflare.com https://prix-eaux-tunisie.goatcounter.com; "
@@ -125,8 +126,10 @@ def page(chemin_page, meta, corps):
 # TEXTE d'une page, pas la carte (points chargés par JavaScript). On écrit donc dans l'accueil, à la construction, le nombre de
 # points de la carte en Tunisie par type et par source, et la date des chiffres. MÊMES données et MÊME filtre que la carte
 # (donnees/points_eau.js, points retirés déjà exclus par tools/points_eau.py, points « monde » exclus comme le compteur de
-# assets/points-eau.js). PAS de chiffre par gouvernorat : les données n'ont pas le gouvernorat de chaque point et le dépôt n'a
-# aucune carte de leurs limites ; on ne devine jamais un chiffre.
+# assets/points-eau.js). Par gouvernorat (28/11/2026, même méthode que le site Mosquées) : les données n'ont PAS de champ
+# gouvernorat ; il est calculé d'après la POSITION du point (tools/gouvernorats.py, copie identique de celle de Mosquées : le point
+# est dans le contour officiel du gouvernorat, tools/gouvernorats_tn.json = geoBoundaries TUN ADM1 tiré d'OpenStreetMap, ODbL) ;
+# hors de tout contour : le plus proche à moins de 3 km, sinon ligne « Non classé ». Rien n'est deviné d'après un nom de ville.
 TYPES_CHIFFRES = [("source", "Source naturelle", "عين ماء", "Natural spring"),
                   ("fontaine", "Fontaine d'eau potable", "حنفية ماء صالح للشرب", "Drinking fountain"),
                   ("robinet", "Robinet / point d'eau public", "حنفية عمومية", "Public tap / water point"),
@@ -161,9 +164,15 @@ def _date(iso):
 
 TEXTES_CHIFFRES = {
     "titre": ("Les points d'eau en chiffres", "نقاط الماء بالأرقام", "Water points in figures"),
-    "intro": ("Les points d'eau de la carte en Tunisie, par type et par source, calculés à partir des mêmes données que la carte.",
-              "نقاط الماء على الخريطة في تونس، حسب النوع وحسب المصدر، محسوبة من نفس بيانات الخريطة.",
-              "The water points on the map in Tunisia, by type and by source, counted from the same data as the map."),
+    "intro": ("Les points d'eau de la carte en Tunisie, par type, par source et par gouvernorat, calculés à partir des mêmes données que la carte.",
+              "نقاط الماء على الخريطة في تونس، حسب النوع وحسب المصدر وحسب الولاية، محسوبة من نفس بيانات الخريطة.",
+              "The water points on the map in Tunisia, by type, by source and by governorate, counted from the same data as the map."),
+    "par_gouv": ("Par gouvernorat", "حسب الولاية", "By governorate"),
+    "gouv": ("Gouvernorat", "الولاية", "Governorate"),
+    "non_classe": ("Non classé", "غير مصنّف", "Not classified"),
+    "methode": ("Le gouvernorat de chaque point est calculé d'après sa position : le point est dans le contour officiel du gouvernorat (OpenStreetMap). Seuls les gouvernorats qui ont au moins un point d'eau sur la carte sont listés.",
+                "تُحسب ولاية كل نقطة حسب موقعها: النقطة داخل الحدود الرسمية للولاية (⁨OpenStreetMap⁩). لا تُذكر إلا الولايات التي لها نقطة ماء واحدة على الأقل على الخريطة.",
+                "The governorate of each point is calculated from its position: the point is inside the official boundary of the governorate (OpenStreetMap). Only governorates with at least one water point on the map are listed."),
     "type": ("Type de point d'eau", "نوع نقطة الماء", "Type of water point"),
     "nombre": ("Nombre", "العدد", "Number"),
     "total": ("Total en Tunisie", "المجموع في تونس", "Total in Tunisia"),
@@ -184,6 +193,16 @@ def bloc_chiffres(d):
         raise SystemExit("points d'eau en chiffres : un point a un type ou une source inconnus (somme différente du total)")
     T = {k: _l(*v) for k, v in TEXTES_CHIFFRES.items()}
     lignes = "".join(f'<tr><td>{_l(fr, ar, en)}</td><td class="m">{par_type[t]}</td></tr>\n' for t, fr, ar, en in TYPES_CHIFFRES if par_type[t])
+    c = {}
+    for p in pts:                                   # chaque point compté une fois, dans le gouvernorat qui contient sa position
+        g = gouvernorats.gouvernorat(p["lat"], p["lon"])
+        c[g] = c.get(g, 0) + 1
+    noms = {iso: (fr, ar) for iso, fr, ar in gouvernorats.GOUVERNORATS}
+    par_g = sorted(((k, v) for k, v in c.items() if k), key=lambda x: (-x[1], noms[x[0]][0]))
+    lignes_g = "".join(f'<tr data-gouv="{iso}"><td>{_l(noms[iso][0], noms[iso][1], noms[iso][0])}</td><td class="m">{v}</td></tr>\n' for iso, v in par_g)
+    if c.get(None):
+        lignes_g += f'<tr data-gouv=""><td>{T["non_classe"]}</td><td class="m">{c[None]}</td></tr>\n'
+    print(f"points d'eau en chiffres : {len(par_g)} gouvernorats, non classés : {c.get(None, 0)}")
     lignes_src = "".join(f'<tr><td>{_l(fr, ar, en)}</td><td class="m">{par_src[s]}</td></tr>\n' for s, fr, ar, en in SOURCES_CHIFFRES if par_src[s])
     return (f'<!--chiffres-->\n<section class="carte pe-chiffres" id="chiffres" data-total="{n}">\n<details>\n'
             f'<summary><h2>{T["titre"]}</h2> <span class="pe-pastille">{n}</span></summary>\n'
@@ -191,6 +210,9 @@ def bloc_chiffres(d):
             f'<table class="bareme pe-chiffres-types"><thead><tr><th>{T["type"]}</th><th>{T["nombre"]}</th></tr></thead>\n<tbody>\n{lignes}'
             f'<tr class="ici"><td>{T["total"]}</td><td class="m">{n}</td></tr>\n</tbody></table>\n'
             f'<table class="bareme pe-chiffres-sources"><thead><tr><th>{T["source"]}</th><th>{T["nombre"]}</th></tr></thead>\n<tbody>\n{lignes_src}</tbody></table>\n'
+            f'<details class="pe-chiffres-gouv"><summary><span>{T["par_gouv"]}</span> <span class="pe-pastille">{len(par_g)}</span></summary>\n'
+            f'<table class="bareme pe-chiffres-gouvernorats"><thead><tr><th>{T["gouv"]}</th><th>{T["nombre"]}</th></tr></thead>\n<tbody>\n{lignes_g}</tbody></table>\n'
+            f'<p class="aide">{T["methode"]}</p>\n</details>\n'
             f'<p class="aide pe-chiffres-date">{T["date"]} {_date(d.get("maj"))} · {T["osm"]} {_date(d.get("osm_maj"))}</p>\n'
             f'<p class="aide">{T["monde"]}</p>\n'
             f'</details>\n</section>\n<!--/chiffres-->'), n

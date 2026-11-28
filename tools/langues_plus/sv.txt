@@ -222,7 +222,7 @@
 221	Användarvillkor
 222	Sidorna ”Integritet” och ”Användarvillkor”, gemensamma för alla våra webbplatser, finns längst ned på varje sida.
 223	Vattenställen i siffror
-224	Vattenställena på kartan i Tunisien, efter typ och källa, räknade från samma data som kartan.
+224	Vattenställena på kartan i Tunisien, efter typ, källa och guvernement, räknade från samma data som kartan.
 225	Typ av vattenställe
 226	Antal
 227	Totalt i Tunisien
@@ -233,4 +233,32 @@
 232	OpenStreetMap (fri karta)
 233	Föreningen AJEM (majels på Djerba)
 234	Rapporterade av besökare
-235	Vattenställen i siffror: under kartan, antalet vattenställen i Tunisien efter typ och källa, med datum för siffrorna.
+235	Vattenställen i siffror: under kartan, antalet vattenställen i Tunisien efter typ, källa och guvernement, med datum för siffrorna.
+236	Efter guvernement
+237	Guvernement
+238	Ej klassificerad
+239	Varje punkts guvernement beräknas utifrån dess läge: punkten ligger inom guvernementets officiella gräns (OpenStreetMap). Endast guvernement med minst ett vattenställe på kartan listas.
+240	Ariana
+241	Ben Arous
+242	Bizerte
+243	Béja
+244	Gabès
+245	Gafsa
+246	Jendouba
+247	Kairouan
+248	Kasserine
+249	Kébili
+250	La Manouba
+251	Le Kef
+252	Mahdia
+253	Monastir
+254	Médenine
+255	Nabeul
+256	Sfax
+257	Sidi Bouzid
+258	Siliana
+259	Sousse
+260	Tataouine
+261	Tozeur
+262	Tunis
+263	Zaghouan

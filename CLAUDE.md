@@ -139,12 +139,18 @@ Règles communes : `../../regles communes a tous les sites.md`.
   OpenStreetMap du » (`osm_maj`) ; le compteur `#pe-total` du haut est lui aussi écrit dans la page (avant : 0 sans JavaScript).
   MÊMES données et même filtre que la carte (points retirés déjà exclus par points_eau.py, points « monde » exclus). Le 28/11 : 357 points
   (43 sources, 18 fontaines, 12 robinets, 212 majels, 72 puits ; 145 OpenStreetMap, 212 AJEM).
-- **PAS de chiffre par gouvernorat** (choix du 28/11, règle « on ne devine jamais un chiffre ») : les points n'ont pas de gouvernorat dans
-  les données (OpenStreetMap : id, type, position, nom ; AJEM : Djerba seulement) et le dépôt n'a aucun fichier des limites des
-  gouvernorats. Pour l'ajouter un jour : faire écrire le gouvernorat par le robot OpenStreetMap (zone admin_level=4 de chaque point,
-  « is_in » d'Overpass) ou ajouter un fichier libre des limites + un test point-dans-polygone, avec l'accord d'Ahmed.
+- **Par gouvernorat (28/11/2026, après-midi, « fais » d'Ahmed, même méthode que le site Mosquées)** : tableau « Par gouvernorat » replié dans la
+  section (`details.pe-chiffres-gouv`, pastille = nombre de gouvernorats listés ; colonnes Gouvernorat + Nombre seulement, lisible à 390 px).
+  Les données n'ont AUCUN champ gouvernorat : il est calculé d'après la POSITION du point par `tools/gouvernorats.py` (point dans le contour
+  officiel) avec `tools/gouvernorats_tn.json` (geoBoundaries TUN ADM1, tiré d'OpenStreetMap, ODbL, simplifié à ~20 m) — COPIES IDENTIQUES de
+  celles de mosquees-tunisie (les modifier là-bas puis recopier). Hors de tout contour : le plus proche à moins de 3 km, sinon ligne « Non classé »
+  (jamais deviné d'après un nom). Seuls les gouvernorats avec au moins un point sont listés (la phrase sous le tableau le dit), triés par nombre.
+  Noms : nom officiel en lettres latines, arabe en arabe ; dans les autres langues, mêmes noms que l'accueil de Mosquées (Sefâkus, 突尼斯市…),
+  sinon le nom officiel ; 24 clés dans assets/langues.js et tools/langues_plus/. Le 28/11 : 20 gouvernorats, 0 non classé — Médenine 236 (majels
+  de Djerba), Kébili 27, Gabès 16, Tataouine 9, Sfax 8… Test test_site.mjs : gouvernorat RECALCULÉ en JS d'après la position (21 langues), somme =
+  total, tri, replié ; sabotage « nombre faux pour Sfax dans ar/ » dans test_sabotage.py. VERSION 20261128b.
 - Les chiffres suivent les données : `signalements.yml` et `osm.yml` relancent `python tools/construire.py` avant d'enregistrer
   (pages des 21 langues comprises). Textes : `TEXTES_CHIFFRES` / `TYPES_CHIFFRES` / `SOURCES_CHIFFRES` de construire.py, traduits dans
   assets/langues.js (5 langues) et tools/langues_plus/ (13 langues). « Comment fonctionne le site ? » : ligne « Les points d'eau en
-  chiffres » + FONCTIONS. Test test_site.mjs (21 langues, total = carte, sommes, dates, replié, sans NaN) vérifié par 2 sabotages (un
+  chiffres » (… par type, par source et par gouvernorat) + FONCTIONS. Test test_site.mjs (21 langues, total = carte, sommes, dates, replié, sans NaN) vérifié par 2 sabotages (un
   nombre changé dans en/index.html ; un point retiré des données sans refaire les pages). VERSION 20261128a.

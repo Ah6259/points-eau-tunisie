@@ -222,7 +222,7 @@
 221	Condiții de utilizare
 222	Paginile „Confidențialitate” și „Condiții de utilizare”, comune tuturor site-urilor noastre, se află în partea de jos a fiecărei pagini.
 223	Punctele de apă în cifre
-224	Punctele de apă de pe hartă din Tunisia, pe tipuri și pe surse, numărate din aceleași date ca harta.
+224	Punctele de apă de pe hartă din Tunisia, pe tipuri, pe surse și pe guvernorate, numărate din aceleași date ca harta.
 225	Tipul punctului de apă
 226	Număr
 227	Total în Tunisia
@@ -233,4 +233,32 @@
 232	OpenStreetMap (hartă liberă)
 233	Asociația AJEM (majelii din Djerba)
 234	Semnalate de vizitatori
-235	Punctele de apă în cifre: sub hartă, numărul punctelor de apă din Tunisia pe tipuri și pe surse, cu data cifrelor.
+235	Punctele de apă în cifre: sub hartă, numărul punctelor de apă din Tunisia pe tipuri, pe surse și pe guvernorate, cu data cifrelor.
+236	Pe guvernorate
+237	Guvernorat
+238	Neclasificat
+239	Guvernoratul fiecărui punct este calculat după poziția sa: punctul se află în interiorul limitei oficiale a guvernoratului (OpenStreetMap). Sunt enumerate doar guvernoratele cu cel puțin un punct de apă pe hartă.
+240	Ariana
+241	Ben Arous
+242	Bizerte
+243	Béja
+244	Gabès
+245	Gafsa
+246	Jendouba
+247	Kairouan
+248	Kasserine
+249	Kébili
+250	La Manouba
+251	Le Kef
+252	Mahdia
+253	Monastir
+254	Médenine
+255	Nabeul
+256	Sfax
+257	Sidi Bouzid
+258	Siliana
+259	Sousse
+260	Tataouine
+261	Tozeur
+262	Tunis
+263	Zaghouan

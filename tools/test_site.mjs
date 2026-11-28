@@ -472,6 +472,12 @@ check("robots.txt (IA refusées, sitemap), sitemap avec les pages, LICENSE", /GP
   const D = w0.EAUX_POINTS, pts = D.points.filter(p => !p.monde), n = pts.length;
   const fdate = iso => `${iso.slice(8, 10)}/${iso.slice(5, 7)}/${iso.slice(0, 4)}`;
   const nb = tr => +tr.querySelector("td.m").textContent;
+  const C = JSON.parse(lire("tools/gouvernorats_tn.json")).gouvernorats;
+  const dans = (x, y, r) => { let c = false; for (let i = 0, j = r.length - 1; i < r.length; j = i++) { const [xi, yi] = r[i], [xj, yj] = r[j];
+    if ((yi > y) !== (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) c = !c; } return c; };
+  const attenduG = {};
+  for (const p of pts) { const g = C.filter(z => z.polygones.some(q => dans(p.lon, p.lat, q[0]) && !q.slice(1).some(h => dans(p.lon, p.lat, h)))).map(z => z.iso).sort()[0] || "";
+    attenduG[g] = (attenduG[g] || 0) + 1; }
   const ko = [];
   for (const l of ["fr", ...AUTRES]) {
     const f = l === "fr" ? "index.html" : l + "/index.html", h = lire(f), d = new JSDOM(h).window.document;   // sans scripts : ce que lit Google
@@ -492,8 +498,17 @@ check("robots.txt (IA refusées, sitemap), sitemap avec les pages, LICENSE", /GP
     if (l === "fr" ? titre !== "Les points d'eau en chiffres" : (titre === "Les points d'eau en chiffres" || !titre)) ko.push(l + " titre pas dans la langue");
     if (l === "ar" && titre !== "نقاط الماء بالأرقام") ko.push("ar titre arabe");
     if (l === "en" && titre !== "Water points in figures") ko.push("en titre anglais");
+    // par gouvernorat (28/11/2026) : gouvernorat RECALCULÉ ici d'après la position (contours de tools/gouvernorats_tn.json)
+    const gv = [...sec.querySelectorAll(".pe-chiffres-gouvernorats tbody tr")], parG = Object.fromEntries(gv.map(tr => [tr.dataset.gouv, nb(tr)]));
+    const detG = sec.querySelector("details.pe-chiffres-gouv");
+    if (!detG || detG.hasAttribute("open") || +detG.querySelector("summary .pe-pastille").textContent !== gv.filter(tr => tr.dataset.gouv).length) ko.push(l + " gouvernorats : repliés + pastille");
+    if (somme(gv) !== n) ko.push(l + ` somme par gouvernorat ${somme(gv)} ≠ ${n}`);
+    if (gv.length !== Object.keys(attenduG).length || Object.keys(attenduG).some(g => parG[g] !== attenduG[g])) ko.push(l + " gouvernorats ≠ position des points");
+    if (gv.some((tr, i) => i && tr.dataset.gouv && nb(tr) > nb(gv[i - 1]))) ko.push(l + " gouvernorats pas triés");
+    if (l === "ar" && !/مدنين/.test(sec.textContent)) ko.push("ar noms arabes des gouvernorats");
+    if (l !== "ar" && !/Médenine/.test(sec.textContent)) ko.push(l + " nom du gouvernorat");
   }
-  check(`« Les points d'eau en chiffres » écrit dans l'accueil des ${AUTRES.length + 1} langues : total ${n} = points de la carte, somme des types et des sources = total, dates des données, replié avec pastille ${ko.slice(0, 5).join(" | ")}`,
+  check(`« Les points d'eau en chiffres » écrit dans l'accueil des ${AUTRES.length + 1} langues : total ${n} = points de la carte, somme des types, des sources et des gouvernorats = total, gouvernorats = position des points, dates des données, replié avec pastille ${ko.slice(0, 5).join(" | ")}`,
     n > 0 && !ko.length);
 }
 // ---- RÈGLE d'Ahmed : « la page Comment fonctionne le site doit être mise à jour chaque fois qu'on modifie le site »
@@ -513,7 +528,7 @@ check("robots.txt (IA refusées, sitemap), sitemap avec les pages, LICENSE", /GP
     ["signaler un point d'eau", /id="pe-sig-ouvrir"/.test(acc), /Signaler un point d'eau : ajoutez une source/],
     ["« C'est vrai » / « N'existe plus »", /data-ok=/.test(pe) && /data-ko=/.test(pe), /« N'existe plus » : confirmez un point d'eau/],
     ["majels de Djerba (AJEM)", /pe-credit-ajem/.test(acc), /Majels de Djerba : leur nom, leur état/],
-    ["les points d'eau en chiffres", /<!--chiffres-->/.test(acc), /Les points d'eau en chiffres : sous la carte, le nombre de points d'eau en Tunisie par type et par source/],
+    ["les points d'eau en chiffres", /<!--chiffres-->/.test(acc), /Les points d'eau en chiffres : sous la carte, le nombre de points d'eau en Tunisie par type, par source et par gouvernorat/],
     ["page Majels et puits", ex("majels-et-puits/index.html"), /Page « Majels et puits en Tunisie »/],
     ["page Le Coran et l'eau", ex("coran-et-eau/index.html"), /Page « Le Coran et l'eau »/],
     ["liens vers nos sites proches", /prix-eau\.clicvia\.com/.test(acc) && /mosquees\.clicvia\.com/.test(acc), /Nos sites proches : Prix des Eaux de Tunisie/],

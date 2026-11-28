@@ -222,7 +222,7 @@
 221	Gebruiksvoorwaarden
 222	De pagina's „Privacy” en „Gebruiksvoorwaarden”, die voor al onze sites gelden, staan onderaan elke pagina.
 223	Waterpunten in cijfers
-224	De waterpunten op de kaart in Tunesië, per soort en per bron, geteld uit dezelfde gegevens als de kaart.
+224	De waterpunten op de kaart in Tunesië, per soort, per bron en per gouvernement, geteld uit dezelfde gegevens als de kaart.
 225	Soort waterpunt
 226	Aantal
 227	Totaal in Tunesië
@@ -233,4 +233,32 @@
 232	OpenStreetMap (vrije kaart)
 233	Vereniging AJEM (majels van Djerba)
 234	Gemeld door bezoekers
-235	Waterpunten in cijfers: onder de kaart het aantal waterpunten in Tunesië per soort en per bron, met de datum van de cijfers.
+235	Waterpunten in cijfers: onder de kaart het aantal waterpunten in Tunesië per soort, per bron en per gouvernement, met de datum van de cijfers.
+236	Per gouvernement
+237	Gouvernement
+238	Niet ingedeeld
+239	Het gouvernement van elk punt wordt berekend uit zijn ligging: het punt ligt binnen de officiële grens van het gouvernement (OpenStreetMap). Alleen gouvernementen met minstens één waterpunt op de kaart worden vermeld.
+240	Ariana
+241	Ben Arous
+242	Bizerte
+243	Béja
+244	Gabès
+245	Gafsa
+246	Jendouba
+247	Kairouan
+248	Kasserine
+249	Kébili
+250	La Manouba
+251	Le Kef
+252	Mahdia
+253	Monastir
+254	Médenine
+255	Nabeul
+256	Sfax
+257	Sidi Bouzid
+258	Siliana
+259	Sousse
+260	Tataouine
+261	Tozeur
+262	Tunis
+263	Zaghouan
