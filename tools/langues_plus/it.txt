@@ -262,3 +262,5 @@
 261	Tozeur
 262	Tunisi
 263	Zaghouan
+264	Chiudi
+265	Mappa per collocare il punto d'acqua

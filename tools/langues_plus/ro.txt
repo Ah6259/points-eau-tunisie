@@ -262,3 +262,5 @@
 261	Tozeur
 262	Tunis
 263	Zaghouan
+264	Închide
+265	Hartă pentru a plasa punctul de apă

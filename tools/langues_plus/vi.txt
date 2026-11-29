@@ -262,3 +262,5 @@
 261	Tozeur
 262	Tunis
 263	Zaghouan
+264	Đóng
+265	Bản đồ để đặt điểm lấy nước

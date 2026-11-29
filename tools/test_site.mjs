@@ -573,5 +573,42 @@ check("robots.txt (IA refusées, sitemap), sitemap avec les pages, LICENSE", /GP
       || !d.querySelector('#pied a[href$="clicvia.com/conditions/"], #pied a[href$="/en/conditions/"], #pied a[href$="/ar/conditions/"]')) ko.push("video/"); }
   check(`liens « Confidentialité » / « Conditions d'utilisation » (clicvia.com, dans la langue de la page) dans le pied de chaque sorte de page ${ko.slice(0, 4).join(" ")}`, !ko.length);
 }
+// UNE PAGE = UNE SEULE LANGUE, Y COMPRIS LES TEXTES CACHÉS (règle commune § 73, 28-29/11/2026 ; défaut vu en ligne : placeholder
+// « Ex. Paris, Istanbul, Le Caire… » et aria-label « Carte des points d'eau » restés en français sur ar/) : sur TOUTES les pages construites,
+// <title> (page et dessins SVG), alt, aria-label, title, placeholder et meta (description, og, twitter) : page non arabe = aucune lettre
+// arabe (hors élément marqué lang="…" et bouton de langue ; l'ourdou s'écrit en lettres arabes : non lu) ; page arabe = aucune phrase
+// française ; et aucune page d'une autre langue ne garde le texte FRANÇAIS d'un texte caché qui a sa traduction (dictionnaires).
+{
+  const ARABE = /[؀-ۿ]/;
+  const PETITS = /^(le|la|les|des|du|de|une|un|pour|avec|sur|dans|ou|et|au|aux|vos|votre|voir|par|est|en)$/i;
+  const phraseFr = v => { const t = v.replace(/&[a-z#0-9]+;/gi, " "); if (ARABE.test(t)) return false;
+    const m = t.match(/[A-Za-zÀ-ÿ’']{2,}/g) || []; return m.length >= 3 && m.some(w => PETITS.test(w)) && /[a-zàâçéèêëîïôûù]{3}/.test(t); };
+  const dec = v => v.replace(/&#x27;|&#39;|&apos;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, "&");
+  const caches = h => { const out = [], sans = h.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, "");
+    for (const m of sans.matchAll(/<title\b([^>]*)>([^<]*)<\/title>/g)) if (!/\blang="/.test(m[1])) out.push(["title", m[2]]);
+    for (const m of sans.matchAll(/<[a-zA-Z][^<>]*>/g)) { const b = m[0];
+      if (/\slang="/.test(b) && !/^<html\b/i.test(b)) continue;
+      if (/class="[^"]*\b(?:langue-btn|lang-btn|btn-langue|langues?)\b|\shreflang=|data-autre-langue|href="[^"]*(?:(?:^|\/)ar\/|[?&]lang=)/.test(b)) continue;
+      for (const a of b.matchAll(/\s(alt|aria-label|title|placeholder)="([^"]*)"/g)) out.push([a[1], dec(a[2])]);
+      if (/^<meta\b/.test(b) && /(?:name|property)="(?:description|og:title|og:description|og:image:alt|twitter:title|twitter:description)"/.test(b)) {
+        const c = b.match(/\scontent="([^"]*)"/); if (c) out.push(["meta", dec(c[1])]); } }
+    return out; };
+  const FR = new Set(JSON.parse(lire("tools/langues_plus/_francais.json")).ui);
+  const dico = {};
+  const tradDe = l => dico[l] ??= (() => { try { const t = lire(`assets/l/${l}.js`); return JSON.parse(t.slice(t.indexOf("= ") + 2).replace(/;\s*$/, "")); } catch (e) { return {}; } })();
+  const ko = [], nonTraduits = [];
+  for (const p of PAGES) {
+    const h = lire(p), lang = (h.match(/<html[^>]*\slang="([^"]+)"/) || [])[1] || "";
+    if (lang === "ur") continue;
+    for (const [k, v0] of caches(h)) {
+      const v = v0.replace(/“[^”]*”|«[^»]*»|"[^"]*"/g, " ");
+      if (lang === "ar" ? phraseFr(v) : ARABE.test(v)) ko.push(`${p} ${k} « ${v0.slice(0, 50)} »`);
+      if (lang !== "fr" && k !== "title" && k !== "meta" && FR.has(v0.trim()) && !/@/.test(v0) && (["ar", "en"].includes(lang) || (tradDe(lang)[v0.trim()] || v0.trim()) !== v0.trim()))
+        nonTraduits.push(`${p} ${k} « ${v0.slice(0, 40)} »`);
+    }
+  }
+  check(`§ 73 : textes cachés (title, alt, aria-label, placeholder, meta) dans la langue de chaque page (${PAGES.length} pages) ${ko.slice(0, 3).join(" | ")}`, !ko.length);
+  check(`§ 73 : aucun texte caché resté en français sur une page d'une autre langue ${nonTraduits.slice(0, 3).join(" | ")}`, !nonTraduits.length);
+}
 console.log(`\n${erreurs ? erreurs + " PROBLÈME(S)" : "TOUT PASSE"} (${total} vérifications)`);
 process.exit(erreurs ? 1 : 0);

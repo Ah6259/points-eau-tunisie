@@ -4,6 +4,8 @@
    Un texte français ajouté ou modifié doit être traduit ici dans les 5 langues (tools/test_site.mjs le vérifie). */
 window.TRADUCTIONS = {
 "tr": {
+ "Fermer": "Kapat",
+ "Carte pour placer le point d'eau": "Su noktasını yerleştirmek için harita",
  "Points d'eau de Tunisie et du monde": "Tunus ve dünya su noktaları",
  "Le monde entier est sur la carte": "Tüm dünya haritada",
  "Exemples :": "Örnekler:",
@@ -270,6 +272,8 @@ window.TRADUCTIONS = {
  "Zaghouan": "Zaghouan"
 },
 "id": {
+ "Fermer": "Tutup",
+ "Carte pour placer le point d'eau": "Peta untuk menempatkan titik air",
  "Points d'eau de Tunisie et du monde": "Titik air Tunisia dan dunia",
  "Le monde entier est sur la carte": "Seluruh dunia ada di peta",
  "Exemples :": "Contoh:",
@@ -536,6 +540,8 @@ window.TRADUCTIONS = {
  "Zaghouan": "Zaghouan"
 },
 "ur": {
+ "Fermer": "بند کریں",
+ "Carte pour placer le point d'eau": "پانی کا مقام لگانے کے لیے نقشہ",
  "Points d'eau de Tunisie et du monde": "تیونس اور دنیا کے پانی کے مقامات",
  "Le monde entier est sur la carte": "پوری دنیا نقشے پر ہے",
  "Exemples :": "مثالیں:",
@@ -802,6 +808,8 @@ window.TRADUCTIONS = {
  "Zaghouan": "Zaghouan"
 },
 "de": {
+ "Fermer": "Schließen",
+ "Carte pour placer le point d'eau": "Karte zum Setzen der Wasserstelle",
  "Points d'eau de Tunisie et du monde": "Wasserstellen Tunesien & Welt",
  "Le monde entier est sur la carte": "Die ganze Welt ist auf der Karte",
  "Exemples :": "Beispiele:",
@@ -1068,6 +1076,8 @@ window.TRADUCTIONS = {
  "Zaghouan": "Zaghouan"
 },
 "es": {
+ "Fermer": "Cerrar",
+ "Carte pour placer le point d'eau": "Mapa para situar el punto de agua",
  "Points d'eau de Tunisie et du monde": "Puntos de agua de Túnez y del mundo",
  "Le monde entier est sur la carte": "El mundo entero está en el mapa",
  "Exemples :": "Ejemplos:",

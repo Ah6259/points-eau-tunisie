@@ -216,6 +216,36 @@ def filtrer_langue(racine, l, trad):
     return manque
 
 
+ATTRIBUTS = (("placeholder", "data-ph-"), ("alt", "data-alt-"), ("aria-label", "data-aria-"), ("title", "data-title-"))
+
+
+def traduire_attributs(racine, l, trad):
+    """Écrit chaque texte caché (placeholder, alt, aria-label, title) dans la langue l. Renvoie le nombre de textes sans traduction."""
+    manque = 0
+    for e in racine.tous():
+        for nom, pre in ATTRIBUTS:
+            ar = e.get(pre + "ar")
+            if ar is None:
+                continue
+            fr = e.get(pre + "fr") or e.get(nom) or ""
+            en = e.get(pre + "en") or fr
+            if l == "fr":
+                v = fr
+            elif l == "ar":
+                v = ar
+            elif l == "en":
+                v = en
+            else:
+                v = trad.get(cle(fr))
+                if not v:
+                    manque += 1
+                    v = en
+            e.poser(nom, v)
+            if l != "fr":
+                e.poser(pre + "fr", fr)          # le texte français reste la clé des traductions faites dans le navigateur (assets/page.js)
+    return manque
+
+
 def premier(racine, test):
     for e in racine.tous():
         if test(e):
@@ -268,6 +298,10 @@ def variante(page_fr, base, chemin, l, langues, trad, meta=None, indexer=True):
                 e.poser("src", src.replace("assets/langues.js", f"assets/l/{l}.js"))
             garder.append(e)
         parent.enfants = garder
+    # textes CACHÉS dans la langue de la page (règle commune § 73, 28/11/2026 : « une page = une seule langue, y compris les textes
+    # cachés ») : placeholder, alt, aria-label, title portent leur arabe et leur anglais dans data-ph-ar / data-alt-ar / data-aria-ar /
+    # data-title-ar (+ -en) ; les 18 autres langues prennent la traduction du texte français (assets/langues.js, tools/langues_plus/)
+    manque += traduire_attributs(racine, l, trad)
     # titre, description, aperçu de partage
     tete = premier(racine, lambda e: e.balise == "head")
     h1 = premier(racine, lambda e: e.balise == "h1")

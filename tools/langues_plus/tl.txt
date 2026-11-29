@@ -262,3 +262,5 @@
 261	Tozeur
 262	Tunis
 263	Zaghouan
+264	Isara
+265	Mapa para ilagay ang mapagkukunan ng tubig

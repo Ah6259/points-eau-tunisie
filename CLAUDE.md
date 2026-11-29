@@ -154,3 +154,15 @@ Règles communes : `../../regles communes a tous les sites.md`.
   assets/langues.js (5 langues) et tools/langues_plus/ (13 langues). « Comment fonctionne le site ? » : ligne « Les points d'eau en
   chiffres » (… par type, par source et par gouvernorat) + FONCTIONS. Test test_site.mjs (21 langues, total = carte, sommes, dates, replié, sans NaN) vérifié par 2 sabotages (un
   nombre changé dans en/index.html ; un point retiré des données sans refaire les pages). VERSION 20261128a.
+
+## 29/11/2026 — une page = une seule langue, y compris les textes CACHÉS (règle commune § 73, « corrige maintenant » d'Ahmed)
+- Défauts vus en ligne (controle_seo.mjs) : sur ar/, placeholder « Ex. Paris, Istanbul, Le Caire… » et aria-label « Carte des points d'eau » en
+  français ; dans les 20 autres langues aussi (placeholder, aria-label, alt restaient ceux de la page française) ; descriptions de coran-et-eau/ et
+  majels-et-puits/ (et le titre des majels) en français + anglais + arabe sur la page française.
+- `traduire_attributs()` de `tools/pages_langues.py` : tout élément qui porte `data-ph-ar` / `data-alt-ar` / `data-aria-ar` / `data-title-ar`
+  (+ `-en`) reçoit placeholder / alt / aria-label / title dans la langue de la page (arabe et anglais : ces attributs ; les 18 autres : traduction
+  du texte français par les dictionnaires, assets/langues.js + tools/langues_plus/, sinon compté « resté en anglais ») ; `data-…-fr` garde le
+  français (clé des traductions faites par assets/page.js, qui traduit aussi `data-aria-*`). **Nouveau texte caché = ses attributs data-…-ar / -en
+  + sa traduction dans les dictionnaires** (« Fermer », « Carte pour placer le point d'eau » ajoutés). Gabarits : titres et descriptions en français seul.
+- Test `§ 73` de tools/test_site.mjs (toutes les pages construites) : page non arabe sans lettre arabe dans les textes cachés (ourdou non lu),
+  page arabe sans phrase française, aucun texte caché resté en français sur une page d'une autre langue ; vérifié par sabotage. VERSION 20261129a.

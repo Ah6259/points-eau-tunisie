@@ -150,6 +150,10 @@ const MENU_SITE = [
       i.alt = T(i.dataset.altFr, i.dataset.altAr, i.dataset.altEn);
     });
     document.querySelectorAll("[data-ph-fr]").forEach(i => { i.placeholder = T(i.dataset.phFr, i.dataset.phAr, i.dataset.phEn); });
+    document.querySelectorAll("[data-aria-ar]").forEach(i => {
+      if (!i.dataset.ariaFr) i.dataset.ariaFr = i.getAttribute("aria-label") || "";
+      i.setAttribute("aria-label", T(i.dataset.ariaFr, i.dataset.ariaAr, i.dataset.ariaEn));
+    });
     document.querySelectorAll("option[data-fr]").forEach(o => { o.textContent = T(o.dataset.fr, o.dataset.ar, o.dataset.en); });
   }
 

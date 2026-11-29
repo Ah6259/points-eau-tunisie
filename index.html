@@ -51,7 +51,7 @@
 <meta property="og:locale" content="fr_FR">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&family=Noto+Kufi+Arabic:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=20261128b">
+<link rel="stylesheet" href="assets/style.css?v=20261129a">
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://eau.clicvia.com/#site", "name": "Points d'eau Tunisie", "alternateName": ["Points d'eau de Tunisie et du monde", "نقاط الماء في تونس والعالم", "Water Points Tunisia"], "url": "https://eau.clicvia.com/", "inLanguage": ["fr", "ar", "en", "tr", "id", "ur", "de", "es", "it", "pt", "nl", "zh", "ja", "ko", "hi", "ru", "vi", "th", "tl", "sv", "ro"], "description": "Carte gratuite des sources, fontaines d'eau potable, robinets publics, majels et puits, en Tunisie et dans le monde (OpenStreetMap et signalements des visiteurs).", "publisher": {"@id": "https://clicvia.com/#organisation"}}, {"@type": "Organization", "@id": "https://clicvia.com/#organisation", "name": "Clicvia", "url": "https://clicvia.com/", "sameAs": ["https://www.facebook.com/1327283777142447"]}]}
 </script>
@@ -62,9 +62,9 @@
 {"@type":"Question","name":"L'eau des sources et des majels est-elle potable ?","acceptedAnswer":{"@type":"Answer","text":"Elle n'est pas contrôlée : elle peut ne pas être potable. Faites-la bouillir ou filtrez-la en cas de doute et ne la donnez pas aux bébés."}}
 ]}
 </script>
-<script src="assets/langues.js?v=20261128b"></script>
-<script src="assets/page.js?v=20261128b"></script>
-<script src="assets/avis.js?v=20261128b" defer></script>
+<script src="assets/langues.js?v=20261129a"></script>
+<script src="assets/page.js?v=20261129a"></script>
+<script src="assets/avis.js?v=20261129a" defer></script>
 </head>
 <body>
 <header class="entete" id="entete"></header>
@@ -92,7 +92,7 @@
     <p class="pe-ligne"><button type="button" class="btn-principal pe-autour" id="pe-autour"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><circle cx="12" cy="12" r="7"/></svg><span data-l="fr">Autour de moi</span><span data-l="ar">حولي</span><span data-l="en">Near me</span></button> <span id="pe-autour-txt" class="aide"></span></p>
     <!-- le monde entier est sur la carte (demande d'Ahmed du 09/10/2026 : que les visiteurs le voient) -->
     <div class="monde-bande" id="pe-monde"><p class="monde-titre"><span aria-hidden="true">🌍</span> <b><span data-l="fr">Le monde entier est sur la carte</span><span data-l="ar">العالم كله على الخريطة</span><span data-l="en">The whole world is on the map</span></b></p><p class="monde-txt"><span data-l="fr">Ailleurs qu'en Tunisie : cherchez une ville, ou touchez un exemple.</span><span data-l="ar">خارج تونس: ابحث عن مدينة، أو المس مثالًا.</span><span data-l="en">Outside Tunisia: search for a town, or tap an example.</span></p><form class="monde-form" id="pe-monde-f"><label class="monde-etiquette" for="pe-monde-q"><span data-l="fr">Chercher une ville du monde</span><span data-l="ar">ابحث عن مدينة في العالم</span><span data-l="en">Search for a town anywhere in the world</span></label><span class="monde-champ"><input id="pe-monde-q" type="search" autocomplete="off" maxlength="60" data-ph-fr="Ex. Paris, Istanbul, Le Caire…" data-ph-ar="مثال: باريس، إسطنبول، القاهرة…" data-ph-en="E.g. Paris, Istanbul, Cairo…" placeholder="Ex. Paris, Istanbul, Le Caire…"><button type="submit" class="btn-principal"><span data-l="fr">Chercher</span><span data-l="ar">ابحث</span><span data-l="en">Search</span></button></span></form><p class="monde-ex"><span class="monde-ex-t"><span data-l="fr">Exemples :</span><span data-l="ar">أمثلة:</span><span data-l="en">Examples:</span></span> <button type="button" class="chipbtn" data-ville-ex="Mecca, Saudi Arabia"><span data-l="fr">La Mecque</span><span data-l="ar">مكة المكرمة</span><span data-l="en">Mecca</span></button><button type="button" class="chipbtn" data-ville-ex="Istanbul, Turkey"><span data-l="fr">Istanbul</span><span data-l="ar">إسطنبول</span><span data-l="en">Istanbul</span></button><button type="button" class="chipbtn" data-ville-ex="Paris, France"><span data-l="fr">Paris</span><span data-l="ar">باريس</span><span data-l="en">Paris</span></button><button type="button" class="chipbtn" data-ville-ex="Cairo, Egypt"><span data-l="fr">Le Caire</span><span data-l="ar">القاهرة</span><span data-l="en">Cairo</span></button><button type="button" class="chipbtn monde-vue" data-monde-vue><span aria-hidden="true">🌍</span> <span data-l="fr">Voir le monde</span><span data-l="ar">عرض العالم</span><span data-l="en">See the world</span></button></p><p id="pe-monde-info" class="aide monde-info" role="status" aria-live="polite"></p></div>
-    <div id="pe-carte" class="pe-carte" role="region" aria-label="Carte des points d'eau"></div>
+    <div id="pe-carte" class="pe-carte" role="region" aria-label="Carte des points d'eau" data-aria-ar="خريطة نقاط الماء" data-aria-en="Water points map"></div>
     <p id="pe-zone" class="aide pe-zone" role="status" aria-live="polite"></p>
     <div id="pe-proches" class="pe-proches"></div>
     <p class="aide"><span data-l="fr">Touchez un point pour l'itinéraire, ou pour dire s'il existe toujours. Pas trouvé ?</span><span data-l="ar">المس نقطة لمعرفة الطريق، أو لتقول إن كانت ما تزال موجودة. لم تجد؟</span><span data-l="en">Tap a point for directions, or to say whether it still exists. Not found?</span> <a id="pe-google" href="https://www.google.com/maps/search/?api=1&amp;query=source%20d%27eau%20Tunisie" target="_blank" rel="noopener"><span data-l="fr">Chercher aussi sur Google Maps</span><span data-l="ar">ابحث أيضًا في خرائط Google</span><span data-l="en">Also search Google Maps</span></a>.</p>
@@ -216,7 +216,7 @@
 <!-- Signaler un point d'eau : envoyé au même Google Forms que les prix (format POINT) ; tools/points_eau.py décide et publie -->
 <div class="help-pop" id="pe-sig-pop" role="dialog" aria-modal="true" aria-labelledby="pe-sig-titre" hidden>
   <div class="help-box">
-    <button type="button" class="help-close" id="pe-sig-fermer" aria-label="Fermer">×</button>
+    <button type="button" class="help-close" id="pe-sig-fermer" aria-label="Fermer" data-aria-ar="إغلاق" data-aria-en="Close">×</button>
     <h2 id="pe-sig-titre">📍 <span data-l="fr">Signaler un point d'eau</span><span data-l="ar">أضف نقطة ماء</span><span data-l="en">Report a water point</span></h2>
     <p class="help-src pe-sig-intro"><span data-l="fr">Une source, une fontaine, un robinet public, un majel ouvert à tous (Djerba, le Sud…) : aidez les autres à trouver de l'eau. Après une vérification automatique, le point est publié sur la carte, « à confirmer » jusqu'à ce qu'un autre visiteur le confirme.</span><span data-l="ar">عين، حنفية، حنفية عمومية، ماجل مفتوح للجميع (جربة، الجنوب…): ساعد غيرك على إيجاد الماء. بعد تثبّت آلي، تُنشر النقطة على الخريطة « في انتظار التأكيد » حتى يؤكّدها زائر آخر.</span><span data-l="en">A spring, a fountain, a public tap, a majel open to everyone (Djerba, the South…): help others find water. After an automatic check, the point is published on the map, marked “to be confirmed” until another visitor confirms it.</span></p>
     <form id="pe-form" novalidate>
@@ -237,7 +237,7 @@
           <span class="geo-status" id="pe-pos-txt" role="status"></span>
         </div>
         <p class="geo-hint"><span data-l="fr">La position automatique n'est pas toujours exacte : déplacez le repère (ou touchez la carte) pour le mettre sur l'endroit précis du point d'eau, puis confirmez.</span><span data-l="ar">الموقع الآلي ليس دقيقًا دائمًا: حرّك العلامة (أو المس الخريطة) لوضعها في المكان الصحيح لنقطة الماء، ثم أكّد.</span><span data-l="en">Automatic positioning is not always accurate: drag the marker (or tap the map) onto the exact spot of the water point, then confirm.</span></p>
-        <div class="geo-map" id="pe-sig-carte" role="region" aria-label="Carte pour placer le point d'eau"></div>
+        <div class="geo-map" id="pe-sig-carte" role="region" aria-label="Carte pour placer le point d'eau" data-aria-ar="خريطة لتحديد مكان نقطة الماء" data-aria-en="Map to place the water point"></div>
         <button type="button" class="chipbtn geo-confirm" id="pe-pos-ok">✔ <span data-l="fr">Confirmer cette position</span><span data-l="ar">أكّد هذا الموقع</span><span data-l="en">Confirm this position</span></button>
       </div>
       <input type="hidden" id="pe-pos">
@@ -252,8 +252,8 @@
   </div>
 </div>
 <footer id="pied"></footer>
-<script src="donnees/points_eau.js?v=20261128b"></script>
-<script src="assets/points-eau.js?v=20261128b"></script>
+<script src="donnees/points_eau.js?v=20261129a"></script>
+<script src="assets/points-eau.js?v=20261129a"></script>
 <script data-goatcounter="https://prix-eaux-tunisie.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
