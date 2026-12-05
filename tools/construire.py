@@ -8,7 +8,7 @@ L'accueil (index.html) est écrit à la main ; sa version ?v= est remplacée ici
 import json, os, re, shutil, sys
 
 ICI = os.path.dirname(os.path.abspath(__file__)); RACINE = os.path.dirname(ICI)
-VERSION = "20261205a"           # à changer à chaque modification des fichiers assets/ (le test vérifie une seule version)
+VERSION = "20261205c"           # à changer à chaque modification des fichiers assets/ (le test vérifie une seule version)
 
 
 def titre_seo(t, maxi=70):
@@ -228,7 +228,7 @@ def main():
         chemin = nom[:-5].replace("__", "/") + "/index.html"      # « pass__conditions.html » → pass/conditions/index.html
         dest = os.path.join(RACINE, chemin)
         os.makedirs(os.path.dirname(dest), exist_ok=True)
-        open(dest, "w", encoding="utf-8", newline="\n").write(page(chemin, meta, corps))
+        open(dest, "w", encoding="utf-8", newline="\n").write(PL.faq_francaise(page(chemin, meta, corps)))
         n += 1
         if meta.get("index", "oui") == "oui":
             chemins.append(chemin.rsplit("index.html", 1)[0])

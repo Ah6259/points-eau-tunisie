@@ -264,3 +264,83 @@
 263	Zaghouan
 264	Stäng
 265	Karta för att placera vattenstället
+266	En vattentank hemma
+267	Vattentank hemma
+268	När vattnet från ledningsnätet (SONEDE) stängs av fortsätter en tank på 300, 500 eller 1 000 liter och en tryckstegringspump att förse husets kranar med vatten. Här är kretsen, delarna, stegen och rätt storlekar.
+269	Principen i korthet
+270	Vattnet från ledningen fyller tanken; en flottörventil stänger när den är full. Pumpen tar vattnet från tanken och skickar det med tryck in i huset, även när ledningsvattnet är avstängt.
+271	Kretsen i bild
+272	Nätet (SONEDE)
+273	Tank
+274	Tryckpump
+275	Hus
+276	Schema: SONEDE-nätet, tank, tryckpump, hus
+277	Siffrorna hänvisar till listan över delar nedan. Streckat: förbikopplingen (bypass), för att gå tillbaka till vatten direkt från nätet när det kommer tillbaka.
+278	Delarna att köpa
+279	<b>Avstängningskran</b>: stänger av tillflödet från nätet vid arbeten.
+280	<b>Backventil</b>: vattnet i tanken rinner aldrig tillbaka till nätet.
+281	<b>Flottörventil</b> (ofta 3/4"): fyller tanken och stänger när den är full.
+282	<b>Ogenomskinlig livsmedelsgodkänd tank</b>: 300, 500 eller 1 000 L, med lock.
+283	<b>Bräddavlopp</b>: ett rör upptill på tanken leder bort överflödigt vatten.
+284	<b>Tömning</b>: en kran längst ner för att tömma och rengöra tanken.
+285	<b>Utloppsventil</b>: skiljer pumpen från tanken.
+286	<b>Tryckstegringspump</b> (självsugande): sätter vattnet under tryck.
+287	<b>Press-control</b>: startar och stoppar automatiskt och stoppar om tanken är tom (torrkörningsskydd). Eller: tryckvakt + 24 L membrantank.
+288	<b>Backventil</b>: håller trycket i husets rör.
+289	<b>Tryckreducerare</b> (3 bar): bra med en pump på 1 hk, som kan ge över 4 bar.
+290	<b>Bypassventil</b>: när vattnet kommer tillbaka försörjer nätet huset direkt, utan pumpen.
+291	<b>Jordat uttag och jordfelsbrytare 30 mA</b>: för pumpen, installerat av en elektriker.
+292	Steg för installationen
+293	Välj plats: i skugga, på en stabil och plan sockel (en full tank på 1 000 L väger över ett ton), nära vatteninloppet.
+294	Ställ en <b>livsmedelsgodkänd, ogenomskinlig</b> tank (ljus får alger att växa), med locket väl stängt.
+295	Anslut inloppet från nätet till flottörventilen, med en avstängningskran och en backventil. Lägg till bräddavlopp och tömning.
+296	Placera pumpen <b>efter tanken</b>, nära och lite lägre än den. Anslut den aldrig direkt till ledningsröret.
+297	Lägg till press-control (eller tryckvakten och 24 L-tanken), en backventil och, med en pump på 1 hk, en tryckreducerare.
+298	Koppla utloppet till husets rör och montera förbikopplingen med sin ventil.
+299	Låt en elektriker ansluta pumpen: jordat uttag och jordfelsbrytare 30 mA, skyddat mot regn.
+300	Fyll tanken, lufta pumpen och testa en kran. Rengör sedan tanken en till två gånger om året.
+301	Vilken tank?
+302	Räkna med ungefär 100 till 150 L per person och dag (KSB:s guide). Under ett avbrott, om man sparar vatten (cirka 100 L per dag):
+303	Personer
+304	1 dag
+305	2 dagar
+306	3 dagar
+307	2 personer
+308	4 personer
+309	6 personer
+310	300 L
+311	500 L
+312	1 000 L
+313	2 × 1 000 L
+314	Normal förbrukning (150 L per dag): välj storleken över. Vid längre avbrott: koppla ihop två tankar.
+315	Vilken pump?
+316	Effekten beror främst på huset (kranar som är öppna samtidigt, våningar), inte på tanken. Tanken avgör hur länge ni klarar er.
+317	Ert hus
+318	Kök + 1 badrum
+319	2 badrum eller en våning
+320	2 till 3 våningar eller flera kranar samtidigt
+321	0,5 hk
+322	0,75 hk
+323	1 hk + reducerare
+324	1 hk + reducerare (tanken töms snabbt)
+325	0,5 hk ≈ 370 W, upp till cirka 40 L/min; 0,75 hk ≈ 550 W; 1 hk ≈ 750 W, upp till cirka 90 L/min. Behagligt tryck: 2 till 3 bar. Om du är osäker, välj lite starkare. Kopplingar: samma diameter som pumpens in- och utlopp (ofta 1").
+326	Var köper man?
+327	Priser noterade den 5 december 2026 på butikernas webbplatser. Priserna ändras: kontrollera på webbplatsen.
+328	Rotosat-tankar 250 L: 359 DT, 500 L: 515 DT, 1 000 L: 1 290 DT; tryckpumpar 0,5 hk: 269 DT, 1 hk: 619 DT; tryckreducerare: 49 DT; press-control: 59 DT; paket tank + pump från 1 065,90 DT.
+329	motorpumpar 0,5 hk: 175 DT, 0,7 hk: 245 DT, 1 hk: 360 DT; press-control: 60 DT; flottörventil 3/4": 30 DT.
+330	pumpar och tryckpumpar: se priser på webbplatsen.
+331	livsmedelsgodkända tankar: se priser på webbplatsen.
+332	liggande tank 1 000 L: 712,800 DT.
+333	prisjämförelse för vattenpumpar i Tunisien (från 167 DT).
+334	Vanliga frågor
+335	Får jag koppla pumpen direkt till SONEDE:s ledning?
+336	Nej. Pumpen skulle suga vatten ur nätet på grannarnas bekostnad och kan gå torr när vattnet är avstängt. Den placeras alltid efter tanken.
+337	Vilken tankstorlek för en familj på 4 personer?
+338	Ungefär 500 L för ett dygns avbrott och 1 000 L för två dygn, om ni sparar vatten (cirka 100 L per person och dag).
+339	Går vattnet i tanken att dricka?
+340	Det kan det förbli om tanken är livsmedelsgodkänd, ogenomskinlig, väl stängd och rengörs en till två gånger om året. Vid tvekan: koka vattnet innan ni dricker.
+341	Behövs en tryckreducerare?
+342	Med en pump på 1 hk, ja: den kan ge över 4 bar. En reducerare inställd på cirka 3 bar skyddar kranarna och varmvattenberedaren.
+343	Detta är allmänna råd: fråga en rörmokare och låt en elektriker göra elanslutningen.
+344	Vattenavbrott: tank på 300 till 1 000 L och tryckpump. Schema, delar, steg och storlekar.
+345	Sidan « En vattentank hemma »: vid vattenavbrott kretsen tank + tryckpump som schema, delarna, stegen, rätt storlekar och var man köper.

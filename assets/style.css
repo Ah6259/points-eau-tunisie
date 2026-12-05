@@ -583,3 +583,45 @@ footer nav{gap:0 16px}
 footer nav a{min-height:44px;display:inline-flex;align-items:center}
 .deborde-fin{-webkit-mask-image:linear-gradient(to right,#000 78%,transparent);mask-image:linear-gradient(to right,#000 78%,transparent)}
 [dir="rtl"] .deborde-fin{-webkit-mask-image:linear-gradient(to left,#000 78%,transparent);mask-image:linear-gradient(to left,#000 78%,transparent)}
+
+/* ---- page « Une citerne d'eau à la maison » (05/12/2026, PE.CITERNE) : schéma SVG aux couleurs du site (variables : mode sombre
+   lisible), étiquettes du schéma = tspan data-l (une langue par page) ; grandes parties repliées au départ (règle commune § 66) ---- */
+.ci-schema figure{margin:6px 0 0}
+.ci-svg{display:block;width:100%;max-width:440px;height:auto;margin:0 auto;direction:ltr;font-family:inherit}
+.ci-svg .t{fill:none;stroke:var(--vert);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.ci-svg .bp{fill:none;stroke:var(--doux);stroke-width:3;stroke-dasharray:7 6;stroke-linejoin:round}
+.ci-svg .fin{fill:none;stroke:var(--texte);stroke-width:1.8;stroke-linecap:round}
+.ci-svg .cable{fill:none;stroke:var(--texte);stroke-width:1.6;stroke-dasharray:2 3}
+.ci-svg .cuve{fill:var(--carte);stroke:var(--vert);stroke-width:2.5}
+.ci-svg .eau{fill:var(--vert-clair)}
+.ci-svg .piece{fill:var(--carte);stroke:var(--texte);stroke-width:1.8;stroke-linejoin:round}
+.ci-svg .maison{fill:var(--vert-tres-clair);stroke:var(--texte);stroke-width:2;stroke-linejoin:round}
+.ci-svg .fleche,.ci-svg .noeud,.ci-svg .goutte{fill:var(--vert)}
+.ci-svg .trou{fill:var(--texte)}
+.ci-svg .num circle{fill:var(--vert)}
+.ci-svg .num text{fill:var(--sur-vert);font-size:12px;font-weight:800;text-anchor:middle;dominant-baseline:central}
+.ci-svg .lab{fill:var(--texte);font-size:13px;font-weight:800;text-anchor:middle}
+.ci-svg .lab-g{text-anchor:start}
+.ci-schema figcaption{margin-top:10px}
+.ci-partie summary{gap:10px;min-height:44px}
+.ci-partie summary h2{margin:0;font-size:18px;flex:1}
+ol.ci-liste{margin:10px 0 0;padding-inline-start:28px}
+ol.ci-liste li{margin:9px 0;font-size:15px;line-height:1.5}
+ol.ci-liste li::marker{font-weight:800;color:var(--vert)}
+table.bareme.ci-table{margin:10px 0;font-size:12.5px;table-layout:fixed}
+table.bareme.ci-table th,table.bareme.ci-table td{padding:8px 3px;overflow-wrap:break-word;hyphens:auto}
+table.bareme.ci-table th{text-transform:none;letter-spacing:0;font-size:12px}
+table.bareme.ci-table td.m,table.bareme.ci-table td:last-child{text-align:start;white-space:normal}
+table.bareme.ci-table th:first-child,table.bareme.ci-table td:first-child{width:28%}
+html:not([dir="rtl"]) #ci-table-citerne td.m{white-space:nowrap;overflow-wrap:normal}
+.ci-magasins li p{margin:6px 0}
+.ci-magasins a{font-weight:700}
+.ci-faq details.faq{border-top:1px solid var(--ligne);padding:4px 0}
+.ci-faq details.faq summary{min-height:44px;gap:10px;text-align:start}
+.ci-faq details.faq p{margin:2px 0 10px;font-size:15px}
+.ci-avert{margin-top:14px}
+/* 05/12/2026 (page citerne/, 6 rubriques) : menu défilé vers la fin -> estompé au début aussi ; sur ordinateur, les rubriques passent à la ligne */
+.deborde-debut{-webkit-mask-image:linear-gradient(to right,transparent,#000 22%);mask-image:linear-gradient(to right,transparent,#000 22%)}
+[dir="rtl"] .deborde-debut{-webkit-mask-image:linear-gradient(to left,transparent,#000 22%);mask-image:linear-gradient(to left,transparent,#000 22%)}
+.deborde-debut.deborde-fin{-webkit-mask-image:linear-gradient(to right,transparent,#000 18%,#000 82%,transparent);mask-image:linear-gradient(to right,transparent,#000 18%,#000 82%,transparent)}
+@media (min-width:760px){.entete .menu .wrap{flex-wrap:wrap;overflow-x:visible}}

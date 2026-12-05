@@ -161,8 +161,8 @@ check("robots.txt (IA refusées, sitemap), sitemap avec les pages, LICENSE", /GP
     const h = w.EAUX_BULLE(aj); return /Recensé par l'association AJEM/.test(h) && /Mauvais état/.test(h) && h.includes(`href="${aj.lien}"`); })());
   check("bulle : un lien qui n'est pas une fiche AJEM n'est jamais affiché", !/evil/.test(w.EAUX_BULLE({ ...(aj || {}), lien: "https://evil.example/x" })));
   check("accueil : carte « Majels, puits et techniques de l'eau » vers la nouvelle page", !!d.querySelector('main a.outil[href="majels-et-puits/"]'));
-  check("menu : Carte, Signaler, Majels & puits, Le Coran et l'eau, À propos ; lien vers Prix des Eaux (carte de l'accueil + pied de page)", d.querySelectorAll(".menu a").length === 5
-    && !!d.querySelector('.menu a[href="majels-et-puits/"]')
+  check("menu : Carte, Signaler, Majels & puits, Citerne à la maison, Le Coran et l'eau, À propos ; lien vers Prix des Eaux (carte de l'accueil + pied de page)", d.querySelectorAll(".menu a").length === 6
+    && !!d.querySelector('.menu a[href="majels-et-puits/"]') && !!d.querySelector('.menu a[href="citerne/"]')
     && !!d.querySelector('footer a[href="https://prix-eau.clicvia.com/"]') && !!d.querySelector('main a.outil[href="https://prix-eau.clicvia.com/"]'));
 }
 {
@@ -183,7 +183,7 @@ check("robots.txt (IA refusées, sitemap), sitemap avec les pages, LICENSE", /GP
     const { d } = await page(p);
     if (d.querySelectorAll("header .partager").length !== 1) manque.push(p + " partager");
     if (!d.querySelector('footer a[href$="#avis"]')) manque.push(p + " avis");
-    if (d.querySelectorAll(".menu a").length !== 5) manque.push(p + " menu");
+    if (d.querySelectorAll(".menu a").length !== 6) manque.push(p + " menu");
   }
   check(`toutes les pages : Partager dans l'en-tête, « Votre avis », menu ${manque.join(" | ")}`, !manque.length);
 }
@@ -511,6 +511,49 @@ check("robots.txt (IA refusées, sitemap), sitemap avec les pages, LICENSE", /GP
   check(`« Les points d'eau en chiffres » écrit dans l'accueil des ${AUTRES.length + 1} langues : total ${n} = points de la carte, somme des types, des sources et des gouvernorats = total, gouvernorats = position des points, dates des données, replié avec pastille ${ko.slice(0, 5).join(" | ")}`,
     n > 0 && !ko.length);
 }
+// ---- PE.CITERNE (05/12/2026, demande d'Ahmed) : page « Une citerne d'eau à la maison » : schéma numéroté, pièces (mêmes numéros),
+//      étapes, 2 tableaux, où acheter (liens externes nofollow, prix seulement ceux de l'étude), FAQ + JSON-LD identique, 21 langues
+{
+  const { d, js } = await page("citerne/index.html");
+  const svg = d.querySelector("#schema svg.ci-svg");
+  const nums = svg ? [...svg.querySelectorAll("g.num text")].map(t => +t.textContent).sort((a, b) => a - b) : [];
+  const pieces = d.querySelectorAll("ol.ci-pieces > li"), etapes = d.querySelectorAll("ol.ci-etapes > li");
+  check(`citerne : schéma SVG dessiné dans la page (pas une image), pièces numérotées 1 à ${nums.length} = liste des pièces (${pieces.length}), étiquettes en tspan data-l, aria-label`,
+    js.length === 0 && !!svg && nums.length === 13 && nums.every((n, i) => n === i + 1) && pieces.length === 13 && !svg.querySelector("image")
+    && svg.querySelectorAll('text tspan[data-l="fr"]').length >= 4 && !!svg.getAttribute("aria-label") && svg.hasAttribute("data-aria-ar"));
+  check(`citerne : ${etapes.length} étapes (6 à 8), dont « après la citerne », socle solide, alimentaire, nettoyage et 30 mA`,
+    etapes.length >= 6 && etapes.length <= 8 && /après la citerne/.test(d.querySelector("ol.ci-etapes").textContent) && /plus d'une tonne/.test(d.querySelector("ol.ci-etapes").textContent)
+    && /alimentaire et opaque/.test(d.querySelector("ol.ci-etapes").textContent) && /une à deux fois par an/.test(d.querySelector("ol.ci-etapes").textContent) && /30 mA/.test(d.querySelector("ol.ci-etapes").textContent));
+  const tab = id => [...d.querySelectorAll(`#${id} tbody tr`)].map(tr => tr.querySelectorAll("td").length);
+  check("citerne : tableau « Quelle citerne ? » (3 lignes × 4 colonnes, 300 / 500 / 1 000 L) et « Quel surpresseur ? » (3 × 4, 0,5 / 0,75 / 1 CV)",
+    tab("ci-table-citerne").join() === "4,4,4" && tab("ci-table-pompe").join() === "4,4,4" && /100 à 150 L par personne/.test(d.getElementById("quelle-citerne").textContent)
+    && ["0,5 CV", "0,75 CV", "1 CV + réducteur"].every(x => d.getElementById("ci-table-pompe").textContent.includes(x)) && /pas de la citerne/.test(d.getElementById("quel-surpresseur").textContent));
+  const liens = [...d.querySelectorAll("#acheter a")];
+  const HOTES = ["sanitech.com.tn", "www.aquaservices-tn.com", "arkan.tn", "bricodari.tn", "www.lamaisonduchauffage.com", "primini.tn"];
+  const sansPrix = ["arkan.tn", "bricodari.tn"].every(h => { const li = liens.find(a => new URL(a.href).host === h)?.closest("li"); return li && !/\d\s*DT/.test(li.querySelector('[data-l="fr"]').textContent); });
+  check(`citerne : où acheter = ${liens.length} magasins, nouvelle fenêtre + noopener nofollow, date des prix, aucun prix pour Arkan et Brico Bouhlel, prix de Sanitech de l'étude`,
+    liens.length === 6 && HOTES.every(h => liens.some(a => new URL(a.href).host === h)) && liens.every(a => a.target === "_blank" && /\bnoopener\b/.test(a.rel) && /\bnofollow\b/.test(a.rel))
+    && /05\/12\/2026/.test(d.getElementById("acheter").textContent) && sansPrix && /1 290 DT/.test(d.getElementById("acheter").textContent) && !/meilleur/i.test(d.getElementById("acheter").textContent));
+  check("citerne : grandes parties repliées au départ (§ 66), titre + pastille", [...d.querySelectorAll(".ci-partie > details")].length === 5 && [...d.querySelectorAll(".ci-partie > details")].every(x => !x.open && x.querySelector("summary .pe-pastille")));
+  const ko = [];
+  for (const l of ["fr", ...AUTRES]) {
+    const f = (l === "fr" ? "" : l + "/") + "citerne/index.html";
+    if (!existsSync(join(root, f))) { ko.push(l + " absente"); continue; }
+    const h = lire(f), dd = new JSDOM(h).window.document;
+    const faqs = [...dd.querySelectorAll("details.faq")].map(x => (x.querySelector('summary [data-l="fr"]') || x.querySelector("summary")).textContent.replace(/\s+/g, " ").trim());
+    let ld = {}; try { ld = JSON.parse(dd.querySelector('script[data-faq]').textContent); } catch (e) { ko.push(l + " JSON-LD illisible"); continue; }
+    if (ld["@type"] !== "FAQPage" || ld.mainEntity.length !== 4 || ld.mainEntity.some((q, i) => q.name !== faqs[i] || !q.acceptedAnswer.text)) ko.push(l + " FAQ ≠ JSON-LD");
+    if (dd.querySelectorAll("svg.ci-svg g.num").length !== 13) ko.push(l + " schéma");
+    if (!lire("sitemap.xml").includes(`<loc>${BASE}${l === "fr" ? "" : l + "/"}citerne/</loc>`)) ko.push(l + " plan du site");
+  }
+  check(`citerne : page construite dans les 21 langues, FAQ (4 questions) = JSON-LD FAQPage dans la langue de la page, schéma, plan du site ${ko.slice(0, 4).join(" | ")}`, !ko.length);
+  const { d: dar } = await page("citerne/index.html", { lang: "ar" });
+  check("citerne en arabe : droite-gauche, titre « خزّان ماء في البيت », étiquette du schéma en arabe, aria-label arabe",
+    dar.documentElement.dir === "rtl" && /خزّان ماء في البيت/.test(dar.querySelector("h1").textContent)
+    && /الخزّان/.test(dar.querySelector("svg.ci-svg").textContent) && /مخطّط الدورة/.test(dar.querySelector("svg.ci-svg").getAttribute("aria-label")));
+  const { d: acc } = await page("index.html");
+  check("citerne : carte sur l'accueil, lien dans le pied de page", !!acc.querySelector('main a.outil[href="citerne/"]') && !!acc.querySelector('footer a[href="citerne/"]'));
+}
 // ---- RÈGLE d'Ahmed : « la page Comment fonctionne le site doit être mise à jour chaque fois qu'on modifie le site »
 //      (25/10/2026, règle commune § 44) : chaque fonction visible du site (repère dans le code ou les pages) doit être
 //      expliquée dans a-propos/ ; nouvelle fonction = une ligne ici + son explication dans tools/gabarits/a-propos.html (21 langues)
@@ -530,6 +573,7 @@ check("robots.txt (IA refusées, sitemap), sitemap avec les pages, LICENSE", /GP
     ["majels de Djerba (AJEM)", /pe-credit-ajem/.test(acc), /Majels de Djerba : leur nom, leur état/],
     ["les points d'eau en chiffres", /<!--chiffres-->/.test(acc), /Les points d'eau en chiffres : sous la carte, le nombre de points d'eau en Tunisie par type, par source et par gouvernorat/],
     ["page Majels et puits", ex("majels-et-puits/index.html"), /Page « Majels et puits en Tunisie »/],
+    ["page Une citerne d'eau à la maison", ex("citerne/index.html"), /Page « Une citerne d'eau à la maison » : quand l'eau est coupée/],
     ["page Le Coran et l'eau", ex("coran-et-eau/index.html"), /Page « Le Coran et l'eau »/],
     ["liens vers nos sites proches", /prix-eau\.clicvia\.com/.test(acc) && /mosquees\.clicvia\.com/.test(acc), /Nos sites proches : Prix des Eaux de Tunisie/],
     ["21 langues", /langues-bouton/.test(pg), /21 langues : le bouton de langue/],

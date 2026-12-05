@@ -246,6 +246,38 @@ def traduire_attributs(racine, l, trad):
     return manque
 
 
+def faq_jsonld(racine):
+    """JSON-LD FAQPage tiré des <details class="faq"> de la page (05/12/2026, page citerne/) : questions et réponses dans la langue
+    de la page, identiques au texte visible. Écrit dans le <script type="application/ld+json" data-faq> de la page."""
+    sc = premier(racine, lambda e: e.balise == "script" and e.get("data-faq") is not None)
+    if sc is None:
+        return
+    qs = []
+    for d in racine.tous():
+        if d.balise == "details" and "faq" in (d.get("class") or "").split():
+            s = premier(d, lambda e: e.balise == "summary")
+            q = texte_propre(s)
+            a = cle(ISOLES.sub("", "".join(e.texte() for e in d.enfants if e is not s)))
+            if q and a:
+                qs.append({"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}})
+    js = json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": qs}, ensure_ascii=False).replace("</", "<\\/")
+    sc.enfants = [Noeud(None, brut="\n" + js + "\n", parent=sc)]
+
+
+def faq_francaise(page_fr):
+    """Page française (qui garde aussi l'arabe et l'anglais pour le navigateur) : JSON-LD FAQPage en français seul."""
+    if "data-faq" not in page_fr:
+        return page_fr
+    copie = lire_arbre(page_fr)
+    filtrer_langue(copie, "fr", {})
+    faq_jsonld(copie)
+    sc_fr = premier(copie, lambda e: e.balise == "script" and e.get("data-faq") is not None)
+    racine = lire_arbre(page_fr)
+    sc = premier(racine, lambda e: e.balise == "script" and e.get("data-faq") is not None)
+    sc.enfants = sc_fr.enfants
+    return racine.ecrire()
+
+
 def premier(racine, test):
     for e in racine.tous():
         if test(e):
@@ -302,6 +334,7 @@ def variante(page_fr, base, chemin, l, langues, trad, meta=None, indexer=True):
     # cachés ») : placeholder, alt, aria-label, title portent leur arabe et leur anglais dans data-ph-ar / data-alt-ar / data-aria-ar /
     # data-title-ar (+ -en) ; les 18 autres langues prennent la traduction du texte français (assets/langues.js, tools/langues_plus/)
     manque += traduire_attributs(racine, l, trad)
+    faq_jsonld(racine)                      # questions fréquentes dans la langue de la page (JSON-LD)
     # titre, description, aperçu de partage
     tete = premier(racine, lambda e: e.balise == "head")
     h1 = premier(racine, lambda e: e.balise == "h1")

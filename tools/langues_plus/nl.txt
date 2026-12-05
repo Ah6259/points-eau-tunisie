@@ -264,3 +264,83 @@
 263	Zaghouan
 264	Sluiten
 265	Kaart om het waterpunt te plaatsen
+266	Een watertank in huis
+267	Watertank thuis
+268	Als het leidingwater (SONEDE) is afgesloten, blijven een tank van 300, 500 of 1000 liter en een drukpomp de kranen in huis van water voorzien. Hier vindt u het circuit, de onderdelen, de stappen en de juiste maten.
+269	Het principe in het kort
+270	Het leidingwater vult de tank; een vlotterkraan sluit als hij vol is. De drukpomp haalt het water uit de tank en stuurt het onder druk het huis in, ook als de leiding is afgesloten.
+271	Het circuit in beeld
+272	Net (SONEDE)
+273	Tank
+274	Drukpomp
+275	Huis
+276	Schema van het circuit: SONEDE-net, tank, drukpomp, huis
+277	De nummers verwijzen naar de onderdelenlijst hieronder. Gestippeld: de bypass, om weer direct leidingwater te gebruiken als het terugkomt.
+278	De onderdelen die u nodig hebt
+279	<b>Afsluitkraan</b>: sluit de toevoer van het net af voor werkzaamheden.
+280	<b>Terugslagklep</b>: water uit de tank stroomt nooit terug naar het net.
+281	<b>Vlotterkraan</b> (vaak 3/4"): vult de tank en sluit als hij vol is.
+282	<b>Ondoorzichtige tank voor drinkwater</b>: 300, 500 of 1000 L, met deksel.
+283	<b>Overloop</b>: een buis bovenaan de tank voert te veel water af.
+284	<b>Aftap</b>: een kraan onderaan om de tank te legen en te reinigen.
+285	<b>Uitlaatkraan</b>: scheidt de drukpomp van de tank.
+286	<b>Drukpomp</b> (zelfaanzuigend): zet het water onder druk.
+287	<b>Press-control</b>: automatisch aan en uit, en uit als de tank leeg is (droogloopbeveiliging). Of: drukschakelaar + membraanvat van 24 L.
+288	<b>Terugslagklep</b>: houdt de druk in de leidingen van het huis.
+289	<b>Drukverminderaar</b> (3 bar): nuttig bij een pomp van 1 pk, die boven 4 bar kan komen.
+290	<b>Bypasskraan</b>: als het water terugkomt, voedt het net het huis direct, zonder pomp.
+291	<b>Geaard stopcontact en aardlekschakelaar van 30 mA</b>: voor de pomp, aangelegd door een elektricien.
+292	De stappen van de installatie
+293	Kies de plek: in de schaduw, op een stevige, vlakke sokkel (een volle tank van 1000 L weegt meer dan een ton), dicht bij de wateraansluiting.
+294	Plaats een <b>ondoorzichtige tank voor drinkwater</b> (licht laat algen groeien), met het deksel goed dicht.
+295	Sluit de toevoer van het net aan op de vlotterkraan, met een afsluitkraan en een terugslagklep. Voeg de overloop en de aftap toe.
+296	Zet de drukpomp <b>na de tank</b>, er vlak bij en iets lager. Sluit hem nooit rechtstreeks aan op de leiding van het net.
+297	Voeg de press-control toe (of de drukschakelaar en het vat van 24 L), een terugslagklep en, bij een pomp van 1 pk, een drukverminderaar.
+298	Verbind de uitgang met de leidingen van het huis en plaats de bypass met zijn kraan.
+299	Laat de pomp aansluiten door een elektricien: geaard stopcontact en aardlekschakelaar van 30 mA, beschut tegen regen.
+300	Vul de tank, ontlucht de pomp en test een kraan. Maak de tank daarna een tot twee keer per jaar schoon.
+301	Welke tank?
+302	Reken op ongeveer 100 tot 150 L per persoon per dag (KSB-gids). Tijdens een onderbreking, zuinig (ongeveer 100 L per dag):
+303	Personen
+304	1 dag
+305	2 dagen
+306	3 dagen
+307	2 personen
+308	4 personen
+309	6 personen
+310	300 L
+311	500 L
+312	1000 L
+313	2 × 1000 L
+314	Normaal gebruik (150 L per dag): neem de maat erboven. Voor langere onderbrekingen: verbind twee tanks.
+315	Welke drukpomp?
+316	Het vermogen hangt vooral af van het huis (kranen die tegelijk openstaan, verdiepingen), niet van de tank. De tank bepaalt hoelang u het volhoudt.
+317	Uw huis
+318	Keuken + 1 badkamer
+319	2 badkamers of een verdieping
+320	2 tot 3 verdiepingen of meerdere kranen tegelijk
+321	0,5 pk
+322	0,75 pk
+323	1 pk + verminderaar
+324	1 pk + verminderaar (tank snel leeg)
+325	0,5 pk ≈ 370 W, tot ongeveer 40 L/min; 0,75 pk ≈ 550 W; 1 pk ≈ 750 W, tot ongeveer 90 L/min. Prettige druk: 2 tot 3 bar. Bij twijfel iets sterker nemen. Koppelingen: dezelfde diameter als de in- en uitgang van de pomp (vaak 1").
+326	Waar kopen?
+327	Prijzen genoteerd op 5 december 2026 op de websites van de winkels. Prijzen veranderen: controleer ze op de website.
+328	Rotosat-tanks 250 L: 359 DT, 500 L: 515 DT, 1000 L: 1290 DT; drukpompen 0,5 pk: 269 DT, 1 pk: 619 DT; drukverminderaar: 49 DT; press-control: 59 DT; pakket tank + pomp vanaf 1065,90 DT.
+329	motorpompen 0,5 pk: 175 DT, 0,7 pk: 245 DT, 1 pk: 360 DT; press-control: 60 DT; vlotterkraan 3/4": 30 DT.
+330	pompen en drukpompen: zie de prijzen op de website.
+331	tanks voor drinkwater: zie de prijzen op de website.
+332	liggende tank van 1000 L: 712,800 DT.
+333	prijsvergelijker voor waterpompen in Tunesië (vanaf 167 DT).
+334	Veelgestelde vragen
+335	Mag ik de drukpomp rechtstreeks op de leiding van SONEDE aansluiten?
+336	Nee. De pomp zou water uit het net trekken ten koste van de buren en kan droog draaien als het water is afgesloten. Hij komt altijd na de tank.
+337	Welke tankmaat voor een gezin van 4 personen?
+338	Ongeveer 500 L voor een onderbreking van één dag en 1000 L voor twee dagen, als u zuinig bent (ongeveer 100 L per persoon per dag).
+339	Is het water uit de tank drinkbaar?
+340	Dat kan het blijven als de tank geschikt is voor drinkwater, ondoorzichtig, goed gesloten en een tot twee keer per jaar gereinigd. Bij twijfel: koken voor het drinken.
+341	Is een drukverminderaar nodig?
+342	Bij een pomp van 1 pk wel: die kan boven 4 bar komen. Een verminderaar op ongeveer 3 bar beschermt de kranen en de boiler.
+343	Dit zijn algemene aanwijzingen: vraag een loodgieter om advies en laat de elektrische aansluiting over aan een elektricien.
+344	Wateronderbrekingen: tank van 300 tot 1000 L en drukpomp. Schema, onderdelen, stappen en maten.
+345	Pagina « Een watertank in huis »: bij een wateronderbreking het circuit tank + drukpomp in een schema, de onderdelen, de stappen, de juiste maten en waar te kopen.

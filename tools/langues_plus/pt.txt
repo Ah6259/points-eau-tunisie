@@ -264,3 +264,83 @@
 263	Zaghouan
 264	Fechar
 265	Mapa para posicionar o ponto de água
+266	Um reservatório de água em casa
+267	Reservatório em casa
+268	Quando a água da rede (SONEDE) é cortada, um reservatório de 300, 500 ou 1000 litros e uma bomba de pressão continuam a alimentar as torneiras da casa. Eis o circuito, as peças, as etapas e os tamanhos certos.
+269	O princípio em resumo
+270	A água da rede enche o reservatório; uma torneira de boia fecha-o quando está cheio. A bomba de pressão retira a água do reservatório e envia-a com pressão para a casa, mesmo quando a rede está cortada.
+271	O circuito em imagem
+272	Rede SONEDE
+273	Reservatório
+274	Bomba de pressão
+275	Casa
+276	Esquema do circuito: rede SONEDE, reservatório, bomba de pressão, casa
+277	Os números remetem para a lista de peças abaixo. A tracejado: o by-pass, para voltar à água direta da rede quando ela regressa.
+278	As peças a comprar
+279	<b>Torneira de corte</b>: fecha a entrada da rede durante as obras.
+280	<b>Válvula de retenção</b>: a água do reservatório nunca volta para a rede.
+281	<b>Torneira de boia</b> (muitas vezes 3/4"): enche o reservatório e fecha quando está cheio.
+282	<b>Reservatório alimentar opaco</b>: 300, 500 ou 1000 L, com tampa.
+283	<b>Ladrão</b>: um tubo no alto do reservatório escoa a água em excesso.
+284	<b>Esvaziamento</b>: uma torneira em baixo para esvaziar e limpar o reservatório.
+285	<b>Válvula de saída</b>: isola a bomba de pressão do reservatório.
+286	<b>Bomba de pressão</b> (autoferrante): põe a água sob pressão.
+287	<b>Press-control</b>: arranque e paragem automáticos, e paragem se o reservatório estiver vazio (proteção contra o funcionamento a seco). Ou: pressóstato + depósito de membrana de 24 L.
+288	<b>Válvula de retenção</b>: mantém a pressão nos canos da casa.
+289	<b>Redutor de pressão</b> (3 bar): útil com uma bomba de 1 cv, que pode passar de 4 bar.
+290	<b>Válvula de by-pass</b>: quando a água volta, a rede alimenta a casa diretamente, sem a bomba.
+291	<b>Tomada com terra e disjuntor diferencial de 30 mA</b>: para a bomba, instalados por um eletricista.
+292	As etapas da instalação
+293	Escolha o lugar: à sombra, sobre uma base sólida e plana (um reservatório de 1000 L cheio pesa mais de uma tonelada), perto da entrada de água.
+294	Coloque um reservatório <b>alimentar e opaco</b> (a luz faz crescer algas), com a tampa bem fechada.
+295	Ligue a entrada da rede à torneira de boia, com uma torneira de corte e uma válvula de retenção. Junte o ladrão e o esvaziamento.
+296	Coloque a bomba <b>depois do reservatório</b>, bem perto e um pouco mais abaixo. Nunca a ligue diretamente ao cano da rede.
+297	Junte o press-control (ou o pressóstato e o depósito de 24 L), uma válvula de retenção e, com uma bomba de 1 cv, um redutor de pressão.
+298	Ligue a saída aos canos da casa e instale o by-pass com a sua válvula.
+299	Peça a um eletricista para ligar a bomba: tomada com terra e disjuntor diferencial de 30 mA, protegidos da chuva.
+300	Encha o reservatório, purgue o ar da bomba e teste uma torneira. Depois, limpe o reservatório uma ou duas vezes por ano.
+301	Que reservatório?
+302	Conte cerca de 100 a 150 L por pessoa e por dia (guia KSB). Durante um corte, poupando água (cerca de 100 L por dia):
+303	Pessoas
+304	1 dia
+305	2 dias
+306	3 dias
+307	2 pessoas
+308	4 pessoas
+309	6 pessoas
+310	300 L
+311	500 L
+312	1000 L
+313	2 × 1000 L
+314	Uso normal (150 L por dia): escolha o tamanho acima. Para cortes mais longos, ligue dois reservatórios.
+315	Que bomba de pressão?
+316	A potência depende sobretudo da casa (torneiras abertas ao mesmo tempo, andares), não do reservatório. O reservatório decide quanto tempo aguenta.
+317	A sua casa
+318	Cozinha + 1 casa de banho
+319	2 casas de banho ou um andar
+320	2 a 3 andares ou várias torneiras ao mesmo tempo
+321	0,5 cv
+322	0,75 cv
+323	1 cv + redutor
+324	1 cv + redutor (reservatório esvazia depressa)
+325	0,5 cv ≈ 370 W, até cerca de 40 L/min; 0,75 cv ≈ 550 W; 1 cv ≈ 750 W, até cerca de 90 L/min. Pressão confortável: 2 a 3 bar. Na dúvida, escolha um pouco mais forte. Ligações: mesmo diâmetro da entrada e da saída da bomba (muitas vezes 1").
+326	Onde comprar?
+327	Preços recolhidos a 5 de dezembro de 2026 nos sites das lojas. Os preços mudam: confirme no site.
+328	reservatórios Rotosat 250 L: 359 DT, 500 L: 515 DT, 1000 L: 1290 DT; bombas de pressão 0,5 cv: 269 DT, 1 cv: 619 DT; redutor de pressão: 49 DT; press-control: 59 DT; pack reservatório + bomba desde 1065,90 DT.
+329	motobombas 0,5 cv: 175 DT, 0,7 cv: 245 DT, 1 cv: 360 DT; press-control: 60 DT; torneira de boia 3/4": 30 DT.
+330	bombas e bombas de pressão: veja os preços no site.
+331	reservatórios alimentares: veja os preços no site.
+332	reservatório horizontal de 1000 L: 712,800 DT.
+333	comparador de preços de bombas de água na Tunísia (desde 167 DT).
+334	Perguntas frequentes
+335	Posso ligar a bomba de pressão diretamente ao cano da SONEDE?
+336	Não. A bomba puxaria a água da rede em prejuízo dos vizinhos e poderia trabalhar a seco quando a água é cortada. Coloca-se sempre depois do reservatório.
+337	Que tamanho de reservatório para uma família de 4 pessoas?
+338	Cerca de 500 L para um corte de um dia e 1000 L para dois dias, poupando água (cerca de 100 L por pessoa e por dia).
+339	A água do reservatório é potável?
+340	Pode continuar a sê-lo se o reservatório for alimentar, opaco, bem fechado e limpo uma ou duas vezes por ano. Na dúvida, ferva-a antes de beber.
+341	É preciso um redutor de pressão?
+342	Com uma bomba de 1 cv, sim: pode passar de 4 bar. Um redutor regulado para cerca de 3 bar protege as torneiras e o esquentador.
+343	São indicações gerais: peça conselho a um canalizador e deixe a ligação elétrica a um eletricista.
+344	Cortes de água: reservatório de 300 a 1000 L e bomba de pressão. Esquema, peças, etapas e tamanhos.
+345	Página « Um reservatório de água em casa »: quando a água é cortada, o circuito reservatório + bomba em esquema, as peças, as etapas, os tamanhos certos e onde comprar.

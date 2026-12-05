@@ -38,5 +38,19 @@
   "nom": "accueil en arabe : nombre de points d'eau",
   "lire": "#pe-total",
   "attente": 2500
+ },
+ {
+  "page": "citerne/",
+  "nom": "page citerne : la partie « Quel surpresseur ? » s'ouvre et montre son tableau",
+  "attente": 1500,
+  "etapes": [{"sel": "#quel-surpresseur summary", "clic": true}],
+  "apres": 600,
+  "lire": "#ci-table-pompe tbody tr"
+ },
+ {
+  "page": "ar/citerne/",
+  "nom": "page citerne en arabe : schéma du circuit",
+  "lire": "#schema svg g.num",
+  "attente": 1500
  }
 ]

@@ -20,6 +20,8 @@ SABOTAGES = [
     (".github/workflows/osm.yml", '"17 2 1 1,4,7,10 *"', '"17 2 * * 1"', "robot OpenStreetMap remis chaque semaine"),
     ("index.html", "photo-type-puits.jpg", "photo-type-absente.jpg", "photo d'un type de point d'eau manquante"),
     ("ar/index.html", '<span data-l="ar">صفاقس</span></td><td class="m">', '<span data-l="ar">صفاقس</span></td><td class="m">1', "« en chiffres » : nombre faux pour Sfax dans l'accueil arabe (somme par gouvernorat ≠ total)"),
+    ("citerne/index.html", 'target="_blank" rel="noopener nofollow">Arkan', 'target="_blank" rel="noopener">Arkan', "page citerne : lien vers un magasin sans « nofollow »"),
+    ("de/citerne/index.html", '<g class="num"><circle cx="55" cy="74" r="10"/><text x="55" y="74">1</text></g>', '', "page citerne (allemand) : une pièce numérotée perdue sur le schéma"),
 ]
 IGNORER = shutil.ignore_patterns("node_modules", ".git", "_icone", "__pycache__")
 

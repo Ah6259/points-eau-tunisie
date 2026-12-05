@@ -171,3 +171,19 @@ Règles communes : `../../regles communes a tous les sites.md`.
 - Contrôle commun `audit_accueils.mjs` : avant, liens du pied à 21 px (D6) et menu du haut qui défile sans signe (D5) ; après : 0 défaut (accueil FR et ar/, 390 et 1280 px).
   Bloc « DESIGN.1 » avant la fin d'assets/style.css (`footer nav a{min-height:44px}`, `.deborde-fin` estompé au bout, aussi en arabe / ourdou) et d'assets/page.js
   (classe `deborde-fin` sur `.menu .wrap` tant qu'il reste à voir, `window.majDebordement`). Test « DESIGN.1 » de tools/test_site.mjs (vérifié par sabotage). VERSION 20261205a.
+
+## 05/12/2026 — page citerne/ (PE.CITERNE, demande d'Ahmed)
+- Page « Une citerne d'eau à la maison » (`citerne/` + 20 langues ; gabarit `tools/gabarits/citerne.html`, fabriqué une fois par un script : modifier
+  le gabarit puis `python tools/construire.py`) : principe en 2 lignes, schéma SVG DESSINÉ dans la page (classes `.ci-svg`, couleurs = variables
+  du site, mode sombre lisible ; étiquettes = `<tspan data-l>`, aria-label via data-aria-ar/en), 13 pièces numérotées (mêmes numéros que le
+  schéma), 8 étapes, tableaux « Quelle citerne ? » (≈ 100 L/personne/jour en coupure, guide KSB) et « Quel surpresseur ? » (0,5 / 0,75 / 1 CV),
+  « Où acheter ? » (prix relevés le 05/12/2026, SEULEMENT ceux de l'étude `points d'eau Tunisie/etude citerne surpresseur 2026-12-05.md` de
+  projets-ahmed ; Arkan et Brico Bouhlel sans prix ; liens `noopener nofollow`), FAQ (4 questions). Parties repliées (§ 66).
+- JSON-LD FAQPage : `<script type="application/ld+json" data-faq>` rempli à la construction depuis les `details.faq` de la page, dans la langue
+  de chaque page (`faq_jsonld()` / `faq_francaise()` de tools/pages_langues.py) : toute page peut s'en servir.
+- 80 textes ajoutés (assets/langues.js + tools/langues_plus/, traductions écrites par Claude, non relues). Menu (6 rubriques), pied, carte
+  sur l'accueil, ligne dans « Comment fonctionne le site ? » + FONCTIONS, test « PE.CITERNE » de test_site.mjs, 2 sabotages, 2 scénarios.
+- Menu : sur ordinateur (≥ 760 px) les rubriques passent à la ligne ; au téléphone, menu défilé jusqu'au bout = estompé au début
+  (`deborde-debut`, page.js). Version 20261205c. Les prix changent : les revérifier avant toute retouche de la page.
+- Vu en passant (non corrigé, autre page) : l'audit de design signale sur majels-et-puits/ des liens de 17 px de haut (D6).
+

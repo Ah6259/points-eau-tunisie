@@ -264,3 +264,83 @@
 263	Zaghouan
 264	Đóng
 265	Bản đồ để đặt điểm lấy nước
+266	Bồn chứa nước tại nhà
+267	Bồn nước gia đình
+268	Khi nước máy (SONEDE) bị cắt, một bồn chứa 300, 500 hoặc 1.000 lít cùng một máy bơm tăng áp vẫn cấp nước cho các vòi trong nhà. Dưới đây là sơ đồ, linh kiện, các bước và kích cỡ phù hợp.
+269	Nguyên lý tóm tắt
+270	Nước máy chảy vào bồn; van phao tự đóng khi bồn đầy. Máy bơm tăng áp hút nước từ bồn và đẩy nước có áp lực vào nhà, kể cả khi nước máy bị cắt.
+271	Sơ đồ đường nước
+272	Nước máy SONEDE
+273	Bồn chứa
+274	Máy bơm tăng áp
+275	Nhà
+276	Sơ đồ: nước máy SONEDE, bồn chứa, máy bơm tăng áp, nhà
+277	Các số tương ứng với danh sách linh kiện bên dưới. Nét đứt: đường tắt (by-pass) để dùng lại nước máy trực tiếp khi có nước.
+278	Các linh kiện cần mua
+279	<b>Van khóa</b>: khóa nước máy vào khi sửa chữa.
+280	<b>Van một chiều</b>: nước trong bồn không bao giờ chảy ngược vào đường ống nước máy.
+281	<b>Van phao</b> (thường 3/4"): cấp nước vào bồn và tự đóng khi đầy.
+282	<b>Bồn nhựa thực phẩm, không xuyên sáng</b>: 300, 500 hoặc 1.000 L, có nắp.
+283	<b>Ống tràn</b>: ống ở phía trên bồn xả nước thừa ra ngoài.
+284	<b>Van xả đáy</b>: vòi ở dưới để xả cạn và vệ sinh bồn.
+285	<b>Van đầu ra</b>: ngăn cách máy bơm với bồn chứa.
+286	<b>Máy bơm tăng áp</b> (tự mồi): tạo áp lực cho nước.
+287	<b>Bộ điều khiển áp (press-control)</b>: tự bật, tự tắt và ngắt khi bồn cạn (chống chạy khô). Hoặc: rơ-le áp suất + bình tích áp 24 L.
+288	<b>Van một chiều</b>: giữ áp lực trong đường ống của nhà.
+289	<b>Van giảm áp</b> (3 bar): cần khi dùng bơm 1 HP, loại có thể vượt quá 4 bar.
+290	<b>Van by-pass</b>: khi có nước trở lại, nước máy cấp thẳng vào nhà, không qua bơm.
+291	<b>Ổ cắm có tiếp địa và cầu dao chống giật 30 mA</b>: cho máy bơm, do thợ điện lắp.
+292	Các bước lắp đặt
+293	Chọn chỗ đặt: nơi râm mát, trên bệ chắc chắn và bằng phẳng (bồn 1.000 L đầy nặng hơn một tấn), gần đường nước vào.
+294	Đặt bồn <b>nhựa thực phẩm, không xuyên sáng</b> (ánh sáng làm rêu tảo phát triển), đậy nắp thật kín.
+295	Nối đường nước máy vào van phao, có van khóa và van một chiều. Lắp thêm ống tràn và van xả đáy.
+296	Đặt máy bơm <b>sau bồn chứa</b>, sát bồn và thấp hơn một chút. Không bao giờ nối bơm thẳng vào ống nước máy.
+297	Lắp bộ press-control (hoặc rơ-le áp suất và bình 24 L), van một chiều, và với bơm 1 HP thì thêm van giảm áp.
+298	Nối đầu ra vào đường ống của nhà và lắp đường by-pass cùng van của nó.
+299	Nhờ thợ điện đấu nối máy bơm: ổ cắm có tiếp địa và cầu dao chống giật 30 mA, che mưa cẩn thận.
+300	Đổ đầy bồn, xả hết không khí trong bơm và thử một vòi nước. Sau đó vệ sinh bồn một đến hai lần mỗi năm.
+301	Chọn bồn nào?
+302	Tính khoảng 100 đến 150 L mỗi người mỗi ngày (hướng dẫn của KSB). Khi mất nước, nếu dùng tiết kiệm (khoảng 100 L mỗi ngày):
+303	Số người
+304	1 ngày
+305	2 ngày
+306	3 ngày
+307	2 người
+308	4 người
+309	6 người
+310	300 L
+311	500 L
+312	1.000 L
+313	2 × 1.000 L
+314	Dùng bình thường (150 L mỗi ngày): chọn cỡ lớn hơn một bậc. Mất nước lâu hơn: nối hai bồn với nhau.
+315	Chọn máy bơm nào?
+316	Công suất bơm chủ yếu tùy vào ngôi nhà (số vòi mở cùng lúc, số tầng), không tùy vào bồn. Bồn quyết định bạn cầm cự được bao lâu.
+317	Nhà bạn
+318	Bếp + 1 phòng tắm
+319	2 phòng tắm hoặc một tầng lầu
+320	2 đến 3 tầng hoặc nhiều vòi cùng lúc
+321	0,5 HP
+322	0,75 HP
+323	1 HP + van giảm áp
+324	1 HP + van giảm áp (bồn nhanh cạn)
+325	0,5 HP ≈ 370 W, tối đa khoảng 40 L/phút; 0,75 HP ≈ 550 W; 1 HP ≈ 750 W, tối đa khoảng 90 L/phút. Áp lực dễ chịu: 2 đến 3 bar. Nếu phân vân, chọn loại mạnh hơn một chút. Đầu nối: cùng đường kính với cửa vào và cửa ra của bơm (thường là 1").
+326	Mua ở đâu?
+327	Giá ghi nhận ngày 5/12/2026 trên trang web của các cửa hàng. Giá có thể thay đổi: hãy kiểm tra trên trang web.
+328	bồn Rotosat 250 L: 359 DT, 500 L: 515 DT, 1.000 L: 1.290 DT; máy bơm tăng áp 0,5 HP: 269 DT, 1 HP: 619 DT; van giảm áp: 49 DT; press-control: 59 DT; bộ bồn + bơm từ 1.065,90 DT.
+329	máy bơm 0,5 HP: 175 DT, 0,7 HP: 245 DT, 1 HP: 360 DT; press-control: 60 DT; van phao 3/4": 30 DT.
+330	máy bơm và bơm tăng áp: xem giá trên trang web.
+331	bồn nhựa thực phẩm: xem giá trên trang web.
+332	bồn nằm ngang 1.000 L: 712,800 DT.
+333	trang so sánh giá máy bơm nước ở Tunisia (từ 167 DT).
+334	Câu hỏi thường gặp
+335	Tôi có thể nối máy bơm thẳng vào ống của SONEDE không?
+336	Không. Bơm sẽ hút nước từ đường ống làm hàng xóm thiếu nước, và có thể chạy khô khi mất nước. Bơm luôn được đặt sau bồn chứa.
+337	Gia đình 4 người cần bồn cỡ nào?
+338	Khoảng 500 L cho một ngày mất nước và 1.000 L cho hai ngày, nếu dùng tiết kiệm (khoảng 100 L mỗi người mỗi ngày).
+339	Nước trong bồn có uống được không?
+340	Nước vẫn có thể uống được nếu bồn là loại thực phẩm, không xuyên sáng, đậy kín và được vệ sinh một đến hai lần mỗi năm. Nếu nghi ngờ, hãy đun sôi trước khi uống.
+341	Có cần van giảm áp không?
+342	Với bơm 1 HP thì có: áp lực có thể vượt quá 4 bar. Van giảm áp chỉnh khoảng 3 bar sẽ bảo vệ vòi nước và bình nóng lạnh.
+343	Đây là thông tin chung: hãy hỏi ý kiến thợ nước, và giao phần đấu nối điện cho thợ điện.
+344	Mất nước: bồn 300 đến 1.000 L và máy bơm tăng áp. Sơ đồ, linh kiện, các bước và kích cỡ.
+345	Trang « Bồn chứa nước tại nhà »: khi mất nước, sơ đồ bồn + máy bơm tăng áp, linh kiện, các bước, kích cỡ phù hợp và nơi mua.

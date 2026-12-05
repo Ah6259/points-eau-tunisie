@@ -264,3 +264,83 @@
 263	Zaghouan
 264	Închide
 265	Hartă pentru a plasa punctul de apă
+266	Un rezervor de apă acasă
+267	Rezervor acasă
+268	Când apa de la rețea (SONEDE) se oprește, un rezervor de 300, 500 sau 1.000 de litri și o pompă de presiune continuă să alimenteze robinetele casei. Iată circuitul, piesele, pașii și mărimile potrivite.
+269	Principiul pe scurt
+270	Apa de la rețea umple rezervorul; un robinet cu flotor îl închide când este plin. Pompa de presiune ia apa din rezervor și o trimite sub presiune în casă, chiar și când rețeaua este oprită.
+271	Circuitul în imagine
+272	Rețea SONEDE
+273	Rezervor
+274	Pompă de presiune
+275	Casă
+276	Schema circuitului: rețea SONEDE, rezervor, pompă de presiune, casă
+277	Numerele trimit la lista de piese de mai jos. Linia punctată: by-pass-ul, pentru a reveni la apa direct din rețea când aceasta revine.
+278	Piesele de cumpărat
+279	<b>Robinet de închidere</b>: oprește intrarea din rețea pentru lucrări.
+280	<b>Clapetă de sens</b>: apa din rezervor nu se întoarce niciodată în rețea.
+281	<b>Robinet cu flotor</b> (adesea 3/4"): umple rezervorul și se închide când este plin.
+282	<b>Rezervor alimentar opac</b>: 300, 500 sau 1.000 L, cu capac.
+283	<b>Preaplin</b>: o țeavă în partea de sus a rezervorului evacuează apa în exces.
+284	<b>Golire</b>: un robinet jos pentru a goli și curăța rezervorul.
+285	<b>Robinet de ieșire</b>: izolează pompa de rezervor.
+286	<b>Pompă de presiune</b> (autoamorsantă): pune apa sub presiune.
+287	<b>Press-control</b>: pornire și oprire automate, și oprire dacă rezervorul e gol (protecție la mersul în gol). Sau: presostat + vas cu membrană de 24 L.
+288	<b>Clapetă de sens</b>: păstrează presiunea în țevile casei.
+289	<b>Reductor de presiune</b> (3 bar): util la o pompă de 1 CP, care poate depăși 4 bar.
+290	<b>Robinet de by-pass</b>: când apa revine, rețeaua alimentează casa direct, fără pompă.
+291	<b>Priză cu împământare și disjunctor diferențial de 30 mA</b>: pentru pompă, montate de un electrician.
+292	Pașii instalării
+293	Alegeți locul: la umbră, pe un soclu solid și plan (un rezervor plin de 1.000 L cântărește peste o tonă), aproape de intrarea apei.
+294	Puneți un rezervor <b>alimentar și opac</b> (lumina face să crească alge), cu capacul bine închis.
+295	Legați intrarea de la rețea la robinetul cu flotor, cu un robinet de închidere și o clapetă de sens. Adăugați preaplinul și golirea.
+296	Puneți pompa <b>după rezervor</b>, foarte aproape și puțin mai jos decât el. Nu o legați niciodată direct la țeava rețelei.
+297	Adăugați press-control-ul (sau presostatul și vasul de 24 L), o clapetă de sens și, la o pompă de 1 CP, un reductor de presiune.
+298	Legați ieșirea la țevile casei și montați by-pass-ul cu robinetul lui.
+299	Cereți unui electrician să conecteze pompa: priză cu împământare și disjunctor diferențial de 30 mA, ferite de ploaie.
+300	Umpleți rezervorul, scoateți aerul din pompă și încercați un robinet. Apoi curățați rezervorul o dată sau de două ori pe an.
+301	Ce rezervor?
+302	Se socotesc cam 100–150 L de persoană pe zi (ghidul KSB). În timpul unei întreruperi, economisind apa (cam 100 L pe zi):
+303	Persoane
+304	1 zi
+305	2 zile
+306	3 zile
+307	2 persoane
+308	4 persoane
+309	6 persoane
+310	300 L
+311	500 L
+312	1.000 L
+313	2 × 1.000 L
+314	La consum normal (150 L pe zi): alegeți mărimea următoare. Pentru întreruperi mai lungi, legați două rezervoare.
+315	Ce pompă?
+316	Puterea depinde mai ales de casă (robinete deschise în același timp, etaje), nu de rezervor. Rezervorul hotărăște cât timp rezistați.
+317	Casa dvs.
+318	Bucătărie + 1 baie
+319	2 băi sau un etaj
+320	2–3 etaje sau mai multe robinete deodată
+321	0,5 CP
+322	0,75 CP
+323	1 CP + reductor
+324	1 CP + reductor (rezervorul se golește repede)
+325	0,5 CP ≈ 370 W, până la circa 40 L/min; 0,75 CP ≈ 550 W; 1 CP ≈ 750 W, până la circa 90 L/min. Presiune confortabilă: 2–3 bar. Dacă aveți îndoieli, luați una puțin mai puternică. Racorduri: același diametru ca intrarea și ieșirea pompei (adesea 1").
+326	De unde cumpărați?
+327	Prețuri notate pe 5 decembrie 2026 pe site-urile magazinelor. Prețurile se schimbă: verificați pe site.
+328	rezervoare Rotosat 250 L: 359 DT, 500 L: 515 DT, 1.000 L: 1.290 DT; pompe de presiune 0,5 CP: 269 DT, 1 CP: 619 DT; reductor de presiune: 49 DT; press-control: 59 DT; pachet rezervor + pompă de la 1.065,90 DT.
+329	motopompe 0,5 CP: 175 DT, 0,7 CP: 245 DT, 1 CP: 360 DT; press-control: 60 DT; robinet cu flotor 3/4": 30 DT.
+330	pompe și pompe de presiune: vedeți prețurile pe site.
+331	rezervoare alimentare: vedeți prețurile pe site.
+332	rezervor orizontal de 1.000 L: 712,800 DT.
+333	comparator de prețuri pentru pompe de apă în Tunisia (de la 167 DT).
+334	Întrebări frecvente
+335	Pot lega pompa direct la țeava SONEDE?
+336	Nu. Pompa ar trage apa din rețea în dauna vecinilor și ar putea merge în gol când apa se oprește. Se pune mereu după rezervor.
+337	Ce mărime de rezervor pentru o familie de 4 persoane?
+338	Cam 500 L pentru o întrerupere de o zi și 1.000 L pentru două zile, economisind apa (cam 100 L de persoană pe zi).
+339	Este apa din rezervor potabilă?
+340	Poate rămâne potabilă dacă rezervorul este alimentar, opac, bine închis și curățat o dată sau de două ori pe an. Dacă aveți îndoieli, fierbeți-o înainte de a o bea.
+341	Este nevoie de un reductor de presiune?
+342	Cu o pompă de 1 CP, da: poate depăși 4 bar. Un reductor reglat la circa 3 bar protejează robinetele și boilerul.
+343	Acestea sunt indicații generale: cereți sfatul unui instalator și lăsați conectarea electrică pe seama unui electrician.
+344	Întreruperi de apă: rezervor de 300–1.000 L și pompă de presiune. Schemă, piese, pași și mărimi.
+345	Pagina « Un rezervor de apă acasă »: când se oprește apa, circuitul rezervor + pompă în schemă, piesele, pașii, mărimile potrivite și de unde cumpărați.

@@ -264,3 +264,83 @@
 263	Zaghouan
 264	Chiudi
 265	Mappa per collocare il punto d'acqua
+266	Un serbatoio d'acqua in casa
+267	Serbatoio in casa
+268	Quando l'acqua di rete (SONEDE) viene interrotta, un serbatoio da 300, 500 o 1.000 litri e un'autoclave continuano ad alimentare i rubinetti di casa. Ecco il circuito, i pezzi, le fasi e le misure giuste.
+269	Il principio in breve
+270	L'acqua di rete riempie il serbatoio; un rubinetto a galleggiante lo chiude quando è pieno. L'autoclave prende l'acqua dal serbatoio e la manda in pressione in casa, anche quando la rete è interrotta.
+271	Il circuito in figura
+272	Rete SONEDE
+273	Serbatoio
+274	Autoclave
+275	Casa
+276	Schema del circuito: rete SONEDE, serbatoio, autoclave, casa
+277	I numeri rimandano all'elenco dei pezzi qui sotto. Tratteggiato: il by-pass, per tornare all'acqua diretta di rete quando ritorna.
+278	I pezzi da comprare
+279	<b>Rubinetto d'arresto</b>: chiude l'arrivo della rete per i lavori.
+280	<b>Valvola di non ritorno</b>: l'acqua del serbatoio non torna mai nella rete.
+281	<b>Rubinetto a galleggiante</b> (spesso 3/4"): riempie il serbatoio e si chiude quando è pieno.
+282	<b>Serbatoio alimentare opaco</b>: 300, 500 o 1.000 L, con coperchio.
+283	<b>Troppopieno</b>: un tubo in alto sul serbatoio scarica l'acqua in eccesso.
+284	<b>Scarico</b>: un rubinetto in basso per svuotare e pulire il serbatoio.
+285	<b>Valvola di uscita</b>: isola l'autoclave dal serbatoio.
+286	<b>Autoclave</b> (pompa autoadescante): mette l'acqua in pressione.
+287	<b>Press-control</b>: avvio e arresto automatici, e arresto se il serbatoio è vuoto (protezione contro la marcia a secco). Oppure: pressostato + vaso a membrana da 24 L.
+288	<b>Valvola di non ritorno</b>: mantiene la pressione nei tubi di casa.
+289	<b>Riduttore di pressione</b> (3 bar): utile con una pompa da 1 CV, che può superare 4 bar.
+290	<b>Valvola di by-pass</b>: quando l'acqua torna, la rete alimenta la casa direttamente, senza pompa.
+291	<b>Presa con messa a terra e interruttore differenziale da 30 mA</b>: per la pompa, installati da un elettricista.
+292	Le fasi dell'installazione
+293	Scegliete il posto: all'ombra, su una base solida e piana (un serbatoio da 1.000 L pieno pesa più di una tonnellata), vicino all'arrivo dell'acqua.
+294	Mettete un serbatoio <b>alimentare e opaco</b> (la luce fa crescere le alghe), con il coperchio ben chiuso.
+295	Collegate l'arrivo della rete al rubinetto a galleggiante, con un rubinetto d'arresto e una valvola di non ritorno. Aggiungete troppopieno e scarico.
+296	Mettete l'autoclave <b>dopo il serbatoio</b>, vicinissima e un po' più in basso. Non collegatela mai direttamente al tubo della rete.
+297	Aggiungete il press-control (o il pressostato e il vaso da 24 L), una valvola di non ritorno e, con una pompa da 1 CV, un riduttore di pressione.
+298	Collegate l'uscita ai tubi di casa e montate il by-pass con la sua valvola.
+299	Fate collegare la pompa da un elettricista: presa con messa a terra e differenziale da 30 mA, al riparo dalla pioggia.
+300	Riempite il serbatoio, sfiatate l'aria dalla pompa e provate un rubinetto. Poi pulite il serbatoio una o due volte l'anno.
+301	Quale serbatoio?
+302	Si contano circa 100-150 L a persona al giorno (guida KSB). Durante un'interruzione, risparmiando acqua (circa 100 L al giorno):
+303	Persone
+304	1 giorno
+305	2 giorni
+306	3 giorni
+307	2 persone
+308	4 persone
+309	6 persone
+310	300 L
+311	500 L
+312	1.000 L
+313	2 × 1.000 L
+314	Uso normale (150 L al giorno): prendete la misura superiore. Per interruzioni più lunghe, collegate due serbatoi.
+315	Quale autoclave?
+316	La potenza dipende soprattutto dalla casa (rubinetti aperti insieme, piani), non dal serbatoio. Il serbatoio decide per quanto tempo resistete.
+317	La vostra casa
+318	Cucina + 1 bagno
+319	2 bagni o un piano
+320	2-3 piani o più rubinetti insieme
+321	0,5 CV
+322	0,75 CV
+323	1 CV + riduttore
+324	1 CV + riduttore (serbatoio presto vuoto)
+325	0,5 CV ≈ 370 W, fino a circa 40 L/min; 0,75 CV ≈ 550 W; 1 CV ≈ 750 W, fino a circa 90 L/min. Pressione comoda: 2-3 bar. Nel dubbio, prendete un po' più potente. Raccordi: stesso diametro dell'entrata e dell'uscita della pompa (spesso 1").
+326	Dove comprare?
+327	Prezzi rilevati il 5 dicembre 2026 sui siti dei negozi. I prezzi cambiano: verificate sul sito.
+328	serbatoi Rotosat 250 L: 359 DT, 500 L: 515 DT, 1.000 L: 1.290 DT; autoclavi 0,5 CV: 269 DT, 1 CV: 619 DT; riduttore di pressione: 49 DT; press-control: 59 DT; kit serbatoio + autoclave da 1.065,90 DT.
+329	motopompe 0,5 CV: 175 DT, 0,7 CV: 245 DT, 1 CV: 360 DT; press-control: 60 DT; rubinetto a galleggiante 3/4": 30 DT.
+330	pompe e autoclavi: prezzi sul sito.
+331	serbatoi alimentari: prezzi sul sito.
+332	serbatoio orizzontale da 1.000 L: 712,800 DT.
+333	comparatore di prezzi delle pompe d'acqua in Tunisia (da 167 DT).
+334	Domande frequenti
+335	Posso collegare l'autoclave direttamente al tubo della SONEDE?
+336	No. La pompa tirerebbe l'acqua dalla rete a scapito dei vicini e potrebbe girare a secco quando l'acqua manca. Va sempre dopo il serbatoio.
+337	Che misura di serbatoio per una famiglia di 4 persone?
+338	Circa 500 L per un'interruzione di un giorno e 1.000 L per due giorni, risparmiando acqua (circa 100 L a persona al giorno).
+339	L'acqua del serbatoio è potabile?
+340	Può restarlo se il serbatoio è alimentare, opaco, ben chiuso e pulito una o due volte l'anno. Nel dubbio, fatela bollire prima di berla.
+341	Serve un riduttore di pressione?
+342	Con una pompa da 1 CV, sì: può superare 4 bar. Un riduttore regolato verso 3 bar protegge i rubinetti e lo scaldabagno.
+343	Sono indicazioni generali: chiedete consiglio a un idraulico e affidate il collegamento elettrico a un elettricista.
+344	Interruzioni d'acqua: serbatoio da 300 a 1.000 L e autoclave. Schema, pezzi, fasi e misure.
+345	Pagina « Un serbatoio d'acqua in casa »: quando manca l'acqua, il circuito serbatoio + autoclave in uno schema, i pezzi, le fasi, le misure giuste e dove comprare.

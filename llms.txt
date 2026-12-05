@@ -9,6 +9,7 @@ Langues : 21 langues (une adresse par langue : /en/, /ar/, /tr/…).
 
 - [About and method](https://eau.clicvia.com/en/a-propos/) : A free, independent website to find water, in Tunisia and around the world, and help others find it.
 - [Water in the Quran and Sunnah](https://eau.clicvia.com/en/coran-et-eau/) : Building a majel, maintaining a fountain or pointing out a spring is “giving water to drink”: the best charity according to the Prophet ﷺ. The texts are in Arabic, with the translation of their meanin
+- [A water tank at home](https://eau.clicvia.com/en/citerne/) : When the mains water (SONEDE) is cut off, a 300, 500 or 1,000 litre tank and a booster pump keep the taps running: circuit diagram, parts, installation steps, sizing tables and where to buy in Tunisia.
 - [Majels and wells in Tunisia](https://eau.clicvia.com/en/majels-et-puits/) : For centuries, people in Tunisia have collected rainwater in underground cisterns (majels, fesguias), dug wells and shared oasis water by the clock. Many of these techniques are still in use today. He
 
 ## Données fraîches (JSON, lisibles par une machine)

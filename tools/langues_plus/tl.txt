@@ -264,3 +264,83 @@
 263	Zaghouan
 264	Isara
 265	Mapa para ilagay ang mapagkukunan ng tubig
+266	Tangke ng tubig sa bahay
+267	Tangke sa bahay
+268	Kapag naputol ang tubig mula sa linya (SONEDE), ang tangke na 300, 500 o 1,000 litro at isang booster pump ay patuloy na nagbibigay ng tubig sa mga gripo ng bahay. Narito ang daloy, mga piyesa, mga hakbang at tamang laki.
+269	Ang prinsipyo sa madaling salita
+270	Pinupuno ng tubig mula sa linya ang tangke; isinasara ito ng gripo na may boya kapag puno na. Kinukuha ng booster pump ang tubig sa tangke at ipinapadala ito nang may presyon sa bahay, kahit putol ang linya.
+271	Ang daloy sa larawan
+272	Linya ng SONEDE
+273	Tangke
+274	Booster pump
+275	Bahay
+276	Diagrama ng daloy: linya ng SONEDE, tangke, booster pump, bahay
+277	Ang mga numero ay tumutugma sa listahan ng mga piyesa sa ibaba. Putol-putol na linya: ang by-pass, para bumalik sa direktang tubig ng linya kapag bumalik ito.
+278	Mga piyesang bibilhin
+279	<b>Stop valve</b>: isinasara ang tubig mula sa linya habang may trabaho.
+280	<b>Check valve</b>: hindi kailanman bumabalik sa linya ang tubig ng tangke.
+281	<b>Gripo na may boya</b> (madalas 3/4"): pinupuno ang tangke at sumasara kapag puno na.
+282	<b>Malabong tangke na pang-pagkain (food grade)</b>: 300, 500 o 1,000 L, may takip.
+283	<b>Overflow</b>: isang tubo sa itaas ng tangke ang naglalabas ng sobrang tubig.
+284	<b>Drain</b>: gripo sa ibaba para ubusin at linisin ang tangke.
+285	<b>Outlet valve</b>: inihihiwalay ang booster pump sa tangke.
+286	<b>Booster pump</b> (self-priming): nagbibigay ng presyon sa tubig.
+287	<b>Press-control</b>: awtomatikong bukas at sara, at humihinto kapag ubos ang tangke (proteksyon sa pagtakbong walang tubig). O kaya: pressure switch + bladder tank na 24 L.
+288	<b>Check valve</b>: pinapanatili ang presyon sa mga tubo ng bahay.
+289	<b>Pressure reducer</b> (3 bar): kapaki-pakinabang sa pump na 1 HP, na puwedeng lumampas sa 4 bar.
+290	<b>By-pass valve</b>: kapag bumalik ang tubig, diretso nang pinapadaloy ng linya sa bahay, nang walang pump.
+291	<b>Saksakang may ground at 30 mA na residual-current breaker</b>: para sa pump, ikinakabit ng elektrisyan.
+292	Mga hakbang sa pagkabit
+293	Piliin ang lugar: sa lilim, sa matibay at patag na patungan (ang punong tangke na 1,000 L ay mahigit isang tonelada), malapit sa pasukan ng tubig.
+294	Maglagay ng tangke na <b>food grade at malabo</b> (pinapatubo ng liwanag ang lumot), na mahigpit ang takip.
+295	Ikabit ang pasukan ng linya sa gripong may boya, kasama ang stop valve at check valve. Idagdag ang overflow at drain.
+296	Ilagay ang booster pump <b>pagkatapos ng tangke</b>, malapit at medyo mas mababa rito. Huwag itong ikabit nang direkta sa tubo ng linya.
+297	Idagdag ang press-control (o ang pressure switch at tangke na 24 L), isang check valve at, kung 1 HP ang pump, isang pressure reducer.
+298	Ikonekta ang labasan sa mga tubo ng bahay at ikabit ang by-pass kasama ang valve nito.
+299	Ipakabit sa elektrisyan ang kuryente ng pump: saksakang may ground at 30 mA na residual-current breaker, nakasilong sa ulan.
+300	Punuin ang tangke, alisin ang hangin sa pump at subukan ang isang gripo. Pagkatapos, linisin ang tangke isa o dalawang beses sa isang taon.
+301	Aling tangke?
+302	Bilangin ang mga 100 hanggang 150 L bawat tao bawat araw (gabay ng KSB). Habang may putol, kung nagtitipid (mga 100 L bawat araw):
+303	Tao
+304	1 araw
+305	2 araw
+306	3 araw
+307	2 tao
+308	4 tao
+309	6 tao
+310	300 L
+311	500 L
+312	1,000 L
+313	2 × 1,000 L
+314	Karaniwang gamit (150 L bawat araw): piliin ang mas malaking sukat. Para sa mas mahabang putol, pagdugtungin ang dalawang tangke.
+315	Aling booster pump?
+316	Ang lakas ay nakadepende higit sa lahat sa bahay (mga gripong sabay na bukas, mga palapag), hindi sa tangke. Ang tangke ang nagpapasya kung gaano katagal kayo tatagal.
+317	Inyong bahay
+318	Kusina + 1 banyo
+319	2 banyo o isang palapag
+320	2 hanggang 3 palapag o ilang gripo nang sabay
+321	0.5 HP
+322	0.75 HP
+323	1 HP + reducer
+324	1 HP + reducer (mabilis maubos ang tangke)
+325	0.5 HP ≈ 370 W, hanggang mga 40 L/min; 0.75 HP ≈ 550 W; 1 HP ≈ 750 W, hanggang mga 90 L/min. Komportableng presyon: 2 hanggang 3 bar. Kung may duda, pumili ng bahagyang mas malakas. Mga dugtungan: kapareho ng diyametro ng pasukan at labasan ng pump (madalas 1").
+326	Saan bibili?
+327	Mga presyong naitala noong Disyembre 5, 2026 sa mga website ng tindahan. Nagbabago ang presyo: tingnan sa website.
+328	mga tangkeng Rotosat 250 L: 359 DT, 500 L: 515 DT, 1,000 L: 1,290 DT; booster pump 0.5 HP: 269 DT, 1 HP: 619 DT; pressure reducer: 49 DT; press-control: 59 DT; pakete ng tangke + pump mula 1,065.90 DT.
+329	mga motor pump 0.5 HP: 175 DT, 0.7 HP: 245 DT, 1 HP: 360 DT; press-control: 60 DT; gripong may boya na 3/4": 30 DT.
+330	mga pump at booster pump: tingnan ang presyo sa website.
+331	mga tangkeng food grade: tingnan ang presyo sa website.
+332	pahigang tangke na 1,000 L: 712.800 DT.
+333	paghahambing ng presyo ng water pump sa Tunisia (mula 167 DT).
+334	Mga madalas itanong
+335	Puwede bang ikabit ang booster pump nang direkta sa tubo ng SONEDE?
+336	Hindi. Hihigupin ng pump ang tubig ng linya na makakaapekto sa mga kapitbahay, at maaari itong tumakbo nang walang tubig kapag naputol ang tubig. Palagi itong inilalagay pagkatapos ng tangke.
+337	Anong laki ng tangke para sa pamilyang may 4 na tao?
+338	Mga 500 L para sa isang araw na putol at 1,000 L para sa dalawang araw, kung nagtitipid (mga 100 L bawat tao bawat araw).
+339	Ligtas bang inumin ang tubig sa tangke?
+340	Maaari itong manatiling ligtas kung food grade, malabo, mahigpit na sarado ang tangke at nililinis isa o dalawang beses sa isang taon. Kung may duda, pakuluan muna bago inumin.
+341	Kailangan ba ng pressure reducer?
+342	Kung 1 HP ang pump, oo: puwedeng lumampas ito sa 4 bar. Ang reducer na nakatakda sa mga 3 bar ay nagpoprotekta sa mga gripo at sa water heater.
+343	Pangkalahatang gabay lamang ito: humingi ng payo sa tubero, at ipaubaya ang kuryente sa elektrisyan.
+344	Putol ng tubig: tangke na 300 hanggang 1,000 L at booster pump. Diagrama, mga piyesa, hakbang at sukat.
+345	Pahinang « Tangke ng tubig sa bahay »: kapag naputol ang tubig, ang daloy ng tangke + booster pump sa diagrama, mga piyesa, hakbang, tamang sukat at saan bibili.

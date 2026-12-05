@@ -5,6 +5,7 @@ const MENU_SITE = [
   ["", "Carte", "الخريطة", "Map"],
   ["#signaler", "Signaler un point d'eau", "أضف نقطة ماء", "Report a water point"],
   ["majels-et-puits/", "Majels et puits en Tunisie", "المواجل والآبار في تونس", "Majels and wells in Tunisia"],
+  ["citerne/", "Citerne à la maison", "خزّان الماء المنزلي", "Home water tank"],
   ["coran-et-eau/", "Le Coran et l'eau", "الماء في القرآن", "Quran & water"],
   ["a-propos/", "À propos", "من نحن", "About"]
 ];
@@ -110,6 +111,7 @@ const MENU_SITE = [
           <a href="${rp || "./"}">${T("Carte des points d'eau", "خريطة نقاط الماء", "Water points map")}</a>
           <a href="${rp}#signaler">${T("Signaler un point d'eau", "أضف نقطة ماء", "Report a water point")}</a>
           <a href="${rp}majels-et-puits/">${T("Majels et puits en Tunisie", "المواجل والآبار في تونس", "Majels and wells in Tunisia")}</a>
+          <a href="${rp}citerne/">${T("Une citerne d'eau à la maison", "خزّان ماء في البيت", "A water tank at home")}</a>
           <a href="${rp}coran-et-eau/">${T("Le Coran et la Sunna sur l'eau", "الماء في القرآن والسنة", "Water in the Quran and Sunnah")}</a>
           <a href="${rp}a-propos/">${T("Comment fonctionne le site ?", "كيف يعمل الموقع؟", "How does the site work?")}</a>
           <a href="${rp}#avis">${T("Votre avis", "رأيك", "Your feedback")}</a>
@@ -287,6 +289,7 @@ document.addEventListener("click", e => {
     document.querySelectorAll(SEL).forEach(function (el) {
       var reste = el.scrollWidth - el.clientWidth - Math.abs(el.scrollLeft);
       el.classList.toggle("deborde-fin", reste > 4);
+      el.classList.toggle("deborde-debut", Math.abs(el.scrollLeft) > 4);   // 05/12/2026 : menu défilé jusqu'au bout (page citerne/) : estompé au début
     });
   }
   window.majDebordement = maj;                                    // crochet des tests
