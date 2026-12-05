@@ -401,3 +401,13 @@
 400	Nu sunt incluse: țevi, racorduri, piese fără preț și manopera.
 401	Indicații generale: cereți verificarea unui instalator.
 402	Calculatorul « Ce trebuie cumpărat? » (pagina rezervorului): indicați băile (sau suprafața), etajele, persoanele, rezervorul pe care îl aveți și întreruperile obișnuite; rezervorul, pompa și lista de cumpărături cu prețuri se calculează singure.
+403	Cum funcționează?
+404	Când curge apa de la rețea
+405	În timpul întreruperii
+406	Apa de la rețea umple rezervorul
+407	Rezervorul păstrează apă de rezervă
+408	Hidroforul împinge apa
+409	Robinetele curg, chiar și în timpul întreruperii
+410	Plutitorul oprește apa când rezervorul e plin
+411	Circuitul detaliat (pentru instalator)
+412	Imagine simplă « Cum funcționează? » (pagina rezervorului): apa de la rețea, rezervorul și plutitorul său, hidroforul și robinetele, în 4 pași, când curge apa și în timpul întreruperii.

@@ -199,3 +199,14 @@ Règles communes : `../../regles communes a tous les sites.md`.
   sur la même règle. Test « citerne, calculateur » de test_site.mjs (cas d'Ahmed + tableaux = règles + ar/de), sabotage « litresParJour 150 », 2 scénarios du
   visiteur simulé, FONCTIONS + ligne dans « Comment fonctionne le site ? ». 57 textes ajoutés (Claude, non relus). Pas de bouton « Partager mon résultat ».
 - § 77 : liens des listes `.sources` à 24 px de haut (majels-et-puits/ : 19 liens de 17 px) ; audit design 0 défaut. VERSION 20261205d.
+
+## 05/12/2026 — image simple « Comment ça marche ? » sur citerne/ (Ahmed : « le schéma est pour les techniciens ; une image que TOUT LE MONDE comprend » + « n'oublie pas le flotteur »)
+- `section#en-image` entre le principe et le calculateur : 2 vignettes SVG en aplats (« Quand l'eau de la ville coule » / « Pendant la coupure », conduite
+  barrée d'une croix, niveau plus bas) : immeubles de la ville, conduite bleue, GRANDE citerne avec son niveau et son FLOTTEUR (boule dorée sur un bras, à
+  l'arrivée en haut), surpresseur (éclair Tabler, MIT), maison avec douche qui coule et baignoire (Tabler, MIT), flèches bleues, gros numéros 1-4. AUCUN texte
+  dans les dessins (`aria-hidden`, classe `ci-simple-svg`, jamais `ci-svg` : le calculateur entoure les `.ci-svg g.num`) ; phrases en HTML (`ol.ci-simple-etapes`,
+  4 étapes + ligne du flotteur avec son icône). Couleurs : variables du site + `--ci-eau`, `--ci-eau-clair`, `--ci-ville`, `--ci-alerte` (mode sombre redéfini).
+  Vignettes générées une fois par un script (dans le gabarit tools/gabarits/citerne.html : modifier le gabarit). Schéma technique renommé « Le circuit détaillé
+  (pour le plombier) », REPLIÉ (§ 66, pastille 13), toujours entouré par le calculateur. 10 textes ajoutés (Claude, non relus), ligne « Image simple » dans
+  « Comment fonctionne le site ? » + FONCTIONS. Test « citerne, image simple » (21 langues : avant le schéma, flotteur dessiné, aucun texte figé, 4 étapes +
+  flotteur traduits), 2 sabotages, scénario du visiteur simulé ; le scénario du schéma arabe l'ouvre d'abord. VERSION 20261205e.

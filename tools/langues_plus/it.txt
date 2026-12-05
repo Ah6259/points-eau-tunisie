@@ -401,3 +401,13 @@
 400	Non contati: tubi, raccordi, pezzi senza prezzo e manodopera.
 401	Indicazioni generali: fai controllare da un idraulico.
 402	Calcolatore « Cosa bisogna comprare? » (pagina del serbatoio): indichi bagni (o superficie), piani, persone, il serbatoio che hai già e le interruzioni abituali; serbatoio, autoclave e lista della spesa con i prezzi si calcolano da soli.
+403	Come funziona?
+404	Quando l'acqua della rete scorre
+405	Durante l'interruzione
+406	L'acqua della rete riempie il serbatoio
+407	Il serbatoio tiene l'acqua di riserva
+408	L'autoclave spinge l'acqua
+409	I rubinetti scorrono, anche durante l'interruzione
+410	Il galleggiante chiude l'acqua quando il serbatoio è pieno
+411	Il circuito dettagliato (per l'idraulico)
+412	Immagine semplice « Come funziona? » (pagina del serbatoio): l'acqua della rete, il serbatoio e il suo galleggiante, l'autoclave e i rubinetti, in 4 passi, con l'acqua e durante l'interruzione.

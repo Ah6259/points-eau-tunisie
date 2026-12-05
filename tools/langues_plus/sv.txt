@@ -401,3 +401,13 @@
 400	Inte medräknat: rör, kopplingar, delar utan pris och arbete.
 401	Allmänna råd: låt en rörmokare kontrollera.
 402	Räknaren « Vad behöver man köpa? » (tanksidan): du anger badrum (eller yta), våningar, personer, tanken du redan har och vanliga avbrott; tank, pump och inköpslista med priser räknas ut av sig själva.
+403	Hur fungerar det?
+404	När kommunalt vatten rinner
+405	Under avbrottet
+406	Kommunalt vatten fyller tanken
+407	Tanken sparar vatten i reserv
+408	Tryckpumpen trycker ut vattnet
+409	Kranarna rinner, även under avbrottet
+410	Flottören stänger vattnet när tanken är full
+411	Den detaljerade kretsen (för rörmokaren)
+412	Enkel bild « Hur fungerar det? » (tanksidan): kommunalt vatten, tanken och dess flottör, tryckpumpen och kranarna i 4 steg, när vattnet rinner och under avbrottet.

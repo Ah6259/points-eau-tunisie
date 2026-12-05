@@ -22,6 +22,8 @@ SABOTAGES = [
     ("ar/index.html", '<span data-l="ar">صفاقس</span></td><td class="m">', '<span data-l="ar">صفاقس</span></td><td class="m">1', "« en chiffres » : nombre faux pour Sfax dans l'accueil arabe (somme par gouvernorat ≠ total)"),
     ("citerne/index.html", 'target="_blank" rel="noopener nofollow">Arkan', 'target="_blank" rel="noopener">Arkan', "page citerne : lien vers un magasin sans « nofollow »"),
     ("assets/citerne.js", "litresParJour: 100,", "litresParJour: 150,", "calculateur de la page citerne : règle changée sans changer le tableau « Quelle citerne ? »"),
+    ("de/citerne/index.html", "Der Schwimmer stoppt das Wasser, wenn der Tank voll ist", "Le flotteur ferme l'eau quand la citerne est pleine", "page citerne (allemand) : étiquette du flotteur restée en français"),
+    ("it/citerne/index.html", '<g class="etape"><circle cx="100" cy="146" r="15"/><text x="100" y="146">2</text></g>', '<g class="etape"><circle cx="100" cy="146" r="15"/><text x="100" y="146">Citerne</text></g>', "page citerne (italien) : texte français figé dans l'image simple"),
     ("de/citerne/index.html", '<g class="num"><circle cx="55" cy="74" r="10"/><text x="55" y="74">1</text></g>', '', "page citerne (allemand) : une pièce numérotée perdue sur le schéma"),
 ]
 IGNORER = shutil.ignore_patterns("node_modules", ".git", "_icone", "__pycache__")

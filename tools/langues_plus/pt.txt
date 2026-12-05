@@ -401,3 +401,13 @@
 400	Não contado: tubos, acessórios, peças sem preço e mão de obra.
 401	Indicações gerais: peça a um canalizador para verificar.
 402	Calculadora « O que é preciso comprar? » (página do depósito): indica as casas de banho (ou a área), os andares, as pessoas, o depósito que já tem e os cortes habituais; o depósito, a bomba e a lista de compras com os preços são calculados sozinhos.
+403	Como funciona?
+404	Quando a água da rede corre
+405	Durante o corte
+406	A água da rede enche a cisterna
+407	A cisterna guarda água de reserva
+408	A bomba de pressão empurra a água
+409	As torneiras correm, mesmo durante o corte
+410	A boia fecha a água quando a cisterna está cheia
+411	O circuito em detalhe (para o canalizador)
+412	Imagem simples « Como funciona? » (página da cisterna): a água da rede, a cisterna e a sua boia, a bomba de pressão e as torneiras, em 4 passos, com água e durante o corte.

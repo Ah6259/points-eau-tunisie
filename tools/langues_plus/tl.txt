@@ -401,3 +401,13 @@
 400	Hindi kasama: tubo, mga dugtungan, mga piyesang walang presyo at bayad sa paggawa.
 401	Pangkalahatang gabay: ipasuri sa tubero.
 402	Calculator na « Ano ang dapat bilhin? » (pahina ng tangke): ilagay ang mga banyo (o laki), palapag, bilang ng tao, tangkeng mayroon na at karaniwang pagkawala ng tubig; kusang makakalkula ang tangke, pump at listahan ng bibilhin na may presyo.
+403	Paano ito gumagana?
+404	Kapag may tubig mula sa linya
+405	Habang walang tubig
+406	Pinupuno ng tubig ng linya ang tangke
+407	Nag-iipon ng tubig ang tangke
+408	Itinutulak ng booster pump ang tubig
+409	Tumutulo ang gripo, kahit walang tubig sa linya
+410	Isinasara ng palutang ang tubig kapag puno ang tangke
+411	Ang detalyadong circuit (para sa tubero)
+412	Simpleng larawan « Paano ito gumagana? » (pahina ng tangke): ang tubig ng linya, ang tangke at palutang nito, ang booster pump at ang mga gripo, sa 4 na hakbang, kapag may tubig at habang walang tubig.

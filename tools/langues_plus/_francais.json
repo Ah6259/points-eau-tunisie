@@ -402,7 +402,17 @@
   "Total indicatif des pièces qui ont un prix : de {a} à {b} DT.",
   "Non compté : tuyaux, raccords, pièces sans prix et main-d'œuvre.",
   "Indications générales : faites vérifier par un plombier.",
-  "Calculateur « Que faut-il acheter ? » (page citerne) : vous indiquez les salles de bain (ou la surface), les étages, les personnes, la citerne déjà là et les coupures habituelles ; la citerne, le surpresseur et la liste d'achat avec les prix relevés se calculent tout seuls."
+  "Calculateur « Que faut-il acheter ? » (page citerne) : vous indiquez les salles de bain (ou la surface), les étages, les personnes, la citerne déjà là et les coupures habituelles ; la citerne, le surpresseur et la liste d'achat avec les prix relevés se calculent tout seuls.",
+  "Comment ça marche ?",
+  "Quand l'eau de la ville coule",
+  "Pendant la coupure",
+  "L'eau de la ville remplit la citerne",
+  "La citerne garde l'eau en réserve",
+  "Le surpresseur pousse l'eau",
+  "Les robinets coulent, même pendant la coupure",
+  "Le flotteur ferme l'eau quand la citerne est pleine",
+  "Le circuit détaillé (pour le plombier)",
+  "Image simple « Comment ça marche ? » (page citerne) : l'eau de la ville, la citerne et son flotteur, le surpresseur et les robinets, en 4 étapes, quand l'eau coule et pendant la coupure."
  ],
  "contenu": []
 }

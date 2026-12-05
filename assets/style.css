@@ -657,3 +657,46 @@ html:not([dir="rtl"]) #ci-table-citerne td.m{white-space:nowrap;overflow-wrap:no
 #ci-sortie .ci-total{font-weight:800;margin-top:10px}
 #ci-sortie .ci-plombier{font-weight:700}
 .ci-svg .num.dans-liste circle{stroke:var(--or);stroke-width:4}
+/* ---- page citerne : « Comment ça marche ? », image simple pour tout le monde (05/12/2026, demande d'Ahmed) : deux vignettes (eau de la ville / coupure),
+   aplats aux couleurs du site + bleu de l'eau, aucun texte dans les dessins (chiffres seuls), phrases en HTML ; flotteur = boule dorée ---- */
+:root{--ci-eau:#2F6FB3;--ci-eau-clair:#CFE2F6;--ci-ville:#B9CACA;--ci-alerte:var(--rouge)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ci-eau:#6FAEEB;--ci-eau-clair:#1D3A57;--ci-ville:#3A5457;--ci-alerte:#FF8F7A}}
+.ci-simple h2{margin:0 0 8px}
+.ci-vignettes{display:grid;grid-template-columns:1fr;gap:12px}
+@media (min-width:640px){.ci-vignettes{grid-template-columns:1fr 1fr}}
+.ci-vignette{margin:0;padding:10px 8px 6px;border:2px solid var(--ligne);border-radius:14px;background:var(--vert-tres-clair)}
+.ci-vignette.ci-coupure{border-color:var(--ci-alerte)}
+.ci-v-titre{font-weight:800;font-size:17px;text-align:center;margin:0 0 4px}
+.ci-coupure .ci-v-titre{color:var(--ci-alerte)}
+.ci-simple-svg{display:block;width:100%;max-width:420px;height:auto;margin:0 auto;direction:ltr}
+.ci-simple-svg .sol{stroke:var(--doux);stroke-width:2;fill:none}
+.ci-simple-svg .ville{fill:var(--ci-ville)}
+.ci-simple-svg .ville2{fill:var(--carte)}
+.ci-simple-svg .tuyau{fill:none;stroke:var(--ci-eau);stroke-width:8;stroke-linecap:round;stroke-linejoin:round}
+.ci-simple-svg .tuyau.coupe{stroke:var(--doux);stroke-dasharray:3 9;stroke-width:6}
+.ci-simple-svg .tete{fill:var(--ci-eau);stroke:var(--carte);stroke-width:1.5;stroke-linejoin:round}
+.ci-simple-svg .socle{fill:var(--doux)}
+.ci-simple-svg .cuve{fill:var(--carte);stroke:var(--vert);stroke-width:3.5}
+.ci-simple-svg .eau{fill:var(--ci-eau-clair);stroke:var(--ci-eau);stroke-width:2}
+.ci-simple-svg .couvercle{fill:var(--vert)}
+.ci-simple-svg .pompe{fill:var(--carte);stroke:var(--texte);stroke-width:2.5}
+.ci-simple-svg .eclair{fill:var(--or);stroke:var(--or);stroke-width:1.5;stroke-linejoin:round}
+.ci-simple-svg .mur{fill:var(--carte);stroke:var(--texte);stroke-width:2.5;stroke-linejoin:round}
+.ci-simple-svg .toit{fill:var(--vert);stroke:var(--texte);stroke-width:2.5;stroke-linejoin:round}
+.ci-simple-svg .porte{fill:var(--vert-clair);stroke:var(--texte);stroke-width:2}
+.ci-simple-svg .douche{fill:var(--texte)}
+.ci-simple-svg .goutte{fill:var(--ci-eau)}
+.ci-simple-svg .bain{fill:none;stroke:var(--texte);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ci-simple-svg .croix circle{fill:var(--rouge)}
+.ci-simple-svg .croix path{fill:none;stroke:#fff;stroke-width:4;stroke-linecap:round}
+.ci-simple-svg .etape circle{fill:var(--vert);stroke:var(--carte);stroke-width:2.5}
+.ci-simple-svg .etape text{fill:var(--sur-vert);font-size:17px;font-weight:800;text-anchor:middle;dominant-baseline:central;font-family:inherit}
+.ci-simple-svg .bras,.ci-flot-ico .bras{fill:none;stroke:var(--texte);stroke-width:2.5;stroke-linecap:round}
+.ci-simple-svg .boule,.ci-flot-ico .boule{fill:var(--or);stroke:var(--texte);stroke-width:1.8}
+.ci-simple-svg .valve,.ci-flot-ico .valve{fill:var(--texte)}
+.ci-simple-etapes{list-style:none;margin:12px 0 0;padding:0}
+.ci-simple-etapes li{display:flex;align-items:center;gap:12px;padding:8px 0;border-top:1px solid var(--ligne);font-size:16px;font-weight:700;line-height:1.35}
+.ci-simple-etapes li:first-child{border-top:0}
+.ci-gros-num{display:inline-flex;align-items:center;justify-content:center;flex:none;width:34px;height:34px;border-radius:50%;background:var(--vert);color:var(--sur-vert);font-weight:800;font-size:18px}
+.ci-simple-etapes li.ci-flot{border-top:0;padding-top:0;padding-inline-start:46px;font-weight:600;font-size:15px}
+.ci-flot-ico{flex:none;width:34px;height:28px}

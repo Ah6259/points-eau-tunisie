@@ -534,7 +534,7 @@ check("robots.txt (IA refusées, sitemap), sitemap avec les pages, LICENSE", /GP
   check(`citerne : où acheter = ${liens.length} magasins, nouvelle fenêtre + noopener nofollow, date des prix, aucun prix pour Arkan et Brico Bouhlel, prix de Sanitech de l'étude`,
     liens.length === 6 && HOTES.every(h => liens.some(a => new URL(a.href).host === h)) && liens.every(a => a.target === "_blank" && /\bnoopener\b/.test(a.rel) && /\bnofollow\b/.test(a.rel))
     && /05\/12\/2026/.test(d.getElementById("acheter").textContent) && sansPrix && /1 290 DT/.test(d.getElementById("acheter").textContent) && !/meilleur/i.test(d.getElementById("acheter").textContent));
-  check("citerne : grandes parties repliées au départ (§ 66), titre + pastille", [...d.querySelectorAll(".ci-partie > details")].length === 5 && [...d.querySelectorAll(".ci-partie > details")].every(x => !x.open && x.querySelector("summary .pe-pastille")));
+  check("citerne : grandes parties repliées au départ (§ 66), titre + pastille (schéma technique compris)", [...d.querySelectorAll(".ci-partie > details")].length === 6 && [...d.querySelectorAll(".ci-partie > details")].every(x => !x.open && x.querySelector("summary .pe-pastille")));
   const ko = [];
   for (const l of ["fr", ...AUTRES]) {
     const f = (l === "fr" ? "" : l + "/") + "citerne/index.html";
@@ -554,6 +554,45 @@ check("robots.txt (IA refusées, sitemap), sitemap avec les pages, LICENSE", /GP
   const { d: acc } = await page("index.html");
   check("citerne : carte sur l'accueil, lien dans le pied de page", !!acc.querySelector('main a.outil[href="citerne/"]') && !!acc.querySelector('footer a[href="citerne/"]'));
 }
+// ---- PE.CITERNE, image simple « Comment ça marche ? » (05/12/2026, demande d'Ahmed : « une image du circuit que TOUT LE MONDE comprend »,
+//      « n'oublie pas le flotteur ») : avant le schéma technique ; 2 vignettes (eau de la ville / coupure) ; 4 étapes + le flotteur dans CHAQUE langue ;
+//      AUCUN texte dans les dessins (seulement les chiffres) ; schéma technique « pour le plombier » replié, toujours utilisé par le calculateur
+{
+  const ETAPES_FR = ["L'eau de la ville remplit la citerne", "La citerne garde l'eau en réserve", "Le surpresseur pousse l'eau", "Les robinets coulent, même pendant la coupure"];
+  const FLOT_FR = "Le flotteur ferme l'eau quand la citerne est pleine";
+  const TR = (() => { const w = {}; new Function("window", lire("assets/langues.js"))(w); return w.TRADUCTIONS; })();
+  const PJ = JSON.parse(lire("tools/langues_plus/_francais.json")).ui;
+  const plus = l => { const m = {}; if (!existsSync(join(root, `tools/langues_plus/${l}.txt`))) return null;
+    for (const li of lire(`tools/langues_plus/${l}.txt`).split("\n")) { const t = li.indexOf("\t"); if (t > 0) m[PJ[+li.slice(0, t)]] = li.slice(t + 1); } return m; };
+  const ATT = { ar: ["ماء المدينة يملأ الخزّان", "الخزّان يحفظ الماء احتياطيًا", "مضخّة الضغط تدفع الماء", "الحنفيات تسيل، حتى أثناء الانقطاع", "العوّامة تغلق الماء عندما يمتلئ الخزّان"],
+    en: ["City water fills the tank", "The tank keeps water in reserve", "The booster pump pushes the water", "The taps run, even during a cut", "The float shuts off the water when the tank is full"] };
+  const ko = [];
+  for (const l of ["fr", ...AUTRES]) {
+    const f = (l === "fr" ? "" : l + "/") + "citerne/index.html";
+    if (!existsSync(join(root, f))) { ko.push(l + " absente"); continue; }
+    const dd = new JSDOM(lire(f)).window.document, sec = dd.getElementById("en-image"), schema = dd.getElementById("schema");
+    if (!sec || !schema || !(sec.compareDocumentPosition(schema) & 4)) { ko.push(l + " image simple pas avant le schéma technique"); continue; }
+    const vig = sec.querySelectorAll("figure.ci-vignette svg.ci-simple-svg");
+    if (vig.length !== 2 || sec.querySelector(".ci-svg") || sec.querySelectorAll("figure.ci-coupure .croix").length !== 1) ko.push(l + " 2 vignettes (dont la coupure barrée)");
+    // aucun texte dans les dessins : seulement les chiffres 1 à 4
+    for (const sv of vig) { const t = sv.textContent.replace(/\s+/g, ""); if (/[^0-9]/.test(t) || sv.querySelector("tspan, title")) ko.push(l + " texte figé dans le dessin : « " + t + " »"); }
+    if ([...vig[0].querySelectorAll("g.etape text")].map(t => t.textContent).join() !== "1,2,3,4") ko.push(l + " étapes 1-4 sur le dessin");
+    if (vig.length !== 2 || [...vig].some(sv => !sv.querySelector(".flotteur .boule") || !sv.querySelector(".flotteur .bras"))) ko.push(l + " flotteur (boule + bras) absent d'un dessin");
+    const txt = [...sec.querySelectorAll(".ci-simple-etapes li .ci-s-txt")].map(x => (x.querySelector(`[data-l="${l}"]`) || (l === "fr" ? x : x.querySelector("[data-l]") || x)).textContent.replace(/\s+/g, " ").trim());
+    const nums = [...sec.querySelectorAll(".ci-simple-etapes .ci-gros-num")].map(x => x.textContent).join();
+    if (txt.length !== 5 || nums !== "1,2,3,4" || !sec.querySelector(".ci-simple-etapes li.ci-flot svg .boule")) { ko.push(l + ` liste (${txt.length} lignes, ${nums})`); continue; }
+    const att = l === "fr" ? [...ETAPES_FR.slice(0, 1), FLOT_FR, ...ETAPES_FR.slice(1)]
+      : ATT[l] ? [ATT[l][0], ATT[l][4], ...ATT[l].slice(1, 4)]
+      : (() => { const m = TR[l] || plus(l) || {}; const v = [...ETAPES_FR, FLOT_FR].map(k => m[k]); return [v[0], v[4], v[1], v[2], v[3]]; })();
+    if (att.some(x => !x) || txt.some((x, i) => x !== att[i])) ko.push(l + " textes ≠ traduction : " + txt[0].slice(0, 40));
+    if (l !== "fr" && txt.some(x => [...ETAPES_FR, FLOT_FR].includes(x))) ko.push(l + " texte resté en français");
+    const sd = schema.querySelector(":scope > details");
+    if (!sd || sd.open || sd.querySelectorAll("svg.ci-svg g.num").length !== 13) ko.push(l + " schéma technique replié (13 numéros)");
+  }
+  const { d: dfr } = await page("citerne/index.html");
+  if (!/Le circuit détaillé \(pour le plombier\)/.test(dfr.querySelector("#schema summary").textContent)) ko.push("titre du schéma technique");
+  check(`citerne, image simple « Comment ça marche ? » : avant le schéma technique, 2 vignettes (coupure barrée), flotteur dessiné, aucun texte figé dans les dessins, 4 étapes + flotteur dans la langue des 21 pages, schéma « pour le plombier » replié ${ko.slice(0, 4).join(" | ")}`, !ko.length);
+}
 // ---- PE.CITERNE, calculateur « Que faut-il acheter ? » (05/12/2026, demande d'Ahmed) : « 1. À remplir » -> « 2. Votre liste d'achat » ;
 //      règles UNIQUES dans assets/citerne.js (window.CITERNE_REGLES) : les 2 tableaux de la page doivent donner exactement la même chose
 {
@@ -563,8 +602,8 @@ check("robots.txt (IA refusées, sitemap), sitemap avec les pages, LICENSE", /GP
   const pers = n => { const s = d.getElementById("ci-pers"); s.value = String(n); s.dispatchEvent(new w.Event("change", { bubbles: true })); };
   const sortie = () => d.getElementById("ci-sortie"), nos = () => [...sortie().querySelectorAll(".ci-achats li")].map(li => +li.dataset.no);
   const cle = s => s.replace(/\s+/g, " ").trim();
-  check("citerne, calculateur : placé après le principe et avant le schéma, « 1. À remplir » (cadre pointillé) puis « 2. Votre liste d'achat » (cadre vert), sans erreur JS",
-    !js.length && !!R && d.querySelector(".ci-principe").nextElementSibling.id === "calcul" && !!d.querySelector("#calcul form.ci-remplir") && !!d.querySelector("#calcul .ci-resultat #ci-sortie")
+  check("citerne, calculateur : placé après le principe et l'image simple, avant le schéma, « 1. À remplir » (cadre pointillé) puis « 2. Votre liste d'achat » (cadre vert), sans erreur JS",
+    !js.length && !!R && d.querySelector(".ci-principe").nextElementSibling.id === "en-image" && d.getElementById("en-image").nextElementSibling.id === "calcul" && !!d.querySelector("#calcul form.ci-remplir") && !!d.querySelector("#calcul .ci-resultat #ci-sortie")
     && /border:2px dashed/.test(lire("assets/style.css").match(/\.ci-remplir\{[^}]*\}/)[0]) && /citerne\.js\?v=/.test(lire("citerne/index.html")));
   // cas 1 : valeurs par défaut = 1 salle de bain, rez-de-chaussée, 4 personnes, pas de citerne, coupure d'environ 1 jour
   let t = cle(sortie().textContent);
@@ -623,6 +662,7 @@ check("robots.txt (IA refusées, sitemap), sitemap avec les pages, LICENSE", /GP
     ["les points d'eau en chiffres", /<!--chiffres-->/.test(acc), /Les points d'eau en chiffres : sous la carte, le nombre de points d'eau en Tunisie par type, par source et par gouvernorat/],
     ["page Majels et puits", ex("majels-et-puits/index.html"), /Page « Majels et puits en Tunisie »/],
     ["page Une citerne d'eau à la maison", ex("citerne/index.html"), /Page « Une citerne d'eau à la maison » : quand l'eau est coupée/],
+    ["image simple « Comment ça marche ? » (page citerne)", /id="en-image"/.test(lire("citerne/index.html")), /Image simple « Comment ça marche \? » \(page citerne\)/],
     ["calculateur « Que faut-il acheter ? » (page citerne)", /id="ci-form"/.test(lire("citerne/index.html")), /Calculateur « Que faut-il acheter \? » \(page citerne\)/],
     ["page Le Coran et l'eau", ex("coran-et-eau/index.html"), /Page « Le Coran et l'eau »/],
     ["liens vers nos sites proches", /prix-eau\.clicvia\.com/.test(acc) && /mosquees\.clicvia\.com/.test(acc), /Nos sites proches : Prix des Eaux de Tunisie/],

@@ -41,6 +41,12 @@
  },
  {
   "page": "citerne/",
+  "nom": "page citerne : image simple « Comment ça marche ? », étapes numérotées 1 à 4",
+  "lire": "#en-image .ci-simple-etapes .ci-gros-num",
+  "attente": 1500
+ },
+ {
+  "page": "citerne/",
   "nom": "page citerne : la partie « Quel surpresseur ? » s'ouvre et montre son tableau",
   "attente": 1500,
   "etapes": [{"sel": "#quel-surpresseur summary", "clic": true}],
@@ -49,7 +55,9 @@
  },
  {
   "page": "ar/citerne/",
-  "nom": "page citerne en arabe : schéma du circuit",
+  "nom": "page citerne en arabe : le schéma détaillé (pour le plombier) s'ouvre et montre ses numéros",
+  "etapes": [{"sel": "#schema summary", "clic": true}],
+  "apres": 600,
   "lire": "#schema svg g.num",
   "attente": 1500
  },

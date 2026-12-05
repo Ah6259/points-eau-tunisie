@@ -406,7 +406,17 @@ window.TRADUCTIONS = {
  "Total indicatif des pièces qui ont un prix : de {a} à {b} DT.": "Fiyatı olan parçaların yaklaşık toplamı: {a} ile {b} DT arası.",
  "Non compté : tuyaux, raccords, pièces sans prix et main-d'œuvre.": "Dahil değil: borular, bağlantı parçaları, fiyatı olmayan parçalar ve işçilik.",
  "Indications générales : faites vérifier par un plombier.": "Genel bilgiler: bir tesisatçıya kontrol ettirin.",
- "Calculateur « Que faut-il acheter ? » (page citerne) : vous indiquez les salles de bain (ou la surface), les étages, les personnes, la citerne déjà là et les coupures habituelles ; la citerne, le surpresseur et la liste d'achat avec les prix relevés se calculent tout seuls.": "« Ne satın almalı? » hesaplayıcısı (depo sayfası): banyoları (ya da büyüklüğü), katları, kişi sayısını, mevcut depoyu ve olağan kesintileri girersiniz; depo, hidrofor ve fiyatlarıyla alışveriş listesi kendiliğinden hesaplanır."
+ "Calculateur « Que faut-il acheter ? » (page citerne) : vous indiquez les salles de bain (ou la surface), les étages, les personnes, la citerne déjà là et les coupures habituelles ; la citerne, le surpresseur et la liste d'achat avec les prix relevés se calculent tout seuls.": "« Ne satın almalı? » hesaplayıcısı (depo sayfası): banyoları (ya da büyüklüğü), katları, kişi sayısını, mevcut depoyu ve olağan kesintileri girersiniz; depo, hidrofor ve fiyatlarıyla alışveriş listesi kendiliğinden hesaplanır.",
+ "Comment ça marche ?": "Nasıl çalışır?",
+ "Quand l'eau de la ville coule": "Şebeke suyu akarken",
+ "Pendant la coupure": "Kesinti sırasında",
+ "L'eau de la ville remplit la citerne": "Şebeke suyu depoyu doldurur",
+ "La citerne garde l'eau en réserve": "Depo suyu yedekte tutar",
+ "Le surpresseur pousse l'eau": "Hidrofor suyu iter",
+ "Les robinets coulent, même pendant la coupure": "Kesintide bile musluklar akar",
+ "Le flotteur ferme l'eau quand la citerne est pleine": "Depo dolunca şamandıra suyu keser",
+ "Le circuit détaillé (pour le plombier)": "Ayrıntılı devre (tesisatçı için)",
+ "Image simple « Comment ça marche ? » (page citerne) : l'eau de la ville, la citerne et son flotteur, le surpresseur et les robinets, en 4 étapes, quand l'eau coule et pendant la coupure.": "Basit resim « Nasıl çalışır? » (depo sayfası): şebeke suyu, depo ve şamandırası, hidrofor ve musluklar; 4 adımda, su akarken ve kesinti sırasında."
 },
 "id": {
  "Fermer": "Tutup",
@@ -811,7 +821,17 @@ window.TRADUCTIONS = {
  "Total indicatif des pièces qui ont un prix : de {a} à {b} DT.": "Perkiraan total komponen yang ada harganya: {a} sampai {b} DT.",
  "Non compté : tuyaux, raccords, pièces sans prix et main-d'œuvre.": "Tidak dihitung: pipa, sambungan, komponen tanpa harga, dan ongkos kerja.",
  "Indications générales : faites vérifier par un plombier.": "Petunjuk umum: minta tukang ledeng memeriksanya.",
- "Calculateur « Que faut-il acheter ? » (page citerne) : vous indiquez les salles de bain (ou la surface), les étages, les personnes, la citerne déjà là et les coupures habituelles ; la citerne, le surpresseur et la liste d'achat avec les prix relevés se calculent tout seuls.": "Kalkulator « Apa yang perlu dibeli? » (halaman tangki): Anda isi kamar mandi (atau luas), lantai, jumlah orang, tangki yang sudah ada, dan pemadaman biasa; tangki, pompa pendorong, dan daftar belanja dengan harga dihitung sendiri."
+ "Calculateur « Que faut-il acheter ? » (page citerne) : vous indiquez les salles de bain (ou la surface), les étages, les personnes, la citerne déjà là et les coupures habituelles ; la citerne, le surpresseur et la liste d'achat avec les prix relevés se calculent tout seuls.": "Kalkulator « Apa yang perlu dibeli? » (halaman tangki): Anda isi kamar mandi (atau luas), lantai, jumlah orang, tangki yang sudah ada, dan pemadaman biasa; tangki, pompa pendorong, dan daftar belanja dengan harga dihitung sendiri.",
+ "Comment ça marche ?": "Bagaimana cara kerjanya?",
+ "Quand l'eau de la ville coule": "Saat air PDAM mengalir",
+ "Pendant la coupure": "Saat air mati",
+ "L'eau de la ville remplit la citerne": "Air PDAM mengisi tangki",
+ "La citerne garde l'eau en réserve": "Tangki menyimpan cadangan air",
+ "Le surpresseur pousse l'eau": "Pompa pendorong mendorong air",
+ "Les robinets coulent, même pendant la coupure": "Keran tetap mengalir, bahkan saat air mati",
+ "Le flotteur ferme l'eau quand la citerne est pleine": "Pelampung menutup air saat tangki penuh",
+ "Le circuit détaillé (pour le plombier)": "Rangkaian lengkap (untuk tukang ledeng)",
+ "Image simple « Comment ça marche ? » (page citerne) : l'eau de la ville, la citerne et son flotteur, le surpresseur et les robinets, en 4 étapes, quand l'eau coule et pendant la coupure.": "Gambar sederhana « Bagaimana cara kerjanya? » (halaman tangki): air kota, tangki dan pelampungnya, pompa pendorong, dan keran, dalam 4 langkah, saat air mengalir dan saat air mati."
 },
 "ur": {
  "Fermer": "بند کریں",
@@ -1216,7 +1236,17 @@ window.TRADUCTIONS = {
  "Total indicatif des pièces qui ont un prix : de {a} à {b} DT.": "جن پرزوں کی قیمت معلوم ہے ان کا اندازاً کل: {a} سے {b} دینار۔",
  "Non compté : tuyaux, raccords, pièces sans prix et main-d'œuvre.": "شامل نہیں: پائپ، جوڑ، بغیر قیمت کے پرزے اور مزدوری۔",
  "Indications générales : faites vérifier par un plombier.": "عمومی رہنمائی: کسی پلمبر سے جانچ کروائیں۔",
- "Calculateur « Que faut-il acheter ? » (page citerne) : vous indiquez les salles de bain (ou la surface), les étages, les personnes, la citerne déjà là et les coupures habituelles ; la citerne, le surpresseur et la liste d'achat avec les prix relevés se calculent tout seuls.": "« کیا خریدنا ہے؟ » کیلکولیٹر (ٹنکی کا صفحہ): آپ غسل خانے (یا رقبہ)، منزلیں، افراد، موجودہ ٹنکی اور معمول کی بندش بتاتے ہیں؛ ٹنکی، پریشر پمپ اور قیمتوں کے ساتھ خریداری کی فہرست خود بخود بنتی ہے۔"
+ "Calculateur « Que faut-il acheter ? » (page citerne) : vous indiquez les salles de bain (ou la surface), les étages, les personnes, la citerne déjà là et les coupures habituelles ; la citerne, le surpresseur et la liste d'achat avec les prix relevés se calculent tout seuls.": "« کیا خریدنا ہے؟ » کیلکولیٹر (ٹنکی کا صفحہ): آپ غسل خانے (یا رقبہ)، منزلیں، افراد، موجودہ ٹنکی اور معمول کی بندش بتاتے ہیں؛ ٹنکی، پریشر پمپ اور قیمتوں کے ساتھ خریداری کی فہرست خود بخود بنتی ہے۔",
+ "Comment ça marche ?": "یہ کیسے کام کرتا ہے؟",
+ "Quand l'eau de la ville coule": "جب شہر کا پانی آ رہا ہو",
+ "Pendant la coupure": "پانی بند ہونے کے دوران",
+ "L'eau de la ville remplit la citerne": "شہر کا پانی ٹنکی بھرتا ہے",
+ "La citerne garde l'eau en réserve": "ٹنکی پانی ذخیرہ رکھتی ہے",
+ "Le surpresseur pousse l'eau": "پریشر پمپ پانی کو دھکیلتا ہے",
+ "Les robinets coulent, même pendant la coupure": "نل چلتے ہیں، بندش میں بھی",
+ "Le flotteur ferme l'eau quand la citerne est pleine": "ٹنکی بھرنے پر فلوٹ پانی بند کر دیتا ہے",
+ "Le circuit détaillé (pour le plombier)": "تفصیلی نظام (پلمبر کے لیے)",
+ "Image simple « Comment ça marche ? » (page citerne) : l'eau de la ville, la citerne et son flotteur, le surpresseur et les robinets, en 4 étapes, quand l'eau coule et pendant la coupure.": "سادہ تصویر « یہ کیسے کام کرتا ہے؟ » (ٹنکی کا صفحہ): شہر کا پانی، ٹنکی اور اس کا فلوٹ، پریشر پمپ اور نل، 4 مراحل میں، جب پانی آئے اور بندش کے دوران۔"
 },
 "de": {
  "Fermer": "Schließen",
@@ -1621,7 +1651,17 @@ window.TRADUCTIONS = {
  "Total indicatif des pièces qui ont un prix : de {a} à {b} DT.": "Ungefähre Summe der Teile mit Preis: {a} bis {b} DT.",
  "Non compté : tuyaux, raccords, pièces sans prix et main-d'œuvre.": "Nicht gezählt: Rohre, Verbindungsstücke, Teile ohne Preis und Arbeitskosten.",
  "Indications générales : faites vérifier par un plombier.": "Allgemeine Hinweise: Lassen Sie es von einem Installateur prüfen.",
- "Calculateur « Que faut-il acheter ? » (page citerne) : vous indiquez les salles de bain (ou la surface), les étages, les personnes, la citerne déjà là et les coupures habituelles ; la citerne, le surpresseur et la liste d'achat avec les prix relevés se calculent tout seuls.": "Rechner « Was muss ich kaufen? » (Tank-Seite): Sie geben Bäder (oder Fläche), Etagen, Personen, den vorhandenen Tank und die üblichen Unterbrechungen an; Tank, Pumpe und Einkaufsliste mit den erfassten Preisen werden automatisch berechnet."
+ "Calculateur « Que faut-il acheter ? » (page citerne) : vous indiquez les salles de bain (ou la surface), les étages, les personnes, la citerne déjà là et les coupures habituelles ; la citerne, le surpresseur et la liste d'achat avec les prix relevés se calculent tout seuls.": "Rechner « Was muss ich kaufen? » (Tank-Seite): Sie geben Bäder (oder Fläche), Etagen, Personen, den vorhandenen Tank und die üblichen Unterbrechungen an; Tank, Pumpe und Einkaufsliste mit den erfassten Preisen werden automatisch berechnet.",
+ "Comment ça marche ?": "Wie funktioniert das?",
+ "Quand l'eau de la ville coule": "Wenn das Leitungswasser fließt",
+ "Pendant la coupure": "Während der Unterbrechung",
+ "L'eau de la ville remplit la citerne": "Das Leitungswasser füllt den Tank",
+ "La citerne garde l'eau en réserve": "Der Tank hält Wasser in Reserve",
+ "Le surpresseur pousse l'eau": "Die Druckpumpe drückt das Wasser",
+ "Les robinets coulent, même pendant la coupure": "Die Hähne laufen, auch bei Unterbrechung",
+ "Le flotteur ferme l'eau quand la citerne est pleine": "Der Schwimmer stoppt das Wasser, wenn der Tank voll ist",
+ "Le circuit détaillé (pour le plombier)": "Der Kreislauf im Detail (für den Installateur)",
+ "Image simple « Comment ça marche ? » (page citerne) : l'eau de la ville, la citerne et son flotteur, le surpresseur et les robinets, en 4 étapes, quand l'eau coule et pendant la coupure.": "Einfaches Bild « Wie funktioniert das? » (Tank-Seite): Leitungswasser, Tank mit Schwimmer, Druckpumpe und Wasserhähne in 4 Schritten, wenn Wasser fließt und während der Unterbrechung."
 },
 "es": {
  "Fermer": "Cerrar",
@@ -2026,6 +2066,16 @@ window.TRADUCTIONS = {
  "Total indicatif des pièces qui ont un prix : de {a} à {b} DT.": "Total orientativo de las piezas con precio: de {a} a {b} DT.",
  "Non compté : tuyaux, raccords, pièces sans prix et main-d'œuvre.": "No incluido: tubos, racores, piezas sin precio y mano de obra.",
  "Indications générales : faites vérifier par un plombier.": "Indicaciones generales: hágalo revisar por un fontanero.",
- "Calculateur « Que faut-il acheter ? » (page citerne) : vous indiquez les salles de bain (ou la surface), les étages, les personnes, la citerne déjà là et les coupures habituelles ; la citerne, le surpresseur et la liste d'achat avec les prix relevés se calculent tout seuls.": "Calculadora « ¿Qué hay que comprar? » (página del depósito): indica los baños (o la superficie), las plantas, las personas, el depósito que ya tiene y los cortes habituales; el depósito, el grupo de presión y la lista de compra con los precios se calculan solos."
+ "Calculateur « Que faut-il acheter ? » (page citerne) : vous indiquez les salles de bain (ou la surface), les étages, les personnes, la citerne déjà là et les coupures habituelles ; la citerne, le surpresseur et la liste d'achat avec les prix relevés se calculent tout seuls.": "Calculadora « ¿Qué hay que comprar? » (página del depósito): indica los baños (o la superficie), las plantas, las personas, el depósito que ya tiene y los cortes habituales; el depósito, el grupo de presión y la lista de compra con los precios se calculan solos.",
+ "Comment ça marche ?": "¿Cómo funciona?",
+ "Quand l'eau de la ville coule": "Cuando llega el agua de la red",
+ "Pendant la coupure": "Durante el corte",
+ "L'eau de la ville remplit la citerne": "El agua de la red llena el depósito",
+ "La citerne garde l'eau en réserve": "El depósito guarda agua de reserva",
+ "Le surpresseur pousse l'eau": "El grupo de presión empuja el agua",
+ "Les robinets coulent, même pendant la coupure": "Los grifos corren, incluso durante el corte",
+ "Le flotteur ferme l'eau quand la citerne est pleine": "El flotador corta el agua cuando el depósito está lleno",
+ "Le circuit détaillé (pour le plombier)": "El circuito en detalle (para el fontanero)",
+ "Image simple « Comment ça marche ? » (page citerne) : l'eau de la ville, la citerne et son flotteur, le surpresseur et les robinets, en 4 étapes, quand l'eau coule et pendant la coupure.": "Imagen sencilla « ¿Cómo funciona? » (página del depósito): el agua de la red, el depósito y su flotador, el grupo de presión y los grifos, en 4 pasos, con agua y durante el corte."
 }
 };

@@ -401,3 +401,13 @@
 400	Chưa tính: ống, phụ kiện nối, bộ phận chưa có giá và tiền công.
 401	Hướng dẫn chung: hãy nhờ thợ nước kiểm tra.
 402	Công cụ tính « Cần mua gì? » (trang bồn nước): bạn nhập số phòng tắm (hoặc diện tích), số tầng, số người, bồn đang có và thời gian cúp nước thường gặp; bồn, máy bơm và danh sách cần mua kèm giá sẽ tự được tính.
+403	Hoạt động thế nào?
+404	Khi nước máy đang chảy
+405	Trong lúc mất nước
+406	Nước máy làm đầy bồn chứa
+407	Bồn giữ nước dự trữ
+408	Máy bơm tăng áp đẩy nước đi
+409	Vòi vẫn chảy, kể cả khi mất nước
+410	Phao đóng nước khi bồn đầy
+411	Sơ đồ chi tiết (cho thợ ống nước)
+412	Hình đơn giản « Hoạt động thế nào? » (trang bồn chứa): nước máy, bồn và phao, máy bơm tăng áp và vòi nước, trong 4 bước, khi có nước và khi mất nước.
