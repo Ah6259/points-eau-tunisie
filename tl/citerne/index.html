@@ -51,9 +51,9 @@
 <meta property="og:locale" content="tl_PH">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&family=Noto+Kufi+Arabic:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/style.css?v=20261205c">
-<script src="../../assets/l/tl.js?v=20261205c"></script>
-<script src="../../assets/page.js?v=20261205c"></script>
+<link rel="stylesheet" href="../../assets/style.css?v=20261205d">
+<script src="../../assets/l/tl.js?v=20261205d"></script>
+<script src="../../assets/page.js?v=20261205d"></script>
 </head>
 <body>
 <header class="entete" id="entete"></header>
@@ -72,6 +72,26 @@
   <section class="carte ci-principe">
     <h2><span data-l="en">Ang prinsipyo sa madaling salita</span></h2>
     <p><span data-l="en">Pinupuno ng tubig mula sa linya ang tangke; isinasara ito ng gripo na may boya kapag puno na. Kinukuha ng booster pump ang tubig sa tangke at ipinapadala ito nang may presyon sa bahay, kahit putol ang linya.</span></p>
+  </section>
+
+  <section class="carte ci-calc" id="calcul">
+    <!-- Calculateur « Que faut-il acheter ? » (05/12/2026, demande d'Ahmed) : les règles et les prix sont dans assets/citerne.js
+         (window.CITERNE_REGLES, UNE seule source de vérité : les 2 tableaux plus bas en sont tirés, tools/test_site.mjs le vérifie). -->
+    <h2><span data-l="en">Ano ang dapat bilhin?</span></h2>
+    <p class="aide"><span data-l="en">Sagutin ang ilang tanong: kusang makakalkula ang listahan ng bibilhin.</span></p>
+    <form class="ci-remplir" id="ci-form" action="#calcul">
+      <h3 class="ci-etape"><span class="ci-num">1</span> <span data-l="en">Punan</span></h3>
+      <fieldset class="ci-q"><legend><span data-l="en">Mga banyo</span></legend><div class="ci-choix"><label><input type="radio" name="sdb" value="1" checked><span class="ci-b">1</span></label><label><input type="radio" name="sdb" value="2"><span class="ci-b">2</span></label><label><input type="radio" name="sdb" value="3"><span class="ci-b"><span data-l="en">3 o higit pa</span></span></label><label><input type="radio" name="sdb" value="?"><span class="ci-b"><span data-l="en">Hindi ko alam</span></span></label></div></fieldset>
+      <fieldset class="ci-q" id="ci-q-surface" hidden><legend><span data-l="en">Laki ng bahay</span></legend><div class="ci-choix"><label><input type="radio" name="surface" value="moins-80"><span class="ci-b"><span data-l="en">Mas mababa sa 80 m²</span></span></label><label><input type="radio" name="surface" value="80-150" checked><span class="ci-b"><span data-l="en">80 hanggang 150 m²</span></span></label><label><input type="radio" name="surface" value="plus-150"><span class="ci-b"><span data-l="en">Higit sa 150 m²</span></span></label></div></fieldset>
+      <fieldset class="ci-q"><legend><span data-l="en">Mga palapag na may tubig</span></legend><div class="ci-choix"><label><input type="radio" name="etages" value="0" checked><span class="ci-b"><span data-l="en">Unang palapag lang</span></span></label><label><input type="radio" name="etages" value="1"><span class="ci-b"><span data-l="en">1 palapag sa itaas</span></span></label><label><input type="radio" name="etages" value="2"><span class="ci-b"><span data-l="en">2 palapag o higit pa</span></span></label></div></fieldset>
+      <div class="ci-q"><label for="ci-pers"><span data-l="en">Mga tao sa bahay</span></label><select id="ci-pers" name="pers"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4" selected>4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select></div>
+      <fieldset class="ci-q"><legend><span data-l="en">May tangke na ba kayo?</span></legend><div class="ci-choix"><label><input type="radio" name="deja" value="0" checked><span class="ci-b"><span data-l="en">Wala</span></span></label><label><input type="radio" name="deja" value="300"><span class="ci-b"><span data-l="en">300 L</span></span></label><label><input type="radio" name="deja" value="500"><span class="ci-b"><span data-l="en">500 L</span></span></label><label><input type="radio" name="deja" value="1000"><span class="ci-b"><span data-l="en">1,000 L</span></span></label><label><input type="radio" name="deja" value="2000"><span class="ci-b"><span data-l="en">2,000 L</span></span></label></div></fieldset>
+      <fieldset class="ci-q"><legend><span data-l="en">Karaniwang pagkawala ng tubig</span></legend><div class="ci-choix"><label><input type="radio" name="coupure" value="heures"><span class="ci-b"><span data-l="en">Ilang oras</span></span></label><label><input type="radio" name="coupure" value="jour" checked><span class="ci-b"><span data-l="en">Mga 1 araw</span></span></label><label><input type="radio" name="coupure" value="jours"><span class="ci-b"><span data-l="en">2 hanggang 3 araw</span></span></label></div></fieldset>
+    </form>
+    <div class="ci-resultat" id="ci-resultat">
+      <h3 class="ci-etape"><span class="ci-num">2</span> <span data-l="en">Ang listahan ng bibilhin mo</span></h3>
+      <div id="ci-sortie" aria-live="polite"></div>
+    </div>
   </section>
 
   <section class="carte ci-schema" id="schema">
@@ -176,9 +196,9 @@
       <table class="bareme ci-table" id="ci-table-pompe">
         <thead><tr><th><span data-l="en">Inyong bahay</span></th><th><span data-l="en">300 L</span></th><th><span data-l="en">500 L</span></th><th><span data-l="en">1,000 L</span></th></tr></thead>
         <tbody>
-<tr><td><span data-l="en">Kusina + 1 banyo</span></td><td class="m"><span data-l="en">0.5 HP</span></td><td class="m"><span data-l="en">0.5 HP</span></td><td class="m"><span data-l="en">0.5 HP</span></td></tr>
-<tr><td><span data-l="en">2 banyo o isang palapag</span></td><td class="m"><span data-l="en">0.75 HP</span></td><td class="m"><span data-l="en">0.75 HP</span></td><td class="m"><span data-l="en">0.75 HP</span></td></tr>
-<tr><td><span data-l="en">2 hanggang 3 palapag o ilang gripo nang sabay</span></td><td class="m"><span data-l="en">1 HP + reducer (mabilis maubos ang tangke)</span></td><td class="m"><span data-l="en">1 HP + reducer</span></td><td class="m"><span data-l="en">1 HP + reducer</span></td></tr>
+<tr><td><span data-l="en">1 banyo, hanggang 1 palapag</span></td><td class="m"><span data-l="en">0.5 HP</span></td><td class="m"><span data-l="en">0.5 HP</span></td><td class="m"><span data-l="en">0.5 HP</span></td></tr>
+<tr><td><span data-l="en">2 banyo</span></td><td class="m"><span data-l="en">0.75 HP</span></td><td class="m"><span data-l="en">0.75 HP</span></td><td class="m"><span data-l="en">0.75 HP</span></td></tr>
+<tr><td><span data-l="en">3 o higit pang banyo, o 2 o higit pang palapag</span></td><td class="m"><span data-l="en">1 HP + reducer (mabilis maubos ang tangke)</span></td><td class="m"><span data-l="en">1 HP + reducer</span></td><td class="m"><span data-l="en">1 HP + reducer</span></td></tr>
         </tbody>
       </table>
       <p class="aide"><span data-l="en">0.5 HP ≈ 370 W, hanggang mga 40 L/min; 0.75 HP ≈ 550 W; 1 HP ≈ 750 W, hanggang mga 90 L/min. Komportableng presyon: 2 hanggang 3 bar. Kung may duda, pumili ng bahagyang mas malakas. Mga dugtungan: kapareho ng diyametro ng pasukan at labasan ng pump (madalas 1").</span></p>
@@ -213,6 +233,7 @@
 </script>
 </main>
 <footer id="pied"></footer>
+<script src="../../assets/citerne.js?v=20261205d"></script>
 <script data-goatcounter="https://prix-eaux-tunisie.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

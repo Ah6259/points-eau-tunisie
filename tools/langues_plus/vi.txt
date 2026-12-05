@@ -344,3 +344,60 @@
 343	Đây là thông tin chung: hãy hỏi ý kiến thợ nước, và giao phần đấu nối điện cho thợ điện.
 344	Mất nước: bồn 300 đến 1.000 L và máy bơm tăng áp. Sơ đồ, linh kiện, các bước và kích cỡ.
 345	Trang « Bồn chứa nước tại nhà »: khi mất nước, sơ đồ bồn + máy bơm tăng áp, linh kiện, các bước, kích cỡ phù hợp và nơi mua.
+346	Cần mua gì?
+347	Trả lời vài câu hỏi: danh sách cần mua sẽ tự được tính.
+348	Điền vào
+349	Phòng tắm
+350	3 trở lên
+351	Tôi không biết
+352	Diện tích nhà
+353	Dưới 80 m²
+354	Từ 80 đến 150 m²
+355	Trên 150 m²
+356	Số tầng cấp nước
+357	Chỉ tầng trệt
+358	Thêm 1 tầng phía trên
+359	2 tầng trở lên
+360	Số người trong nhà
+361	Bạn đã có bồn nước chưa?
+362	Chưa
+363	2.000 L
+364	Thời gian cúp nước thường gặp
+365	Vài giờ
+366	Khoảng 1 ngày
+367	2 đến 3 ngày
+368	Danh sách cần mua của bạn
+369	1 phòng tắm, tối đa 1 tầng
+370	2 phòng tắm
+371	3 phòng tắm trở lên, hoặc 2 tầng trở lên
+372	{n} × 1.000 L
+373	1 HP
+374	Van khóa
+375	Van một chiều
+376	Van phao 3/4"
+377	Bồn nước thực phẩm, chắn sáng, {c}
+378	Van đầu ra
+379	Máy bơm tăng áp {c}
+380	Bộ press-control
+381	Van giảm áp 3 bar
+382	Van by-pass
+383	Ổ cắm có tiếp địa và cầu dao chống giật 30 mA
+384	Bồn của bạn dùng được khoảng {n} ngày.
+385	Bồn của bạn dùng được khoảng {n} ngày.
+386	Đủ cho những lần cúp nước thường gặp: không cần mua bồn.
+387	Hơi sát: nếu tiết kiệm nước thì thường đủ. Không cần mua bồn.
+388	Ít hơn hẳn thời gian cúp nước thường gặp: thêm bồn thứ hai {c}.
+389	Bồn nước nên dùng:
+390	Nhu cầu khi cúp nước: khoảng {n} L (100 L mỗi người mỗi ngày).
+391	Máy bơm tăng áp nên dùng:
+392	1 phòng tắm, tối đa 1 tầng: khoảng 370 W, đến khoảng 40 L/phút.
+393	2 phòng tắm: khoảng 550 W.
+394	3 phòng tắm trở lên, hoặc 2 tầng trở lên: khoảng 750 W, đến khoảng 90 L/phút, kèm van giảm áp chỉnh ở 3 bar.
+395	Giá xem ngày 05/12/2026:
+396	{n} DT tại {b}
+397	(giá một bồn)
+398	Tổng tham khảo các bộ phận có giá: khoảng {a} DT.
+399	Tổng tham khảo các bộ phận có giá: từ {a} đến {b} DT.
+400	Chưa tính: ống, phụ kiện nối, bộ phận chưa có giá và tiền công.
+401	Hướng dẫn chung: hãy nhờ thợ nước kiểm tra.
+402	Công cụ tính « Cần mua gì? » (trang bồn nước): bạn nhập số phòng tắm (hoặc diện tích), số tầng, số người, bồn đang có và thời gian cúp nước thường gặp; bồn, máy bơm và danh sách cần mua kèm giá sẽ tự được tính.

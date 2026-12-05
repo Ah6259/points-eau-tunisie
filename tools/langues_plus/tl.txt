@@ -344,3 +344,60 @@
 343	Pangkalahatang gabay lamang ito: humingi ng payo sa tubero, at ipaubaya ang kuryente sa elektrisyan.
 344	Putol ng tubig: tangke na 300 hanggang 1,000 L at booster pump. Diagrama, mga piyesa, hakbang at sukat.
 345	Pahinang « Tangke ng tubig sa bahay »: kapag naputol ang tubig, ang daloy ng tangke + booster pump sa diagrama, mga piyesa, hakbang, tamang sukat at saan bibili.
+346	Ano ang dapat bilhin?
+347	Sagutin ang ilang tanong: kusang makakalkula ang listahan ng bibilhin.
+348	Punan
+349	Mga banyo
+350	3 o higit pa
+351	Hindi ko alam
+352	Laki ng bahay
+353	Mas mababa sa 80 m²
+354	80 hanggang 150 m²
+355	Higit sa 150 m²
+356	Mga palapag na may tubig
+357	Unang palapag lang
+358	1 palapag sa itaas
+359	2 palapag o higit pa
+360	Mga tao sa bahay
+361	May tangke na ba kayo?
+362	Wala
+363	2,000 L
+364	Karaniwang pagkawala ng tubig
+365	Ilang oras
+366	Mga 1 araw
+367	2 hanggang 3 araw
+368	Ang listahan ng bibilhin mo
+369	1 banyo, hanggang 1 palapag
+370	2 banyo
+371	3 o higit pang banyo, o 2 o higit pang palapag
+372	{n} × 1,000 L
+373	1 HP
+374	Stop valve
+375	Non-return valve
+376	Float valve na 3/4"
+377	Food-grade at malabong tangke na {c}
+378	Outlet valve
+379	Booster pump na {c}
+380	Press-control
+381	Pressure reducer na 3 bar
+382	By-pass valve
+383	Saksakang may ground at 30 mA na breaker
+384	Tatagal ang tangke mo nang mga {n} araw.
+385	Tatagal ang tangke mo nang mga {n} araw.
+386	Sapat ito sa karaniwang pagkawala ng tubig: walang tangkeng bibilhin.
+387	Medyo kulang: kung magtitipid ng tubig, kadalasan ay sapat. Walang tangkeng bibilhin.
+388	Mas maikli ito nang malaki sa karaniwang pagkawala ng tubig: magdagdag ng ikalawang tangke na {c}.
+389	Inirerekomendang tangke:
+390	Kailangan habang walang tubig: mga {n} L (100 L bawat tao bawat araw).
+391	Inirerekomendang booster pump:
+392	1 banyo, hanggang 1 palapag: mga 370 W, hanggang mga 40 L/min.
+393	2 banyo: mga 550 W.
+394	3 o higit pang banyo, o 2 o higit pang palapag: mga 750 W, hanggang mga 90 L/min, may pressure reducer na nakatakda sa 3 bar.
+395	Mga presyong nakita noong 05/12/2026:
+396	{n} DT sa {b}
+397	(presyo ng isang tangke)
+398	Tinatayang kabuuan ng mga piyesang may presyo: mga {a} DT.
+399	Tinatayang kabuuan ng mga piyesang may presyo: {a} hanggang {b} DT.
+400	Hindi kasama: tubo, mga dugtungan, mga piyesang walang presyo at bayad sa paggawa.
+401	Pangkalahatang gabay: ipasuri sa tubero.
+402	Calculator na « Ano ang dapat bilhin? » (pahina ng tangke): ilagay ang mga banyo (o laki), palapag, bilang ng tao, tangkeng mayroon na at karaniwang pagkawala ng tubig; kusang makakalkula ang tangke, pump at listahan ng bibilhin na may presyo.

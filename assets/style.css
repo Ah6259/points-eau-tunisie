@@ -101,6 +101,7 @@ details[open] summary{margin-bottom:8px}
 
 .sources{font-size:14px;color:var(--doux)}
 .sources li{margin:4px 0}
+.sources li a{display:inline-block;min-height:24px;padding:3px 0;vertical-align:baseline} /* § 77 (05/12/2026) : cibles à toucher ≥ 24 px (liens de la page Majels et puits à 17 px) */
 ol.etapes{padding-inline-start:20px;margin:0}
 ol.etapes li{margin:0 0 8px}
 .avert{font-size:13px;color:var(--doux);background:var(--bg);border-radius:12px;padding:10px 12px;margin:12px 0 0}
@@ -625,3 +626,34 @@ html:not([dir="rtl"]) #ci-table-citerne td.m{white-space:nowrap;overflow-wrap:no
 [dir="rtl"] .deborde-debut{-webkit-mask-image:linear-gradient(to left,transparent,#000 22%);mask-image:linear-gradient(to left,transparent,#000 22%)}
 .deborde-debut.deborde-fin{-webkit-mask-image:linear-gradient(to right,transparent,#000 18%,#000 82%,transparent);mask-image:linear-gradient(to right,transparent,#000 18%,#000 82%,transparent)}
 @media (min-width:760px){.entete .menu .wrap{flex-wrap:wrap;overflow-x:visible}}
+
+/* ---- page citerne : calculateur « Que faut-il acheter ? » (05/12/2026) : « 1. À remplir » (cadre pointillé) -> « 2. Votre liste d'achat » (cadre vert) ---- */
+:root{--ci-ok:#1F7A47}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ci-ok:#6FD39B}}
+.ci-calc h2{margin:0 0 4px}
+.ci-remplir{border:2px dashed var(--vert);border-radius:14px;padding:12px 12px 2px;margin:12px 0 0}
+.ci-resultat{border:2px solid var(--ci-ok);border-radius:14px;padding:12px;margin:14px 0 0;background:var(--vert-tres-clair)}
+.ci-etape{display:flex;align-items:center;gap:8px;margin:0 0 10px;font-size:17px}
+.ci-num{display:inline-flex;align-items:center;justify-content:center;flex:none;width:28px;height:28px;border-radius:50%;background:var(--vert);color:var(--sur-vert);font-weight:800;font-size:15px}
+.ci-resultat .ci-etape .ci-num{background:var(--ci-ok)}
+.ci-q{border:0;margin:0 0 14px;padding:0;min-width:0}
+.ci-q legend,.ci-q>label{display:block;padding:0;margin:0 0 6px;font-weight:700;font-size:15px}
+.ci-q[hidden]{display:none}
+.ci-choix{display:flex;flex-wrap:wrap;gap:8px}
+.ci-choix label{position:relative;flex:1 1 auto;min-width:44px}
+.ci-choix input{position:absolute;opacity:0;width:1px;height:1px;margin:0;inset-inline-start:8px;top:8px}
+.ci-choix .ci-b{display:flex;align-items:center;justify-content:center;min-height:44px;padding:8px 12px;border:2px solid var(--ligne);border-radius:12px;background:var(--carte);color:var(--texte);font-weight:700;font-size:15px;line-height:1.25;text-align:center;cursor:pointer}
+.ci-choix input:checked+.ci-b{border-color:var(--vert);background:var(--vert);color:var(--sur-vert)}
+.ci-choix input:focus-visible+.ci-b{outline:3px solid var(--or);outline-offset:2px}
+.ci-q select{min-height:44px;min-width:110px;padding:6px 10px;border:2px solid var(--ligne);border-radius:12px;background:var(--carte);color:var(--texte);font:inherit;font-size:16px;font-weight:700}
+.ci-q select:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+#ci-sortie p{margin:6px 0}
+#ci-sortie .ci-cle{font-size:16.5px}
+#ci-sortie .ci-verdict{font-weight:700}
+.ci-achats{list-style:none;padding:0;margin:10px 0}
+.ci-achats li{display:flex;align-items:flex-start;gap:10px;padding:8px 0;border-top:1px solid var(--ligne);font-size:15px;line-height:1.45}
+.ci-no{display:inline-flex;align-items:center;justify-content:center;flex:none;min-width:26px;height:26px;border-radius:50%;background:var(--vert);color:var(--sur-vert);font-weight:800;font-size:13px}
+.ci-prix{display:block;font-size:13.5px;color:var(--doux)}
+#ci-sortie .ci-total{font-weight:800;margin-top:10px}
+#ci-sortie .ci-plombier{font-weight:700}
+.ci-svg .num.dans-liste circle{stroke:var(--or);stroke-width:4}

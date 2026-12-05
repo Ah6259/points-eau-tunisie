@@ -344,3 +344,60 @@
 343	São indicações gerais: peça conselho a um canalizador e deixe a ligação elétrica a um eletricista.
 344	Cortes de água: reservatório de 300 a 1000 L e bomba de pressão. Esquema, peças, etapas e tamanhos.
 345	Página « Um reservatório de água em casa »: quando a água é cortada, o circuito reservatório + bomba em esquema, as peças, as etapas, os tamanhos certos e onde comprar.
+346	O que é preciso comprar?
+347	Responda a algumas perguntas: a lista de compras é calculada sozinha.
+348	Para preencher
+349	Casas de banho
+350	3 ou mais
+351	Não sei
+352	Área da casa
+353	Menos de 80 m²
+354	De 80 a 150 m²
+355	Mais de 150 m²
+356	Andares abastecidos
+357	Só rés-do-chão
+358	1 andar acima
+359	2 andares ou mais
+360	Pessoas na casa
+361	Já tem um depósito?
+362	Não
+363	2000 L
+364	Cortes habituais
+365	Algumas horas
+366	Cerca de 1 dia
+367	2 a 3 dias
+368	A sua lista de compras
+369	1 casa de banho, no máximo 1 andar
+370	2 casas de banho
+371	3 casas de banho ou mais, ou 2 andares ou mais
+372	{n} × 1000 L
+373	1 cv
+374	Torneira de corte
+375	Válvula de retenção
+376	Torneira de boia 3/4"
+377	Depósito alimentar opaco de {c}
+378	Válvula de saída
+379	Bomba de pressão de {c}
+380	Press-control
+381	Redutor de pressão 3 bar
+382	Válvula de by-pass
+383	Tomada com terra e disjuntor diferencial de 30 mA
+384	O seu depósito dura cerca de {n} dia.
+385	O seu depósito dura cerca de {n} dias.
+386	Chega para os seus cortes habituais: não precisa de comprar depósito.
+387	É um pouco à justa: poupando água, chega muitas vezes. Não precisa de comprar depósito.
+388	É bem menos do que os seus cortes habituais: junte um 2.º depósito de {c}.
+389	Depósito aconselhado:
+390	Necessidade durante um corte: cerca de {n} L (100 L por pessoa e por dia).
+391	Bomba de pressão aconselhada:
+392	1 casa de banho, no máximo 1 andar: cerca de 370 W, até cerca de 40 L/min.
+393	2 casas de banho: cerca de 550 W.
+394	3 casas de banho ou mais, ou 2 andares ou mais: cerca de 750 W, até cerca de 90 L/min, com um redutor de pressão regulado para 3 bar.
+395	Preços vistos a 05/12/2026:
+396	{n} DT na {b}
+397	(preço de um depósito)
+398	Total indicativo das peças com preço: cerca de {a} DT.
+399	Total indicativo das peças com preço: de {a} a {b} DT.
+400	Não contado: tubos, acessórios, peças sem preço e mão de obra.
+401	Indicações gerais: peça a um canalizador para verificar.
+402	Calculadora « O que é preciso comprar? » (página do depósito): indica as casas de banho (ou a área), os andares, as pessoas, o depósito que já tem e os cortes habituais; o depósito, a bomba e a lista de compras com os preços são calculados sozinhos.

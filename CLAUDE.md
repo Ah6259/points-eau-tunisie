@@ -187,3 +187,15 @@ Règles communes : `../../regles communes a tous les sites.md`.
   (`deborde-debut`, page.js). Version 20261205c. Les prix changent : les revérifier avant toute retouche de la page.
 - Vu en passant (non corrigé, autre page) : l'audit de design signale sur majels-et-puits/ des liens de 17 px de haut (D6).
 
+
+## 05/12/2026 — calculateur « Que faut-il acheter ? » en haut de citerne/ (demande d'Ahmed : « les gens disent juste combien de salles de bain… et le calcul se fait »)
+- Après le principe, avant le schéma (`section#calcul`, 21 langues) : « 1. À remplir » (cadre pointillé, `form#ci-form`, gros boutons ≥ 44 px) : salles de bain
+  (1 / 2 / 3 ou plus / je ne sais pas -> question « Surface » montrée : < 80 = 1, 80-150 = 2, > 150 = 3), étages alimentés, personnes (1-10), citerne déjà là
+  (non / 300 / 500 / 1 000 / 2 000 L), coupures (quelques heures = 0,5 j / 1 j / 2-3 j = 3 j) -> « 2. Votre liste d'achat » (cadre vert), mise à jour à chaque choix.
+- UNE source de vérité : `window.CITERNE_REGLES` d'`assets/citerne.js` (100 L/personne/jour ; plus petite de 300/500/1 000 L, sinon n × 1 000 L ; citerne déjà là :
+  durée en jours, 2e citerne seulement si elle couvre < 75 % du besoin ; 1 SdB et ≤ 1 étage = 0,5 CV, 2 SdB = 0,75 CV, ≥ 3 SdB ou ≥ 2 étages = 1 CV + réducteur 3 bar).
+  Liste = numéros du schéma (1, 2, 3, 4 si achat, 7, 8, 9, 10, 11 si 1 CV, 12, 13), mis en valeur sur le schéma (`g.num.dans-liste`) ; prix SEULEMENT ceux de l'étude
+  (0,75 CV et 300 L : aucun prix) ; total en fourchette + « Non compté… » + « faites vérifier par un plombier ». Lignes du tableau « Quel surpresseur ? » réécrites
+  sur la même règle. Test « citerne, calculateur » de test_site.mjs (cas d'Ahmed + tableaux = règles + ar/de), sabotage « litresParJour 150 », 2 scénarios du
+  visiteur simulé, FONCTIONS + ligne dans « Comment fonctionne le site ? ». 57 textes ajoutés (Claude, non relus). Pas de bouton « Partager mon résultat ».
+- § 77 : liens des listes `.sources` à 24 px de haut (majels-et-puits/ : 19 liens de 17 px) ; audit design 0 défaut. VERSION 20261205d.

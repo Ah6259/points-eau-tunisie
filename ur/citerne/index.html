@@ -51,9 +51,9 @@
 <meta property="og:locale" content="ur_PK">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&family=Noto+Kufi+Arabic:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/style.css?v=20261205c">
-<script src="../../assets/l/ur.js?v=20261205c"></script>
-<script src="../../assets/page.js?v=20261205c"></script>
+<link rel="stylesheet" href="../../assets/style.css?v=20261205d">
+<script src="../../assets/l/ur.js?v=20261205d"></script>
+<script src="../../assets/page.js?v=20261205d"></script>
 </head>
 <body>
 <header class="entete" id="entete"></header>
@@ -72,6 +72,26 @@
   <section class="carte ci-principe">
     <h2><span data-l="en">اصول مختصراً</span></h2>
     <p><span data-l="en">نلکے کا پانی ٹنکی بھرتا ہے؛ ٹنکی بھر جائے تو فلوٹ والو اسے بند کر دیتا ہے۔ پریشر پمپ ٹنکی سے پانی لے کر دباؤ کے ساتھ گھر میں بھیجتا ہے، چاہے نلکے کا پانی بند ہو۔</span></p>
+  </section>
+
+  <section class="carte ci-calc" id="calcul">
+    <!-- Calculateur « Que faut-il acheter ? » (05/12/2026, demande d'Ahmed) : les règles et les prix sont dans assets/citerne.js
+         (window.CITERNE_REGLES, UNE seule source de vérité : les 2 tableaux plus bas en sont tirés, tools/test_site.mjs le vérifie). -->
+    <h2><span data-l="en">کیا خریدنا ہے؟</span></h2>
+    <p class="aide"><span data-l="en">چند سوالوں کے جواب دیں: خریداری کی فہرست خود بخود بن جاتی ہے۔</span></p>
+    <form class="ci-remplir" id="ci-form" action="#calcul">
+      <h3 class="ci-etape"><span class="ci-num">1</span> <span data-l="en">بھریں</span></h3>
+      <fieldset class="ci-q"><legend><span data-l="en">غسل خانے</span></legend><div class="ci-choix"><label><input type="radio" name="sdb" value="1" checked><span class="ci-b">1</span></label><label><input type="radio" name="sdb" value="2"><span class="ci-b">2</span></label><label><input type="radio" name="sdb" value="3"><span class="ci-b"><span data-l="en">3 یا زیادہ</span></span></label><label><input type="radio" name="sdb" value="?"><span class="ci-b"><span data-l="en">مجھے نہیں معلوم</span></span></label></div></fieldset>
+      <fieldset class="ci-q" id="ci-q-surface" hidden><legend><span data-l="en">گھر کا رقبہ</span></legend><div class="ci-choix"><label><input type="radio" name="surface" value="moins-80"><span class="ci-b"><span data-l="en">80 m² سے کم</span></span></label><label><input type="radio" name="surface" value="80-150" checked><span class="ci-b"><span data-l="en">80 سے 150 m²</span></span></label><label><input type="radio" name="surface" value="plus-150"><span class="ci-b"><span data-l="en">150 m² سے زیادہ</span></span></label></div></fieldset>
+      <fieldset class="ci-q"><legend><span data-l="en">پانی والی منزلیں</span></legend><div class="ci-choix"><label><input type="radio" name="etages" value="0" checked><span class="ci-b"><span data-l="en">صرف زمینی منزل</span></span></label><label><input type="radio" name="etages" value="1"><span class="ci-b"><span data-l="en">اوپر 1 منزل</span></span></label><label><input type="radio" name="etages" value="2"><span class="ci-b"><span data-l="en">2 یا زیادہ منزلیں</span></span></label></div></fieldset>
+      <div class="ci-q"><label for="ci-pers"><span data-l="en">گھر میں افراد</span></label><select id="ci-pers" name="pers"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4" selected>4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select></div>
+      <fieldset class="ci-q"><legend><span data-l="en">کیا آپ کے پاس پہلے سے ٹنکی ہے؟</span></legend><div class="ci-choix"><label><input type="radio" name="deja" value="0" checked><span class="ci-b"><span data-l="en">نہیں</span></span></label><label><input type="radio" name="deja" value="300"><span class="ci-b"><span data-l="en">300 لیٹر</span></span></label><label><input type="radio" name="deja" value="500"><span class="ci-b"><span data-l="en">500 لیٹر</span></span></label><label><input type="radio" name="deja" value="1000"><span class="ci-b"><span data-l="en">1000 لیٹر</span></span></label><label><input type="radio" name="deja" value="2000"><span class="ci-b"><span data-l="en">2,000 لیٹر</span></span></label></div></fieldset>
+      <fieldset class="ci-q"><legend><span data-l="en">معمول کی بندش</span></legend><div class="ci-choix"><label><input type="radio" name="coupure" value="heures"><span class="ci-b"><span data-l="en">چند گھنٹے</span></span></label><label><input type="radio" name="coupure" value="jour" checked><span class="ci-b"><span data-l="en">تقریباً 1 دن</span></span></label><label><input type="radio" name="coupure" value="jours"><span class="ci-b"><span data-l="en">2 سے 3 دن</span></span></label></div></fieldset>
+    </form>
+    <div class="ci-resultat" id="ci-resultat">
+      <h3 class="ci-etape"><span class="ci-num">2</span> <span data-l="en">آپ کی خریداری کی فہرست</span></h3>
+      <div id="ci-sortie" aria-live="polite"></div>
+    </div>
   </section>
 
   <section class="carte ci-schema" id="schema">
@@ -176,9 +196,9 @@
       <table class="bareme ci-table" id="ci-table-pompe">
         <thead><tr><th><span data-l="en">آپ کا گھر</span></th><th><span data-l="en">300 لیٹر</span></th><th><span data-l="en">500 لیٹر</span></th><th><span data-l="en">1000 لیٹر</span></th></tr></thead>
         <tbody>
-<tr><td><span data-l="en">کچن + 1 باتھ روم</span></td><td class="m"><span data-l="en">0.5 ہارس پاور</span></td><td class="m"><span data-l="en">0.5 ہارس پاور</span></td><td class="m"><span data-l="en">0.5 ہارس پاور</span></td></tr>
-<tr><td><span data-l="en">2 باتھ روم یا ایک منزل</span></td><td class="m"><span data-l="en">0.75 ہارس پاور</span></td><td class="m"><span data-l="en">0.75 ہارس پاور</span></td><td class="m"><span data-l="en">0.75 ہارس پاور</span></td></tr>
-<tr><td><span data-l="en">2 سے 3 منزلیں یا ایک ساتھ کئی نلکے</span></td><td class="m"><span data-l="en">1 ہارس پاور + ریڈیوسر (ٹنکی جلد خالی)</span></td><td class="m"><span data-l="en">1 ہارس پاور + ریڈیوسر</span></td><td class="m"><span data-l="en">1 ہارس پاور + ریڈیوسر</span></td></tr>
+<tr><td><span data-l="en">1 غسل خانہ، زیادہ سے زیادہ 1 منزل</span></td><td class="m"><span data-l="en">0.5 ہارس پاور</span></td><td class="m"><span data-l="en">0.5 ہارس پاور</span></td><td class="m"><span data-l="en">0.5 ہارس پاور</span></td></tr>
+<tr><td><span data-l="en">2 غسل خانے</span></td><td class="m"><span data-l="en">0.75 ہارس پاور</span></td><td class="m"><span data-l="en">0.75 ہارس پاور</span></td><td class="m"><span data-l="en">0.75 ہارس پاور</span></td></tr>
+<tr><td><span data-l="en">3 یا زیادہ غسل خانے، یا 2 یا زیادہ منزلیں</span></td><td class="m"><span data-l="en">1 ہارس پاور + ریڈیوسر (ٹنکی جلد خالی)</span></td><td class="m"><span data-l="en">1 ہارس پاور + ریڈیوسر</span></td><td class="m"><span data-l="en">1 ہارس پاور + ریڈیوسر</span></td></tr>
         </tbody>
       </table>
       <p class="aide"><span data-l="en">0.5 ہارس پاور ≈ 370 واٹ، تقریباً 40 لیٹر فی منٹ تک؛ 0.75 ہارس پاور ≈ 550 واٹ؛ 1 ہارس پاور ≈ 750 واٹ، تقریباً 90 لیٹر فی منٹ تک۔ آرام دہ دباؤ: 2 سے 3 بار۔ شک ہو تو تھوڑا زیادہ طاقتور لیں۔ جوڑ: پمپ کے داخلے اور اخراج جتنے قطر کے (عموماً 1 انچ)۔</span></p>
@@ -213,6 +233,7 @@
 </script>
 </main>
 <footer id="pied"></footer>
+<script src="../../assets/citerne.js?v=20261205d"></script>
 <script data-goatcounter="https://prix-eaux-tunisie.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

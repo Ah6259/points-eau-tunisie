@@ -52,5 +52,21 @@
   "nom": "page citerne en arabe : schéma du circuit",
   "lire": "#schema svg g.num",
   "attente": 1500
+ },
+ {
+  "page": "citerne/",
+  "nom": "page citerne : calculateur, 3 salles de bain et 6 personnes -> la liste d'achat se met à jour (1 CV + réducteur)",
+  "attente": 1500,
+  "etapes": [{"sel": "#ci-form input[name=\"sdb\"][value=\"3\"] + .ci-b", "clic": true}, {"sel": "#ci-pers", "valeur": "6"}],
+  "apres": 600,
+  "lire": "#ci-sortie .ci-achats li"
+ },
+ {
+  "page": "ar/citerne/",
+  "nom": "page citerne en arabe : calculateur rempli (citerne de 1 000 L déjà là)",
+  "attente": 1500,
+  "etapes": [{"sel": "#ci-form input[name=\"deja\"][value=\"1000\"] + .ci-b", "clic": true}],
+  "apres": 600,
+  "lire": "#ci-sortie .ci-achats li"
  }
 ]

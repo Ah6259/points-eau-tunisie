@@ -51,9 +51,9 @@
 <meta property="og:locale" content="pt_PT">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&family=Noto+Kufi+Arabic:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/style.css?v=20261205c">
-<script src="../../assets/l/pt.js?v=20261205c"></script>
-<script src="../../assets/page.js?v=20261205c"></script>
+<link rel="stylesheet" href="../../assets/style.css?v=20261205d">
+<script src="../../assets/l/pt.js?v=20261205d"></script>
+<script src="../../assets/page.js?v=20261205d"></script>
 </head>
 <body>
 <header class="entete" id="entete"></header>
@@ -72,6 +72,26 @@
   <section class="carte ci-principe">
     <h2><span data-l="en">O princípio em resumo</span></h2>
     <p><span data-l="en">A água da rede enche o reservatório; uma torneira de boia fecha-o quando está cheio. A bomba de pressão retira a água do reservatório e envia-a com pressão para a casa, mesmo quando a rede está cortada.</span></p>
+  </section>
+
+  <section class="carte ci-calc" id="calcul">
+    <!-- Calculateur « Que faut-il acheter ? » (05/12/2026, demande d'Ahmed) : les règles et les prix sont dans assets/citerne.js
+         (window.CITERNE_REGLES, UNE seule source de vérité : les 2 tableaux plus bas en sont tirés, tools/test_site.mjs le vérifie). -->
+    <h2><span data-l="en">O que é preciso comprar?</span></h2>
+    <p class="aide"><span data-l="en">Responda a algumas perguntas: a lista de compras é calculada sozinha.</span></p>
+    <form class="ci-remplir" id="ci-form" action="#calcul">
+      <h3 class="ci-etape"><span class="ci-num">1</span> <span data-l="en">Para preencher</span></h3>
+      <fieldset class="ci-q"><legend><span data-l="en">Casas de banho</span></legend><div class="ci-choix"><label><input type="radio" name="sdb" value="1" checked><span class="ci-b">1</span></label><label><input type="radio" name="sdb" value="2"><span class="ci-b">2</span></label><label><input type="radio" name="sdb" value="3"><span class="ci-b"><span data-l="en">3 ou mais</span></span></label><label><input type="radio" name="sdb" value="?"><span class="ci-b"><span data-l="en">Não sei</span></span></label></div></fieldset>
+      <fieldset class="ci-q" id="ci-q-surface" hidden><legend><span data-l="en">Área da casa</span></legend><div class="ci-choix"><label><input type="radio" name="surface" value="moins-80"><span class="ci-b"><span data-l="en">Menos de 80 m²</span></span></label><label><input type="radio" name="surface" value="80-150" checked><span class="ci-b"><span data-l="en">De 80 a 150 m²</span></span></label><label><input type="radio" name="surface" value="plus-150"><span class="ci-b"><span data-l="en">Mais de 150 m²</span></span></label></div></fieldset>
+      <fieldset class="ci-q"><legend><span data-l="en">Andares abastecidos</span></legend><div class="ci-choix"><label><input type="radio" name="etages" value="0" checked><span class="ci-b"><span data-l="en">Só rés-do-chão</span></span></label><label><input type="radio" name="etages" value="1"><span class="ci-b"><span data-l="en">1 andar acima</span></span></label><label><input type="radio" name="etages" value="2"><span class="ci-b"><span data-l="en">2 andares ou mais</span></span></label></div></fieldset>
+      <div class="ci-q"><label for="ci-pers"><span data-l="en">Pessoas na casa</span></label><select id="ci-pers" name="pers"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4" selected>4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select></div>
+      <fieldset class="ci-q"><legend><span data-l="en">Já tem um depósito?</span></legend><div class="ci-choix"><label><input type="radio" name="deja" value="0" checked><span class="ci-b"><span data-l="en">Não</span></span></label><label><input type="radio" name="deja" value="300"><span class="ci-b"><span data-l="en">300 L</span></span></label><label><input type="radio" name="deja" value="500"><span class="ci-b"><span data-l="en">500 L</span></span></label><label><input type="radio" name="deja" value="1000"><span class="ci-b"><span data-l="en">1000 L</span></span></label><label><input type="radio" name="deja" value="2000"><span class="ci-b"><span data-l="en">2000 L</span></span></label></div></fieldset>
+      <fieldset class="ci-q"><legend><span data-l="en">Cortes habituais</span></legend><div class="ci-choix"><label><input type="radio" name="coupure" value="heures"><span class="ci-b"><span data-l="en">Algumas horas</span></span></label><label><input type="radio" name="coupure" value="jour" checked><span class="ci-b"><span data-l="en">Cerca de 1 dia</span></span></label><label><input type="radio" name="coupure" value="jours"><span class="ci-b"><span data-l="en">2 a 3 dias</span></span></label></div></fieldset>
+    </form>
+    <div class="ci-resultat" id="ci-resultat">
+      <h3 class="ci-etape"><span class="ci-num">2</span> <span data-l="en">A sua lista de compras</span></h3>
+      <div id="ci-sortie" aria-live="polite"></div>
+    </div>
   </section>
 
   <section class="carte ci-schema" id="schema">
@@ -176,9 +196,9 @@
       <table class="bareme ci-table" id="ci-table-pompe">
         <thead><tr><th><span data-l="en">A sua casa</span></th><th><span data-l="en">300 L</span></th><th><span data-l="en">500 L</span></th><th><span data-l="en">1000 L</span></th></tr></thead>
         <tbody>
-<tr><td><span data-l="en">Cozinha + 1 casa de banho</span></td><td class="m"><span data-l="en">0,5 cv</span></td><td class="m"><span data-l="en">0,5 cv</span></td><td class="m"><span data-l="en">0,5 cv</span></td></tr>
-<tr><td><span data-l="en">2 casas de banho ou um andar</span></td><td class="m"><span data-l="en">0,75 cv</span></td><td class="m"><span data-l="en">0,75 cv</span></td><td class="m"><span data-l="en">0,75 cv</span></td></tr>
-<tr><td><span data-l="en">2 a 3 andares ou várias torneiras ao mesmo tempo</span></td><td class="m"><span data-l="en">1 cv + redutor (reservatório esvazia depressa)</span></td><td class="m"><span data-l="en">1 cv + redutor</span></td><td class="m"><span data-l="en">1 cv + redutor</span></td></tr>
+<tr><td><span data-l="en">1 casa de banho, no máximo 1 andar</span></td><td class="m"><span data-l="en">0,5 cv</span></td><td class="m"><span data-l="en">0,5 cv</span></td><td class="m"><span data-l="en">0,5 cv</span></td></tr>
+<tr><td><span data-l="en">2 casas de banho</span></td><td class="m"><span data-l="en">0,75 cv</span></td><td class="m"><span data-l="en">0,75 cv</span></td><td class="m"><span data-l="en">0,75 cv</span></td></tr>
+<tr><td><span data-l="en">3 casas de banho ou mais, ou 2 andares ou mais</span></td><td class="m"><span data-l="en">1 cv + redutor (reservatório esvazia depressa)</span></td><td class="m"><span data-l="en">1 cv + redutor</span></td><td class="m"><span data-l="en">1 cv + redutor</span></td></tr>
         </tbody>
       </table>
       <p class="aide"><span data-l="en">0,5 cv ≈ 370 W, até cerca de 40 L/min; 0,75 cv ≈ 550 W; 1 cv ≈ 750 W, até cerca de 90 L/min. Pressão confortável: 2 a 3 bar. Na dúvida, escolha um pouco mais forte. Ligações: mesmo diâmetro da entrada e da saída da bomba (muitas vezes 1").</span></p>
@@ -213,6 +233,7 @@
 </script>
 </main>
 <footer id="pied"></footer>
+<script src="../../assets/citerne.js?v=20261205d"></script>
 <script data-goatcounter="https://prix-eaux-tunisie.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

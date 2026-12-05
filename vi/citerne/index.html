@@ -51,9 +51,9 @@
 <meta property="og:locale" content="vi_VN">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&family=Noto+Kufi+Arabic:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/style.css?v=20261205c">
-<script src="../../assets/l/vi.js?v=20261205c"></script>
-<script src="../../assets/page.js?v=20261205c"></script>
+<link rel="stylesheet" href="../../assets/style.css?v=20261205d">
+<script src="../../assets/l/vi.js?v=20261205d"></script>
+<script src="../../assets/page.js?v=20261205d"></script>
 </head>
 <body>
 <header class="entete" id="entete"></header>
@@ -72,6 +72,26 @@
   <section class="carte ci-principe">
     <h2><span data-l="en">Nguyên lý tóm tắt</span></h2>
     <p><span data-l="en">Nước máy chảy vào bồn; van phao tự đóng khi bồn đầy. Máy bơm tăng áp hút nước từ bồn và đẩy nước có áp lực vào nhà, kể cả khi nước máy bị cắt.</span></p>
+  </section>
+
+  <section class="carte ci-calc" id="calcul">
+    <!-- Calculateur « Que faut-il acheter ? » (05/12/2026, demande d'Ahmed) : les règles et les prix sont dans assets/citerne.js
+         (window.CITERNE_REGLES, UNE seule source de vérité : les 2 tableaux plus bas en sont tirés, tools/test_site.mjs le vérifie). -->
+    <h2><span data-l="en">Cần mua gì?</span></h2>
+    <p class="aide"><span data-l="en">Trả lời vài câu hỏi: danh sách cần mua sẽ tự được tính.</span></p>
+    <form class="ci-remplir" id="ci-form" action="#calcul">
+      <h3 class="ci-etape"><span class="ci-num">1</span> <span data-l="en">Điền vào</span></h3>
+      <fieldset class="ci-q"><legend><span data-l="en">Phòng tắm</span></legend><div class="ci-choix"><label><input type="radio" name="sdb" value="1" checked><span class="ci-b">1</span></label><label><input type="radio" name="sdb" value="2"><span class="ci-b">2</span></label><label><input type="radio" name="sdb" value="3"><span class="ci-b"><span data-l="en">3 trở lên</span></span></label><label><input type="radio" name="sdb" value="?"><span class="ci-b"><span data-l="en">Tôi không biết</span></span></label></div></fieldset>
+      <fieldset class="ci-q" id="ci-q-surface" hidden><legend><span data-l="en">Diện tích nhà</span></legend><div class="ci-choix"><label><input type="radio" name="surface" value="moins-80"><span class="ci-b"><span data-l="en">Dưới 80 m²</span></span></label><label><input type="radio" name="surface" value="80-150" checked><span class="ci-b"><span data-l="en">Từ 80 đến 150 m²</span></span></label><label><input type="radio" name="surface" value="plus-150"><span class="ci-b"><span data-l="en">Trên 150 m²</span></span></label></div></fieldset>
+      <fieldset class="ci-q"><legend><span data-l="en">Số tầng cấp nước</span></legend><div class="ci-choix"><label><input type="radio" name="etages" value="0" checked><span class="ci-b"><span data-l="en">Chỉ tầng trệt</span></span></label><label><input type="radio" name="etages" value="1"><span class="ci-b"><span data-l="en">Thêm 1 tầng phía trên</span></span></label><label><input type="radio" name="etages" value="2"><span class="ci-b"><span data-l="en">2 tầng trở lên</span></span></label></div></fieldset>
+      <div class="ci-q"><label for="ci-pers"><span data-l="en">Số người trong nhà</span></label><select id="ci-pers" name="pers"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4" selected>4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select></div>
+      <fieldset class="ci-q"><legend><span data-l="en">Bạn đã có bồn nước chưa?</span></legend><div class="ci-choix"><label><input type="radio" name="deja" value="0" checked><span class="ci-b"><span data-l="en">Chưa</span></span></label><label><input type="radio" name="deja" value="300"><span class="ci-b"><span data-l="en">300 L</span></span></label><label><input type="radio" name="deja" value="500"><span class="ci-b"><span data-l="en">500 L</span></span></label><label><input type="radio" name="deja" value="1000"><span class="ci-b"><span data-l="en">1.000 L</span></span></label><label><input type="radio" name="deja" value="2000"><span class="ci-b"><span data-l="en">2.000 L</span></span></label></div></fieldset>
+      <fieldset class="ci-q"><legend><span data-l="en">Thời gian cúp nước thường gặp</span></legend><div class="ci-choix"><label><input type="radio" name="coupure" value="heures"><span class="ci-b"><span data-l="en">Vài giờ</span></span></label><label><input type="radio" name="coupure" value="jour" checked><span class="ci-b"><span data-l="en">Khoảng 1 ngày</span></span></label><label><input type="radio" name="coupure" value="jours"><span class="ci-b"><span data-l="en">2 đến 3 ngày</span></span></label></div></fieldset>
+    </form>
+    <div class="ci-resultat" id="ci-resultat">
+      <h3 class="ci-etape"><span class="ci-num">2</span> <span data-l="en">Danh sách cần mua của bạn</span></h3>
+      <div id="ci-sortie" aria-live="polite"></div>
+    </div>
   </section>
 
   <section class="carte ci-schema" id="schema">
@@ -176,9 +196,9 @@
       <table class="bareme ci-table" id="ci-table-pompe">
         <thead><tr><th><span data-l="en">Nhà bạn</span></th><th><span data-l="en">300 L</span></th><th><span data-l="en">500 L</span></th><th><span data-l="en">1.000 L</span></th></tr></thead>
         <tbody>
-<tr><td><span data-l="en">Bếp + 1 phòng tắm</span></td><td class="m"><span data-l="en">0,5 HP</span></td><td class="m"><span data-l="en">0,5 HP</span></td><td class="m"><span data-l="en">0,5 HP</span></td></tr>
-<tr><td><span data-l="en">2 phòng tắm hoặc một tầng lầu</span></td><td class="m"><span data-l="en">0,75 HP</span></td><td class="m"><span data-l="en">0,75 HP</span></td><td class="m"><span data-l="en">0,75 HP</span></td></tr>
-<tr><td><span data-l="en">2 đến 3 tầng hoặc nhiều vòi cùng lúc</span></td><td class="m"><span data-l="en">1 HP + van giảm áp (bồn nhanh cạn)</span></td><td class="m"><span data-l="en">1 HP + van giảm áp</span></td><td class="m"><span data-l="en">1 HP + van giảm áp</span></td></tr>
+<tr><td><span data-l="en">1 phòng tắm, tối đa 1 tầng</span></td><td class="m"><span data-l="en">0,5 HP</span></td><td class="m"><span data-l="en">0,5 HP</span></td><td class="m"><span data-l="en">0,5 HP</span></td></tr>
+<tr><td><span data-l="en">2 phòng tắm</span></td><td class="m"><span data-l="en">0,75 HP</span></td><td class="m"><span data-l="en">0,75 HP</span></td><td class="m"><span data-l="en">0,75 HP</span></td></tr>
+<tr><td><span data-l="en">3 phòng tắm trở lên, hoặc 2 tầng trở lên</span></td><td class="m"><span data-l="en">1 HP + van giảm áp (bồn nhanh cạn)</span></td><td class="m"><span data-l="en">1 HP + van giảm áp</span></td><td class="m"><span data-l="en">1 HP + van giảm áp</span></td></tr>
         </tbody>
       </table>
       <p class="aide"><span data-l="en">0,5 HP ≈ 370 W, tối đa khoảng 40 L/phút; 0,75 HP ≈ 550 W; 1 HP ≈ 750 W, tối đa khoảng 90 L/phút. Áp lực dễ chịu: 2 đến 3 bar. Nếu phân vân, chọn loại mạnh hơn một chút. Đầu nối: cùng đường kính với cửa vào và cửa ra của bơm (thường là 1").</span></p>
@@ -213,6 +233,7 @@
 </script>
 </main>
 <footer id="pied"></footer>
+<script src="../../assets/citerne.js?v=20261205d"></script>
 <script data-goatcounter="https://prix-eaux-tunisie.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

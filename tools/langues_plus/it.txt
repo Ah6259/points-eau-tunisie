@@ -344,3 +344,60 @@
 343	Sono indicazioni generali: chiedete consiglio a un idraulico e affidate il collegamento elettrico a un elettricista.
 344	Interruzioni d'acqua: serbatoio da 300 a 1.000 L e autoclave. Schema, pezzi, fasi e misure.
 345	Pagina « Un serbatoio d'acqua in casa »: quando manca l'acqua, il circuito serbatoio + autoclave in uno schema, i pezzi, le fasi, le misure giuste e dove comprare.
+346	Cosa bisogna comprare?
+347	Rispondi a qualche domanda: la lista della spesa si calcola da sola.
+348	Da compilare
+349	Bagni
+350	3 o più
+351	Non lo so
+352	Superficie della casa
+353	Meno di 80 m²
+354	Da 80 a 150 m²
+355	Più di 150 m²
+356	Piani serviti
+357	Solo piano terra
+358	1 piano sopra
+359	2 piani o più
+360	Persone in casa
+361	Hai già un serbatoio?
+362	No
+363	2.000 L
+364	Interruzioni abituali
+365	Qualche ora
+366	Circa 1 giorno
+367	Da 2 a 3 giorni
+368	La tua lista della spesa
+369	1 bagno, al massimo 1 piano
+370	2 bagni
+371	3 bagni o più, oppure 2 piani o più
+372	{n} × 1.000 L
+373	1 CV
+374	Rubinetto d'arresto
+375	Valvola di non ritorno
+376	Rubinetto a galleggiante 3/4"
+377	Serbatoio alimentare opaco da {c}
+378	Valvola di uscita
+379	Autoclave da {c}
+380	Press-control
+381	Riduttore di pressione 3 bar
+382	Valvola di by-pass
+383	Presa con messa a terra e salvavita da 30 mA
+384	Il tuo serbatoio dura circa {n} giorno.
+385	Il tuo serbatoio dura circa {n} giorni.
+386	Basta per le tue interruzioni abituali: nessun serbatoio da comprare.
+387	È un po' scarso: risparmiando acqua spesso basta. Nessun serbatoio da comprare.
+388	È nettamente meno delle tue interruzioni abituali: aggiungi un 2° serbatoio da {c}.
+389	Serbatoio consigliato:
+390	Fabbisogno durante un'interruzione: circa {n} L (100 L a persona al giorno).
+391	Autoclave consigliata:
+392	1 bagno, al massimo 1 piano: circa 370 W, fino a circa 40 L/min.
+393	2 bagni: circa 550 W.
+394	3 bagni o più, oppure 2 piani o più: circa 750 W, fino a circa 90 L/min, con un riduttore di pressione regolato a 3 bar.
+395	Prezzi visti il 05/12/2026:
+396	{n} DT da {b}
+397	(prezzo di un serbatoio)
+398	Totale indicativo dei pezzi con prezzo: circa {a} DT.
+399	Totale indicativo dei pezzi con prezzo: da {a} a {b} DT.
+400	Non contati: tubi, raccordi, pezzi senza prezzo e manodopera.
+401	Indicazioni generali: fai controllare da un idraulico.
+402	Calcolatore « Cosa bisogna comprare? » (pagina del serbatoio): indichi bagni (o superficie), piani, persone, il serbatoio che hai già e le interruzioni abituali; serbatoio, autoclave e lista della spesa con i prezzi si calcolano da soli.

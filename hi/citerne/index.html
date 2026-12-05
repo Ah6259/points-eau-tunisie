@@ -51,9 +51,9 @@
 <meta property="og:locale" content="hi_IN">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&family=Noto+Kufi+Arabic:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/style.css?v=20261205c">
-<script src="../../assets/l/hi.js?v=20261205c"></script>
-<script src="../../assets/page.js?v=20261205c"></script>
+<link rel="stylesheet" href="../../assets/style.css?v=20261205d">
+<script src="../../assets/l/hi.js?v=20261205d"></script>
+<script src="../../assets/page.js?v=20261205d"></script>
 </head>
 <body>
 <header class="entete" id="entete"></header>
@@ -72,6 +72,26 @@
   <section class="carte ci-principe">
     <h2><span data-l="en">सिद्धांत संक्षेप में</span></h2>
     <p><span data-l="en">नल का पानी टंकी भरता है; टंकी भरने पर फ्लोट वाल्व उसे बंद कर देता है। प्रेशर पंप टंकी से पानी लेकर दबाव के साथ घर में भेजता है, तब भी जब नल का पानी बंद हो।</span></p>
+  </section>
+
+  <section class="carte ci-calc" id="calcul">
+    <!-- Calculateur « Que faut-il acheter ? » (05/12/2026, demande d'Ahmed) : les règles et les prix sont dans assets/citerne.js
+         (window.CITERNE_REGLES, UNE seule source de vérité : les 2 tableaux plus bas en sont tirés, tools/test_site.mjs le vérifie). -->
+    <h2><span data-l="en">क्या खरीदना है?</span></h2>
+    <p class="aide"><span data-l="en">कुछ सवालों के जवाब दें: ख़रीद की सूची अपने-आप बन जाती है।</span></p>
+    <form class="ci-remplir" id="ci-form" action="#calcul">
+      <h3 class="ci-etape"><span class="ci-num">1</span> <span data-l="en">भरें</span></h3>
+      <fieldset class="ci-q"><legend><span data-l="en">बाथरूम</span></legend><div class="ci-choix"><label><input type="radio" name="sdb" value="1" checked><span class="ci-b">1</span></label><label><input type="radio" name="sdb" value="2"><span class="ci-b">2</span></label><label><input type="radio" name="sdb" value="3"><span class="ci-b"><span data-l="en">3 या अधिक</span></span></label><label><input type="radio" name="sdb" value="?"><span class="ci-b"><span data-l="en">पता नहीं</span></span></label></div></fieldset>
+      <fieldset class="ci-q" id="ci-q-surface" hidden><legend><span data-l="en">घर का क्षेत्रफल</span></legend><div class="ci-choix"><label><input type="radio" name="surface" value="moins-80"><span class="ci-b"><span data-l="en">80 m² से कम</span></span></label><label><input type="radio" name="surface" value="80-150" checked><span class="ci-b"><span data-l="en">80 से 150 m²</span></span></label><label><input type="radio" name="surface" value="plus-150"><span class="ci-b"><span data-l="en">150 m² से अधिक</span></span></label></div></fieldset>
+      <fieldset class="ci-q"><legend><span data-l="en">जिन मंज़िलों में पानी जाता है</span></legend><div class="ci-choix"><label><input type="radio" name="etages" value="0" checked><span class="ci-b"><span data-l="en">केवल भूतल</span></span></label><label><input type="radio" name="etages" value="1"><span class="ci-b"><span data-l="en">ऊपर 1 मंज़िल</span></span></label><label><input type="radio" name="etages" value="2"><span class="ci-b"><span data-l="en">2 या अधिक मंज़िलें</span></span></label></div></fieldset>
+      <div class="ci-q"><label for="ci-pers"><span data-l="en">घर में लोग</span></label><select id="ci-pers" name="pers"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4" selected>4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select></div>
+      <fieldset class="ci-q"><legend><span data-l="en">क्या आपके पास पहले से टंकी है?</span></legend><div class="ci-choix"><label><input type="radio" name="deja" value="0" checked><span class="ci-b"><span data-l="en">नहीं</span></span></label><label><input type="radio" name="deja" value="300"><span class="ci-b"><span data-l="en">300 लीटर</span></span></label><label><input type="radio" name="deja" value="500"><span class="ci-b"><span data-l="en">500 लीटर</span></span></label><label><input type="radio" name="deja" value="1000"><span class="ci-b"><span data-l="en">1000 लीटर</span></span></label><label><input type="radio" name="deja" value="2000"><span class="ci-b"><span data-l="en">2,000 लीटर</span></span></label></div></fieldset>
+      <fieldset class="ci-q"><legend><span data-l="en">आम तौर पर पानी कितनी देर बंद रहता है</span></legend><div class="ci-choix"><label><input type="radio" name="coupure" value="heures"><span class="ci-b"><span data-l="en">कुछ घंटे</span></span></label><label><input type="radio" name="coupure" value="jour" checked><span class="ci-b"><span data-l="en">लगभग 1 दिन</span></span></label><label><input type="radio" name="coupure" value="jours"><span class="ci-b"><span data-l="en">2 से 3 दिन</span></span></label></div></fieldset>
+    </form>
+    <div class="ci-resultat" id="ci-resultat">
+      <h3 class="ci-etape"><span class="ci-num">2</span> <span data-l="en">आपकी ख़रीद सूची</span></h3>
+      <div id="ci-sortie" aria-live="polite"></div>
+    </div>
   </section>
 
   <section class="carte ci-schema" id="schema">
@@ -176,9 +196,9 @@
       <table class="bareme ci-table" id="ci-table-pompe">
         <thead><tr><th><span data-l="en">आपका घर</span></th><th><span data-l="en">300 लीटर</span></th><th><span data-l="en">500 लीटर</span></th><th><span data-l="en">1000 लीटर</span></th></tr></thead>
         <tbody>
-<tr><td><span data-l="en">रसोई + 1 बाथरूम</span></td><td class="m"><span data-l="en">0.5 HP</span></td><td class="m"><span data-l="en">0.5 HP</span></td><td class="m"><span data-l="en">0.5 HP</span></td></tr>
-<tr><td><span data-l="en">2 बाथरूम या एक मंज़िल</span></td><td class="m"><span data-l="en">0.75 HP</span></td><td class="m"><span data-l="en">0.75 HP</span></td><td class="m"><span data-l="en">0.75 HP</span></td></tr>
-<tr><td><span data-l="en">2 से 3 मंज़िलें या एक साथ कई नल</span></td><td class="m"><span data-l="en">1 HP + रिड्यूसर (टंकी जल्दी खाली)</span></td><td class="m"><span data-l="en">1 HP + रिड्यूसर</span></td><td class="m"><span data-l="en">1 HP + रिड्यूसर</span></td></tr>
+<tr><td><span data-l="en">1 बाथरूम, अधिकतम 1 मंज़िल</span></td><td class="m"><span data-l="en">0.5 HP</span></td><td class="m"><span data-l="en">0.5 HP</span></td><td class="m"><span data-l="en">0.5 HP</span></td></tr>
+<tr><td><span data-l="en">2 बाथरूम</span></td><td class="m"><span data-l="en">0.75 HP</span></td><td class="m"><span data-l="en">0.75 HP</span></td><td class="m"><span data-l="en">0.75 HP</span></td></tr>
+<tr><td><span data-l="en">3 या अधिक बाथरूम, या 2 या अधिक मंज़िलें</span></td><td class="m"><span data-l="en">1 HP + रिड्यूसर (टंकी जल्दी खाली)</span></td><td class="m"><span data-l="en">1 HP + रिड्यूसर</span></td><td class="m"><span data-l="en">1 HP + रिड्यूसर</span></td></tr>
         </tbody>
       </table>
       <p class="aide"><span data-l="en">0.5 HP ≈ 370 W, लगभग 40 लीटर/मिनट तक; 0.75 HP ≈ 550 W; 1 HP ≈ 750 W, लगभग 90 लीटर/मिनट तक। आरामदायक दबाव: 2 से 3 बार। शक हो तो थोड़ा ज़्यादा ताक़तवर लें। जोड़: पंप के इनलेट और आउटलेट जितने व्यास के (अक्सर 1")।</span></p>
@@ -213,6 +233,7 @@
 </script>
 </main>
 <footer id="pied"></footer>
+<script src="../../assets/citerne.js?v=20261205d"></script>
 <script data-goatcounter="https://prix-eaux-tunisie.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

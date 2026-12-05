@@ -51,9 +51,9 @@
 <meta property="og:locale" content="id_ID">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&family=Noto+Kufi+Arabic:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/style.css?v=20261205c">
-<script src="../../assets/l/id.js?v=20261205c"></script>
-<script src="../../assets/page.js?v=20261205c"></script>
+<link rel="stylesheet" href="../../assets/style.css?v=20261205d">
+<script src="../../assets/l/id.js?v=20261205d"></script>
+<script src="../../assets/page.js?v=20261205d"></script>
 </head>
 <body>
 <header class="entete" id="entete"></header>
@@ -72,6 +72,26 @@
   <section class="carte ci-principe">
     <h2><span data-l="en">Prinsipnya secara singkat</span></h2>
     <p><span data-l="en">Air PDAM mengisi tangki; keran pelampung menutup aliran saat tangki penuh. Pompa pendorong mengambil air dari tangki dan mengirimnya bertekanan ke dalam rumah, bahkan saat air PDAM mati.</span></p>
+  </section>
+
+  <section class="carte ci-calc" id="calcul">
+    <!-- Calculateur « Que faut-il acheter ? » (05/12/2026, demande d'Ahmed) : les règles et les prix sont dans assets/citerne.js
+         (window.CITERNE_REGLES, UNE seule source de vérité : les 2 tableaux plus bas en sont tirés, tools/test_site.mjs le vérifie). -->
+    <h2><span data-l="en">Apa yang perlu dibeli?</span></h2>
+    <p class="aide"><span data-l="en">Jawab beberapa pertanyaan: daftar belanja dihitung sendiri.</span></p>
+    <form class="ci-remplir" id="ci-form" action="#calcul">
+      <h3 class="ci-etape"><span class="ci-num">1</span> <span data-l="en">Untuk diisi</span></h3>
+      <fieldset class="ci-q"><legend><span data-l="en">Kamar mandi</span></legend><div class="ci-choix"><label><input type="radio" name="sdb" value="1" checked><span class="ci-b">1</span></label><label><input type="radio" name="sdb" value="2"><span class="ci-b">2</span></label><label><input type="radio" name="sdb" value="3"><span class="ci-b"><span data-l="en">3 atau lebih</span></span></label><label><input type="radio" name="sdb" value="?"><span class="ci-b"><span data-l="en">Saya tidak tahu</span></span></label></div></fieldset>
+      <fieldset class="ci-q" id="ci-q-surface" hidden><legend><span data-l="en">Luas rumah</span></legend><div class="ci-choix"><label><input type="radio" name="surface" value="moins-80"><span class="ci-b"><span data-l="en">Kurang dari 80 m²</span></span></label><label><input type="radio" name="surface" value="80-150" checked><span class="ci-b"><span data-l="en">80 sampai 150 m²</span></span></label><label><input type="radio" name="surface" value="plus-150"><span class="ci-b"><span data-l="en">Lebih dari 150 m²</span></span></label></div></fieldset>
+      <fieldset class="ci-q"><legend><span data-l="en">Lantai yang dialiri</span></legend><div class="ci-choix"><label><input type="radio" name="etages" value="0" checked><span class="ci-b"><span data-l="en">Hanya lantai dasar</span></span></label><label><input type="radio" name="etages" value="1"><span class="ci-b"><span data-l="en">1 lantai di atasnya</span></span></label><label><input type="radio" name="etages" value="2"><span class="ci-b"><span data-l="en">2 lantai atau lebih</span></span></label></div></fieldset>
+      <div class="ci-q"><label for="ci-pers"><span data-l="en">Jumlah orang di rumah</span></label><select id="ci-pers" name="pers"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4" selected>4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select></div>
+      <fieldset class="ci-q"><legend><span data-l="en">Apakah Anda sudah punya tangki?</span></legend><div class="ci-choix"><label><input type="radio" name="deja" value="0" checked><span class="ci-b"><span data-l="en">Tidak</span></span></label><label><input type="radio" name="deja" value="300"><span class="ci-b"><span data-l="en">300 L</span></span></label><label><input type="radio" name="deja" value="500"><span class="ci-b"><span data-l="en">500 L</span></span></label><label><input type="radio" name="deja" value="1000"><span class="ci-b"><span data-l="en">1.000 L</span></span></label><label><input type="radio" name="deja" value="2000"><span class="ci-b"><span data-l="en">2.000 L</span></span></label></div></fieldset>
+      <fieldset class="ci-q"><legend><span data-l="en">Pemadaman biasa</span></legend><div class="ci-choix"><label><input type="radio" name="coupure" value="heures"><span class="ci-b"><span data-l="en">Beberapa jam</span></span></label><label><input type="radio" name="coupure" value="jour" checked><span class="ci-b"><span data-l="en">Sekitar 1 hari</span></span></label><label><input type="radio" name="coupure" value="jours"><span class="ci-b"><span data-l="en">2 sampai 3 hari</span></span></label></div></fieldset>
+    </form>
+    <div class="ci-resultat" id="ci-resultat">
+      <h3 class="ci-etape"><span class="ci-num">2</span> <span data-l="en">Daftar belanja Anda</span></h3>
+      <div id="ci-sortie" aria-live="polite"></div>
+    </div>
   </section>
 
   <section class="carte ci-schema" id="schema">
@@ -176,9 +196,9 @@
       <table class="bareme ci-table" id="ci-table-pompe">
         <thead><tr><th><span data-l="en">Rumah Anda</span></th><th><span data-l="en">300 L</span></th><th><span data-l="en">500 L</span></th><th><span data-l="en">1.000 L</span></th></tr></thead>
         <tbody>
-<tr><td><span data-l="en">Dapur + 1 kamar mandi</span></td><td class="m"><span data-l="en">0,5 HP</span></td><td class="m"><span data-l="en">0,5 HP</span></td><td class="m"><span data-l="en">0,5 HP</span></td></tr>
-<tr><td><span data-l="en">2 kamar mandi atau satu lantai atas</span></td><td class="m"><span data-l="en">0,75 HP</span></td><td class="m"><span data-l="en">0,75 HP</span></td><td class="m"><span data-l="en">0,75 HP</span></td></tr>
-<tr><td><span data-l="en">2 sampai 3 lantai atau beberapa keran bersamaan</span></td><td class="m"><span data-l="en">1 HP + peredam (tangki cepat habis)</span></td><td class="m"><span data-l="en">1 HP + peredam</span></td><td class="m"><span data-l="en">1 HP + peredam</span></td></tr>
+<tr><td><span data-l="en">1 kamar mandi, paling banyak 1 lantai</span></td><td class="m"><span data-l="en">0,5 HP</span></td><td class="m"><span data-l="en">0,5 HP</span></td><td class="m"><span data-l="en">0,5 HP</span></td></tr>
+<tr><td><span data-l="en">2 kamar mandi</span></td><td class="m"><span data-l="en">0,75 HP</span></td><td class="m"><span data-l="en">0,75 HP</span></td><td class="m"><span data-l="en">0,75 HP</span></td></tr>
+<tr><td><span data-l="en">3 kamar mandi atau lebih, atau 2 lantai atau lebih</span></td><td class="m"><span data-l="en">1 HP + peredam (tangki cepat habis)</span></td><td class="m"><span data-l="en">1 HP + peredam</span></td><td class="m"><span data-l="en">1 HP + peredam</span></td></tr>
         </tbody>
       </table>
       <p class="aide"><span data-l="en">0,5 HP ≈ 370 W, hingga sekitar 40 L/menit; 0,75 HP ≈ 550 W; 1 HP ≈ 750 W, hingga sekitar 90 L/menit. Tekanan yang nyaman: 2 sampai 3 bar. Jika ragu, pilih yang sedikit lebih kuat. Sambungan: diameter sama dengan lubang masuk dan keluar pompa (biasanya 1").</span></p>
@@ -213,6 +233,7 @@
 </script>
 </main>
 <footer id="pied"></footer>
+<script src="../../assets/citerne.js?v=20261205d"></script>
 <script data-goatcounter="https://prix-eaux-tunisie.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

@@ -344,3 +344,60 @@
 343	Acestea sunt indicații generale: cereți sfatul unui instalator și lăsați conectarea electrică pe seama unui electrician.
 344	Întreruperi de apă: rezervor de 300–1.000 L și pompă de presiune. Schemă, piese, pași și mărimi.
 345	Pagina « Un rezervor de apă acasă »: când se oprește apa, circuitul rezervor + pompă în schemă, piesele, pașii, mărimile potrivite și de unde cumpărați.
+346	Ce trebuie cumpărat?
+347	Răspundeți la câteva întrebări: lista de cumpărături se calculează singură.
+348	De completat
+349	Băi
+350	3 sau mai multe
+351	Nu știu
+352	Suprafața casei
+353	Sub 80 m²
+354	Între 80 și 150 m²
+355	Peste 150 m²
+356	Etaje alimentate
+357	Doar parter
+358	1 etaj deasupra
+359	2 etaje sau mai multe
+360	Persoane în casă
+361	Aveți deja un rezervor?
+362	Nu
+363	2.000 L
+364	Întreruperi obișnuite
+365	Câteva ore
+366	Aproximativ 1 zi
+367	2 până la 3 zile
+368	Lista dumneavoastră de cumpărături
+369	1 baie, cel mult 1 etaj
+370	2 băi
+371	3 băi sau mai multe, ori 2 etaje sau mai multe
+372	{n} × 1.000 L
+373	1 CP
+374	Robinet de închidere
+375	Clapetă de sens
+376	Robinet cu flotor 3/4"
+377	Rezervor alimentar opac de {c}
+378	Robinet de ieșire
+379	Pompă de presiune de {c}
+380	Press-control
+381	Reductor de presiune 3 bar
+382	Robinet de by-pass
+383	Priză cu împământare și disjunctor diferențial de 30 mA
+384	Rezervorul vă ajunge aproximativ {n} zi.
+385	Rezervorul vă ajunge aproximativ {n} zile.
+386	Ajunge pentru întreruperile obișnuite: nu trebuie cumpărat rezervor.
+387	Este cam la limită: dacă economisiți apa, de obicei ajunge. Nu trebuie cumpărat rezervor.
+388	Este mult mai puțin decât întreruperile obișnuite: adăugați un al 2-lea rezervor de {c}.
+389	Rezervor recomandat:
+390	Necesar în timpul unei întreruperi: aproximativ {n} L (100 L de persoană pe zi).
+391	Pompă de presiune recomandată:
+392	1 baie, cel mult 1 etaj: aproximativ 370 W, până la circa 40 L/min.
+393	2 băi: aproximativ 550 W.
+394	3 băi sau mai multe, ori 2 etaje sau mai multe: aproximativ 750 W, până la circa 90 L/min, cu un reductor de presiune reglat la 3 bar.
+395	Prețuri văzute la 05.12.2026:
+396	{n} DT la {b}
+397	(prețul unui rezervor)
+398	Total orientativ al pieselor cu preț: aproximativ {a} DT.
+399	Total orientativ al pieselor cu preț: între {a} și {b} DT.
+400	Nu sunt incluse: țevi, racorduri, piese fără preț și manopera.
+401	Indicații generale: cereți verificarea unui instalator.
+402	Calculatorul « Ce trebuie cumpărat? » (pagina rezervorului): indicați băile (sau suprafața), etajele, persoanele, rezervorul pe care îl aveți și întreruperile obișnuite; rezervorul, pompa și lista de cumpărături cu prețuri se calculează singure.

@@ -554,6 +554,55 @@ check("robots.txt (IA refusées, sitemap), sitemap avec les pages, LICENSE", /GP
   const { d: acc } = await page("index.html");
   check("citerne : carte sur l'accueil, lien dans le pied de page", !!acc.querySelector('main a.outil[href="citerne/"]') && !!acc.querySelector('footer a[href="citerne/"]'));
 }
+// ---- PE.CITERNE, calculateur « Que faut-il acheter ? » (05/12/2026, demande d'Ahmed) : « 1. À remplir » -> « 2. Votre liste d'achat » ;
+//      règles UNIQUES dans assets/citerne.js (window.CITERNE_REGLES) : les 2 tableaux de la page doivent donner exactement la même chose
+{
+  const { w, d, js } = await page("citerne/index.html");
+  const R = w.CITERNE_REGLES, ko = [];
+  const choisir = (nom, v) => { const i = d.querySelector(`#ci-form input[name="${nom}"][value="${v}"]`); i.checked = true; i.dispatchEvent(new w.Event("change", { bubbles: true })); };
+  const pers = n => { const s = d.getElementById("ci-pers"); s.value = String(n); s.dispatchEvent(new w.Event("change", { bubbles: true })); };
+  const sortie = () => d.getElementById("ci-sortie"), nos = () => [...sortie().querySelectorAll(".ci-achats li")].map(li => +li.dataset.no);
+  const cle = s => s.replace(/\s+/g, " ").trim();
+  check("citerne, calculateur : placé après le principe et avant le schéma, « 1. À remplir » (cadre pointillé) puis « 2. Votre liste d'achat » (cadre vert), sans erreur JS",
+    !js.length && !!R && d.querySelector(".ci-principe").nextElementSibling.id === "calcul" && !!d.querySelector("#calcul form.ci-remplir") && !!d.querySelector("#calcul .ci-resultat #ci-sortie")
+    && /border:2px dashed/.test(lire("assets/style.css").match(/\.ci-remplir\{[^}]*\}/)[0]) && /citerne\.js\?v=/.test(lire("citerne/index.html")));
+  // cas 1 : valeurs par défaut = 1 salle de bain, rez-de-chaussée, 4 personnes, pas de citerne, coupure d'environ 1 jour
+  let t = cle(sortie().textContent);
+  if (!/Citerne conseillée : 500 L/.test(t) || !/Surpresseur conseillé : 0,5 CV/.test(t) || nos().join() !== "1,2,3,4,7,8,9,10,12,13") ko.push("défaut : " + t.slice(0, 80) + " " + nos());
+  if (!/de 779 à 874 DT/.test(t.replace(/[  ]/g, " ")) || !/Indications générales : faites vérifier par un plombier/.test(t) || !/main-d'œuvre/.test(t)) ko.push("défaut : total ou plombier");
+  if ([...d.querySelectorAll(".ci-svg g.num.dans-liste")].map(g => +g.textContent).sort((a, b) => a - b).join() !== nos().join()) ko.push("schéma ≠ liste");
+  if (!d.getElementById("ci-q-surface").hidden) ko.push("surface visible sans « je ne sais pas »");
+  // cas 2 : 3 salles de bain -> 1 CV + réducteur (n° 11)
+  choisir("sdb", "3"); t = cle(sortie().textContent);
+  if (!/Surpresseur conseillé : 1 CV/.test(t) || !nos().includes(11)) ko.push("3 SdB : " + t.slice(0, 120));
+  // cas 3 : « je ne sais pas » + plus de 150 m² -> 1 CV ; moins de 80 m² -> 0,5 CV
+  choisir("sdb", "?"); choisir("surface", "plus-150"); t = cle(sortie().textContent);
+  if (d.getElementById("ci-q-surface").hidden || !/Surpresseur conseillé : 1 CV/.test(t) || !nos().includes(11)) ko.push("? + > 150 m²");
+  choisir("surface", "moins-80"); if (!/Surpresseur conseillé : 0,5 CV/.test(cle(sortie().textContent)) || nos().includes(11)) ko.push("? + < 80 m²");
+  choisir("sdb", "1"); choisir("etages", "2"); if (!/1 CV/.test(cle(sortie().textContent))) ko.push("2 étages");
+  choisir("etages", "0");
+  // cas 4 : citerne de 1 000 L déjà là, 2 personnes, 2 à 3 jours -> pas de citerne à acheter
+  choisir("deja", "1000"); pers(2); choisir("coupure", "jours"); t = cle(sortie().textContent);
+  if (nos().includes(4) || !/pas de citerne à acheter/.test(t) || !/environ 5 jours/.test(t)) ko.push("1 000 L déjà là : " + t.slice(0, 120));
+  // cas 5 : 300 L déjà là, 6 personnes, 2 à 3 jours -> nettement moins : 2e citerne
+  choisir("deja", "300"); pers(6); t = cle(sortie().textContent);
+  if (!nos().includes(4) || !/ajoutez une 2e citerne de 2 × 1 000 L/.test(t)) ko.push("300 L, 6 pers : " + t.slice(0, 140));
+  // les tableaux de la page = les règles
+  const fr = td => cle((td.querySelector('[data-l="fr"]') || td).textContent);
+  const jours = [...d.querySelectorAll("#ci-table-citerne thead th")].slice(1).map(th => +fr(th).match(/\d+/)[0]);
+  const lit = c => c.nombre > 1 ? `${c.nombre} × 1 000 L` : (c.litres === 1000 ? "1 000 L" : c.litres + " L");
+  d.querySelectorAll("#ci-table-citerne tbody tr").forEach(tr => { const td = [...tr.querySelectorAll("td")], p = +fr(td[0]).match(/\d+/)[0];
+    td.slice(1).forEach((c, i) => { if (fr(c) !== lit(R.citerne(R.besoin(p, jours[i])))) ko.push(`tableau citerne ${p} pers × ${jours[i]} j : « ${fr(c)} » ≠ ${lit(R.citerne(R.besoin(p, jours[i])))}`); }); });
+  const LAB = { "0.5": "0,5 CV", "0.75": "0,75 CV", "1": "1 CV + réducteur" }, LIGNES = [[[1, 0], [1, 1]], [[2, 0]], [[3, 0], [1, 2], [2, 2]]];
+  [...d.querySelectorAll("#ci-table-pompe tbody tr")].forEach((tr, i) => LIGNES[i].forEach(([s, e]) => { const lab = LAB[R.pompe(s, e)];
+    [...tr.querySelectorAll("td.m")].forEach(c => { if (fr(c) !== lab && !fr(c).startsWith(lab + " ")) ko.push(`tableau surpresseur ligne ${i + 1} (${s} SdB, ${e} étage) : « ${fr(c)} » ≠ ${lab}`); }); }));
+  check(`citerne, calculateur : défaut -> 500 L + 0,5 CV (779 à 874 DT) ; 3 SdB -> 1 CV + réducteur ; « je ne sais pas » + surface ; 1 000 L déjà là -> rien à acheter ; 2e citerne si nettement moins ; schéma en valeur ; MÊMES résultats que les 2 tableaux de la page ${ko.slice(0, 4).join(" | ")}`, !ko.length);
+  const { d: dar, js: jsar } = await page("citerne/index.html", { lang: "ar" }), { d: dde, js: jsde } = await page("citerne/index.html", { lang: "de" });
+  check("§ 77 : liens des listes de sources (page Majels et puits) à 24 px de haut au moins à toucher", /\.sources li a\{[^}]*display:inline-block[^}]*min-height:24px/.test(lire("assets/style.css")));
+  check("citerne, calculateur en arabe et en allemand : résultat dans la langue de la page (aucun texte français)", !jsar.length && !jsde.length
+    && /الخزّان المقترح/.test(dar.getElementById("ci-sortie").textContent) && !/Citerne conseillée/.test(dar.getElementById("ci-sortie").textContent)
+    && /Empfohlener Tank/.test(dde.getElementById("ci-sortie").textContent) && !/conseillé/.test(dde.getElementById("ci-sortie").textContent));
+}
 // ---- RÈGLE d'Ahmed : « la page Comment fonctionne le site doit être mise à jour chaque fois qu'on modifie le site »
 //      (25/10/2026, règle commune § 44) : chaque fonction visible du site (repère dans le code ou les pages) doit être
 //      expliquée dans a-propos/ ; nouvelle fonction = une ligne ici + son explication dans tools/gabarits/a-propos.html (21 langues)
@@ -574,6 +623,7 @@ check("robots.txt (IA refusées, sitemap), sitemap avec les pages, LICENSE", /GP
     ["les points d'eau en chiffres", /<!--chiffres-->/.test(acc), /Les points d'eau en chiffres : sous la carte, le nombre de points d'eau en Tunisie par type, par source et par gouvernorat/],
     ["page Majels et puits", ex("majels-et-puits/index.html"), /Page « Majels et puits en Tunisie »/],
     ["page Une citerne d'eau à la maison", ex("citerne/index.html"), /Page « Une citerne d'eau à la maison » : quand l'eau est coupée/],
+    ["calculateur « Que faut-il acheter ? » (page citerne)", /id="ci-form"/.test(lire("citerne/index.html")), /Calculateur « Que faut-il acheter \? » \(page citerne\)/],
     ["page Le Coran et l'eau", ex("coran-et-eau/index.html"), /Page « Le Coran et l'eau »/],
     ["liens vers nos sites proches", /prix-eau\.clicvia\.com/.test(acc) && /mosquees\.clicvia\.com/.test(acc), /Nos sites proches : Prix des Eaux de Tunisie/],
     ["21 langues", /langues-bouton/.test(pg), /21 langues : le bouton de langue/],

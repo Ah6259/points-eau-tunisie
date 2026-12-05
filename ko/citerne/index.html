@@ -51,9 +51,9 @@
 <meta property="og:locale" content="ko_KR">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&family=Noto+Kufi+Arabic:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/style.css?v=20261205c">
-<script src="../../assets/l/ko.js?v=20261205c"></script>
-<script src="../../assets/page.js?v=20261205c"></script>
+<link rel="stylesheet" href="../../assets/style.css?v=20261205d">
+<script src="../../assets/l/ko.js?v=20261205d"></script>
+<script src="../../assets/page.js?v=20261205d"></script>
 </head>
 <body>
 <header class="entete" id="entete"></header>
@@ -72,6 +72,26 @@
   <section class="carte ci-principe">
     <h2><span data-l="en">원리 요약</span></h2>
     <p><span data-l="en">수돗물이 탱크를 채우고, 가득 차면 볼탭(부구 밸브)이 잠깁니다. 가압 펌프가 탱크의 물을 끌어와 단수 중에도 압력을 가해 집 안으로 보냅니다.</span></p>
+  </section>
+
+  <section class="carte ci-calc" id="calcul">
+    <!-- Calculateur « Que faut-il acheter ? » (05/12/2026, demande d'Ahmed) : les règles et les prix sont dans assets/citerne.js
+         (window.CITERNE_REGLES, UNE seule source de vérité : les 2 tableaux plus bas en sont tirés, tools/test_site.mjs le vérifie). -->
+    <h2><span data-l="en">무엇을 사야 할까요?</span></h2>
+    <p class="aide"><span data-l="en">몇 가지 질문에 답하면 구매 목록이 자동으로 계산됩니다.</span></p>
+    <form class="ci-remplir" id="ci-form" action="#calcul">
+      <h3 class="ci-etape"><span class="ci-num">1</span> <span data-l="en">입력하기</span></h3>
+      <fieldset class="ci-q"><legend><span data-l="en">욕실</span></legend><div class="ci-choix"><label><input type="radio" name="sdb" value="1" checked><span class="ci-b">1</span></label><label><input type="radio" name="sdb" value="2"><span class="ci-b">2</span></label><label><input type="radio" name="sdb" value="3"><span class="ci-b"><span data-l="en">3개 이상</span></span></label><label><input type="radio" name="sdb" value="?"><span class="ci-b"><span data-l="en">모르겠어요</span></span></label></div></fieldset>
+      <fieldset class="ci-q" id="ci-q-surface" hidden><legend><span data-l="en">집 면적</span></legend><div class="ci-choix"><label><input type="radio" name="surface" value="moins-80"><span class="ci-b"><span data-l="en">80 m² 미만</span></span></label><label><input type="radio" name="surface" value="80-150" checked><span class="ci-b"><span data-l="en">80~150 m²</span></span></label><label><input type="radio" name="surface" value="plus-150"><span class="ci-b"><span data-l="en">150 m² 초과</span></span></label></div></fieldset>
+      <fieldset class="ci-q"><legend><span data-l="en">물을 공급할 층</span></legend><div class="ci-choix"><label><input type="radio" name="etages" value="0" checked><span class="ci-b"><span data-l="en">1층만</span></span></label><label><input type="radio" name="etages" value="1"><span class="ci-b"><span data-l="en">위로 1개 층</span></span></label><label><input type="radio" name="etages" value="2"><span class="ci-b"><span data-l="en">2개 층 이상</span></span></label></div></fieldset>
+      <div class="ci-q"><label for="ci-pers"><span data-l="en">집에 사는 사람 수</span></label><select id="ci-pers" name="pers"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4" selected>4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select></div>
+      <fieldset class="ci-q"><legend><span data-l="en">이미 물탱크가 있나요?</span></legend><div class="ci-choix"><label><input type="radio" name="deja" value="0" checked><span class="ci-b"><span data-l="en">아니요</span></span></label><label><input type="radio" name="deja" value="300"><span class="ci-b"><span data-l="en">300 L</span></span></label><label><input type="radio" name="deja" value="500"><span class="ci-b"><span data-l="en">500 L</span></span></label><label><input type="radio" name="deja" value="1000"><span class="ci-b"><span data-l="en">1000 L</span></span></label><label><input type="radio" name="deja" value="2000"><span class="ci-b"><span data-l="en">2,000 L</span></span></label></div></fieldset>
+      <fieldset class="ci-q"><legend><span data-l="en">평소 단수 시간</span></legend><div class="ci-choix"><label><input type="radio" name="coupure" value="heures"><span class="ci-b"><span data-l="en">몇 시간</span></span></label><label><input type="radio" name="coupure" value="jour" checked><span class="ci-b"><span data-l="en">약 1일</span></span></label><label><input type="radio" name="coupure" value="jours"><span class="ci-b"><span data-l="en">2~3일</span></span></label></div></fieldset>
+    </form>
+    <div class="ci-resultat" id="ci-resultat">
+      <h3 class="ci-etape"><span class="ci-num">2</span> <span data-l="en">나의 구매 목록</span></h3>
+      <div id="ci-sortie" aria-live="polite"></div>
+    </div>
   </section>
 
   <section class="carte ci-schema" id="schema">
@@ -176,9 +196,9 @@
       <table class="bareme ci-table" id="ci-table-pompe">
         <thead><tr><th><span data-l="en">우리 집</span></th><th><span data-l="en">300 L</span></th><th><span data-l="en">500 L</span></th><th><span data-l="en">1000 L</span></th></tr></thead>
         <tbody>
-<tr><td><span data-l="en">주방 + 욕실 1개</span></td><td class="m"><span data-l="en">0.5마력</span></td><td class="m"><span data-l="en">0.5마력</span></td><td class="m"><span data-l="en">0.5마력</span></td></tr>
-<tr><td><span data-l="en">욕실 2개 또는 위층 1개</span></td><td class="m"><span data-l="en">0.75마력</span></td><td class="m"><span data-l="en">0.75마력</span></td><td class="m"><span data-l="en">0.75마력</span></td></tr>
-<tr><td><span data-l="en">2~3층 또는 여러 수도꼭지 동시 사용</span></td><td class="m"><span data-l="en">1마력 + 감압 밸브(탱크가 금방 빔)</span></td><td class="m"><span data-l="en">1마력 + 감압 밸브</span></td><td class="m"><span data-l="en">1마력 + 감압 밸브</span></td></tr>
+<tr><td><span data-l="en">욕실 1개, 최대 1개 층</span></td><td class="m"><span data-l="en">0.5마력</span></td><td class="m"><span data-l="en">0.5마력</span></td><td class="m"><span data-l="en">0.5마력</span></td></tr>
+<tr><td><span data-l="en">욕실 2개</span></td><td class="m"><span data-l="en">0.75마력</span></td><td class="m"><span data-l="en">0.75마력</span></td><td class="m"><span data-l="en">0.75마력</span></td></tr>
+<tr><td><span data-l="en">욕실 3개 이상 또는 2개 층 이상</span></td><td class="m"><span data-l="en">1마력 + 감압 밸브(탱크가 금방 빔)</span></td><td class="m"><span data-l="en">1마력 + 감압 밸브</span></td><td class="m"><span data-l="en">1마력 + 감압 밸브</span></td></tr>
         </tbody>
       </table>
       <p class="aide"><span data-l="en">0.5마력 ≈ 370 W, 분당 약 40 L까지; 0.75마력 ≈ 550 W; 1마력 ≈ 750 W, 분당 약 90 L까지. 쾌적한 수압: 2~3 bar. 애매하면 조금 더 센 것을 고르세요. 이음쇠: 펌프 입구·출구와 같은 지름(보통 1").</span></p>
@@ -213,6 +233,7 @@
 </script>
 </main>
 <footer id="pied"></footer>
+<script src="../../assets/citerne.js?v=20261205d"></script>
 <script data-goatcounter="https://prix-eaux-tunisie.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

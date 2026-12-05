@@ -51,9 +51,9 @@
 <meta property="og:locale" content="nl_NL">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&family=Noto+Kufi+Arabic:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/style.css?v=20261205c">
-<script src="../../assets/l/nl.js?v=20261205c"></script>
-<script src="../../assets/page.js?v=20261205c"></script>
+<link rel="stylesheet" href="../../assets/style.css?v=20261205d">
+<script src="../../assets/l/nl.js?v=20261205d"></script>
+<script src="../../assets/page.js?v=20261205d"></script>
 </head>
 <body>
 <header class="entete" id="entete"></header>
@@ -72,6 +72,26 @@
   <section class="carte ci-principe">
     <h2><span data-l="en">Het principe in het kort</span></h2>
     <p><span data-l="en">Het leidingwater vult de tank; een vlotterkraan sluit als hij vol is. De drukpomp haalt het water uit de tank en stuurt het onder druk het huis in, ook als de leiding is afgesloten.</span></p>
+  </section>
+
+  <section class="carte ci-calc" id="calcul">
+    <!-- Calculateur « Que faut-il acheter ? » (05/12/2026, demande d'Ahmed) : les règles et les prix sont dans assets/citerne.js
+         (window.CITERNE_REGLES, UNE seule source de vérité : les 2 tableaux plus bas en sont tirés, tools/test_site.mjs le vérifie). -->
+    <h2><span data-l="en">Wat moet u kopen?</span></h2>
+    <p class="aide"><span data-l="en">Beantwoord een paar vragen: de boodschappenlijst wordt vanzelf berekend.</span></p>
+    <form class="ci-remplir" id="ci-form" action="#calcul">
+      <h3 class="ci-etape"><span class="ci-num">1</span> <span data-l="en">In te vullen</span></h3>
+      <fieldset class="ci-q"><legend><span data-l="en">Badkamers</span></legend><div class="ci-choix"><label><input type="radio" name="sdb" value="1" checked><span class="ci-b">1</span></label><label><input type="radio" name="sdb" value="2"><span class="ci-b">2</span></label><label><input type="radio" name="sdb" value="3"><span class="ci-b"><span data-l="en">3 of meer</span></span></label><label><input type="radio" name="sdb" value="?"><span class="ci-b"><span data-l="en">Weet ik niet</span></span></label></div></fieldset>
+      <fieldset class="ci-q" id="ci-q-surface" hidden><legend><span data-l="en">Oppervlakte van het huis</span></legend><div class="ci-choix"><label><input type="radio" name="surface" value="moins-80"><span class="ci-b"><span data-l="en">Minder dan 80 m²</span></span></label><label><input type="radio" name="surface" value="80-150" checked><span class="ci-b"><span data-l="en">80 tot 150 m²</span></span></label><label><input type="radio" name="surface" value="plus-150"><span class="ci-b"><span data-l="en">Meer dan 150 m²</span></span></label></div></fieldset>
+      <fieldset class="ci-q"><legend><span data-l="en">Verdiepingen met water</span></legend><div class="ci-choix"><label><input type="radio" name="etages" value="0" checked><span class="ci-b"><span data-l="en">Alleen begane grond</span></span></label><label><input type="radio" name="etages" value="1"><span class="ci-b"><span data-l="en">1 verdieping erboven</span></span></label><label><input type="radio" name="etages" value="2"><span class="ci-b"><span data-l="en">2 verdiepingen of meer</span></span></label></div></fieldset>
+      <div class="ci-q"><label for="ci-pers"><span data-l="en">Personen in huis</span></label><select id="ci-pers" name="pers"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4" selected>4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select></div>
+      <fieldset class="ci-q"><legend><span data-l="en">Hebt u al een tank?</span></legend><div class="ci-choix"><label><input type="radio" name="deja" value="0" checked><span class="ci-b"><span data-l="en">Nee</span></span></label><label><input type="radio" name="deja" value="300"><span class="ci-b"><span data-l="en">300 L</span></span></label><label><input type="radio" name="deja" value="500"><span class="ci-b"><span data-l="en">500 L</span></span></label><label><input type="radio" name="deja" value="1000"><span class="ci-b"><span data-l="en">1000 L</span></span></label><label><input type="radio" name="deja" value="2000"><span class="ci-b"><span data-l="en">2.000 L</span></span></label></div></fieldset>
+      <fieldset class="ci-q"><legend><span data-l="en">Gebruikelijke onderbrekingen</span></legend><div class="ci-choix"><label><input type="radio" name="coupure" value="heures"><span class="ci-b"><span data-l="en">Een paar uur</span></span></label><label><input type="radio" name="coupure" value="jour" checked><span class="ci-b"><span data-l="en">Ongeveer 1 dag</span></span></label><label><input type="radio" name="coupure" value="jours"><span class="ci-b"><span data-l="en">2 tot 3 dagen</span></span></label></div></fieldset>
+    </form>
+    <div class="ci-resultat" id="ci-resultat">
+      <h3 class="ci-etape"><span class="ci-num">2</span> <span data-l="en">Uw boodschappenlijst</span></h3>
+      <div id="ci-sortie" aria-live="polite"></div>
+    </div>
   </section>
 
   <section class="carte ci-schema" id="schema">
@@ -176,9 +196,9 @@
       <table class="bareme ci-table" id="ci-table-pompe">
         <thead><tr><th><span data-l="en">Uw huis</span></th><th><span data-l="en">300 L</span></th><th><span data-l="en">500 L</span></th><th><span data-l="en">1000 L</span></th></tr></thead>
         <tbody>
-<tr><td><span data-l="en">Keuken + 1 badkamer</span></td><td class="m"><span data-l="en">0,5 pk</span></td><td class="m"><span data-l="en">0,5 pk</span></td><td class="m"><span data-l="en">0,5 pk</span></td></tr>
-<tr><td><span data-l="en">2 badkamers of een verdieping</span></td><td class="m"><span data-l="en">0,75 pk</span></td><td class="m"><span data-l="en">0,75 pk</span></td><td class="m"><span data-l="en">0,75 pk</span></td></tr>
-<tr><td><span data-l="en">2 tot 3 verdiepingen of meerdere kranen tegelijk</span></td><td class="m"><span data-l="en">1 pk + verminderaar (tank snel leeg)</span></td><td class="m"><span data-l="en">1 pk + verminderaar</span></td><td class="m"><span data-l="en">1 pk + verminderaar</span></td></tr>
+<tr><td><span data-l="en">1 badkamer, hoogstens 1 verdieping</span></td><td class="m"><span data-l="en">0,5 pk</span></td><td class="m"><span data-l="en">0,5 pk</span></td><td class="m"><span data-l="en">0,5 pk</span></td></tr>
+<tr><td><span data-l="en">2 badkamers</span></td><td class="m"><span data-l="en">0,75 pk</span></td><td class="m"><span data-l="en">0,75 pk</span></td><td class="m"><span data-l="en">0,75 pk</span></td></tr>
+<tr><td><span data-l="en">3 badkamers of meer, of 2 verdiepingen of meer</span></td><td class="m"><span data-l="en">1 pk + verminderaar (tank snel leeg)</span></td><td class="m"><span data-l="en">1 pk + verminderaar</span></td><td class="m"><span data-l="en">1 pk + verminderaar</span></td></tr>
         </tbody>
       </table>
       <p class="aide"><span data-l="en">0,5 pk ≈ 370 W, tot ongeveer 40 L/min; 0,75 pk ≈ 550 W; 1 pk ≈ 750 W, tot ongeveer 90 L/min. Prettige druk: 2 tot 3 bar. Bij twijfel iets sterker nemen. Koppelingen: dezelfde diameter als de in- en uitgang van de pomp (vaak 1").</span></p>
@@ -213,6 +233,7 @@
 </script>
 </main>
 <footer id="pied"></footer>
+<script src="../../assets/citerne.js?v=20261205d"></script>
 <script data-goatcounter="https://prix-eaux-tunisie.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

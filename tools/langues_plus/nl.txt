@@ -344,3 +344,60 @@
 343	Dit zijn algemene aanwijzingen: vraag een loodgieter om advies en laat de elektrische aansluiting over aan een elektricien.
 344	Wateronderbrekingen: tank van 300 tot 1000 L en drukpomp. Schema, onderdelen, stappen en maten.
 345	Pagina « Een watertank in huis »: bij een wateronderbreking het circuit tank + drukpomp in een schema, de onderdelen, de stappen, de juiste maten en waar te kopen.
+346	Wat moet u kopen?
+347	Beantwoord een paar vragen: de boodschappenlijst wordt vanzelf berekend.
+348	In te vullen
+349	Badkamers
+350	3 of meer
+351	Weet ik niet
+352	Oppervlakte van het huis
+353	Minder dan 80 m²
+354	80 tot 150 m²
+355	Meer dan 150 m²
+356	Verdiepingen met water
+357	Alleen begane grond
+358	1 verdieping erboven
+359	2 verdiepingen of meer
+360	Personen in huis
+361	Hebt u al een tank?
+362	Nee
+363	2.000 L
+364	Gebruikelijke onderbrekingen
+365	Een paar uur
+366	Ongeveer 1 dag
+367	2 tot 3 dagen
+368	Uw boodschappenlijst
+369	1 badkamer, hoogstens 1 verdieping
+370	2 badkamers
+371	3 badkamers of meer, of 2 verdiepingen of meer
+372	{n} × 1.000 L
+373	1 pk
+374	Afsluitkraan
+375	Terugslagklep
+376	Vlotterkraan 3/4"
+377	Ondoorzichtige voedselveilige tank van {c}
+378	Uitgangskraan
+379	Drukpomp van {c}
+380	Press-control
+381	Drukverminderaar 3 bar
+382	Bypasskraan
+383	Geaarde contactdoos en aardlekschakelaar 30 mA
+384	Uw tank houdt het ongeveer {n} dag vol.
+385	Uw tank houdt het ongeveer {n} dagen vol.
+386	Dat is genoeg voor uw gebruikelijke onderbrekingen: geen tank te kopen.
+387	Dat is wat krap: als u water spaart, is het vaak genoeg. Geen tank te kopen.
+388	Dat is duidelijk korter dan uw gebruikelijke onderbrekingen: voeg een 2e tank van {c} toe.
+389	Aanbevolen tank:
+390	Behoefte tijdens een onderbreking: ongeveer {n} L (100 L per persoon per dag).
+391	Aanbevolen drukpomp:
+392	1 badkamer, hoogstens 1 verdieping: ongeveer 370 W, tot ongeveer 40 L/min.
+393	2 badkamers: ongeveer 550 W.
+394	3 badkamers of meer, of 2 verdiepingen of meer: ongeveer 750 W, tot ongeveer 90 L/min, met een drukverminderaar op 3 bar.
+395	Prijzen gezien op 05/12/2026:
+396	{n} DT bij {b}
+397	(prijs van één tank)
+398	Indicatief totaal van de onderdelen met een prijs: ongeveer {a} DT.
+399	Indicatief totaal van de onderdelen met een prijs: {a} tot {b} DT.
+400	Niet meegeteld: buizen, koppelingen, onderdelen zonder prijs en arbeid.
+401	Algemene aanwijzingen: laat het nakijken door een loodgieter.
+402	Rekenhulp « Wat moet u kopen? » (tankpagina): u geeft badkamers (of oppervlakte), verdiepingen, personen, de tank die er al is en de gebruikelijke onderbrekingen op; tank, drukpomp en boodschappenlijst met prijzen worden vanzelf berekend.

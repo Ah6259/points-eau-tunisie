@@ -344,3 +344,60 @@
 343	Detta är allmänna råd: fråga en rörmokare och låt en elektriker göra elanslutningen.
 344	Vattenavbrott: tank på 300 till 1 000 L och tryckpump. Schema, delar, steg och storlekar.
 345	Sidan « En vattentank hemma »: vid vattenavbrott kretsen tank + tryckpump som schema, delarna, stegen, rätt storlekar och var man köper.
+346	Vad behöver man köpa?
+347	Svara på några frågor: inköpslistan räknas ut av sig själv.
+348	Att fylla i
+349	Badrum
+350	3 eller fler
+351	Vet inte
+352	Husets yta
+353	Under 80 m²
+354	80 till 150 m²
+355	Över 150 m²
+356	Våningar som försörjs
+357	Bara bottenvåning
+358	1 våning ovanpå
+359	2 våningar eller fler
+360	Personer i huset
+361	Har du redan en tank?
+362	Nej
+363	2 000 L
+364	Vanliga avbrott
+365	Några timmar
+366	Ungefär 1 dag
+367	2 till 3 dagar
+368	Din inköpslista
+369	1 badrum, högst 1 våning
+370	2 badrum
+371	3 badrum eller fler, eller 2 våningar eller fler
+372	{n} × 1 000 L
+373	1 hk
+374	Avstängningsventil
+375	Backventil
+376	Flottörventil 3/4"
+377	Livsmedelsgodkänd ogenomskinlig tank, {c}
+378	Utloppsventil
+379	Tryckstegringspump {c}
+380	Press-control
+381	Tryckreducerare 3 bar
+382	Förbigångsventil
+383	Jordat uttag och jordfelsbrytare 30 mA
+384	Din tank räcker ungefär {n} dag.
+385	Din tank räcker ungefär {n} dagar.
+386	Det räcker för dina vanliga avbrott: ingen tank att köpa.
+387	Det är lite knappt: sparar du vatten räcker den ofta. Ingen tank att köpa.
+388	Det är klart mindre än dina vanliga avbrott: lägg till en andra tank på {c}.
+389	Rekommenderad tank:
+390	Behov under ett avbrott: ungefär {n} L (100 L per person och dag).
+391	Rekommenderad tryckstegringspump:
+392	1 badrum, högst 1 våning: ungefär 370 W, upp till cirka 40 L/min.
+393	2 badrum: ungefär 550 W.
+394	3 badrum eller fler, eller 2 våningar eller fler: ungefär 750 W, upp till cirka 90 L/min, med en tryckreducerare inställd på 3 bar.
+395	Priser sedda 05/12/2026:
+396	{n} DT hos {b}
+397	(pris för en tank)
+398	Ungefärlig summa för delarna med pris: cirka {a} DT.
+399	Ungefärlig summa för delarna med pris: {a} till {b} DT.
+400	Inte medräknat: rör, kopplingar, delar utan pris och arbete.
+401	Allmänna råd: låt en rörmokare kontrollera.
+402	Räknaren « Vad behöver man köpa? » (tanksidan): du anger badrum (eller yta), våningar, personer, tanken du redan har och vanliga avbrott; tank, pump och inköpslista med priser räknas ut av sig själva.

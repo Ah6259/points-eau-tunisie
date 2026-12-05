@@ -51,9 +51,9 @@
 <meta property="og:locale" content="th_TH">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&family=Noto+Kufi+Arabic:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/style.css?v=20261205c">
-<script src="../../assets/l/th.js?v=20261205c"></script>
-<script src="../../assets/page.js?v=20261205c"></script>
+<link rel="stylesheet" href="../../assets/style.css?v=20261205d">
+<script src="../../assets/l/th.js?v=20261205d"></script>
+<script src="../../assets/page.js?v=20261205d"></script>
 </head>
 <body>
 <header class="entete" id="entete"></header>
@@ -72,6 +72,26 @@
   <section class="carte ci-principe">
     <h2><span data-l="en">หลักการโดยย่อ</span></h2>
     <p><span data-l="en">น้ำประปาไหลเข้าเติมถัง และลูกลอยจะปิดน้ำเมื่อถังเต็ม ปั๊มน้ำจะดูดน้ำจากถังแล้วส่งเข้าบ้านด้วยแรงดัน แม้ในเวลาที่น้ำประปาไม่ไหล</span></p>
+  </section>
+
+  <section class="carte ci-calc" id="calcul">
+    <!-- Calculateur « Que faut-il acheter ? » (05/12/2026, demande d'Ahmed) : les règles et les prix sont dans assets/citerne.js
+         (window.CITERNE_REGLES, UNE seule source de vérité : les 2 tableaux plus bas en sont tirés, tools/test_site.mjs le vérifie). -->
+    <h2><span data-l="en">ต้องซื้ออะไรบ้าง?</span></h2>
+    <p class="aide"><span data-l="en">ตอบคำถามสั้น ๆ แล้วรายการที่ต้องซื้อจะคำนวณให้เอง</span></p>
+    <form class="ci-remplir" id="ci-form" action="#calcul">
+      <h3 class="ci-etape"><span class="ci-num">1</span> <span data-l="en">กรอกข้อมูล</span></h3>
+      <fieldset class="ci-q"><legend><span data-l="en">ห้องน้ำ</span></legend><div class="ci-choix"><label><input type="radio" name="sdb" value="1" checked><span class="ci-b">1</span></label><label><input type="radio" name="sdb" value="2"><span class="ci-b">2</span></label><label><input type="radio" name="sdb" value="3"><span class="ci-b"><span data-l="en">3 ห้องขึ้นไป</span></span></label><label><input type="radio" name="sdb" value="?"><span class="ci-b"><span data-l="en">ไม่ทราบ</span></span></label></div></fieldset>
+      <fieldset class="ci-q" id="ci-q-surface" hidden><legend><span data-l="en">ขนาดพื้นที่บ้าน</span></legend><div class="ci-choix"><label><input type="radio" name="surface" value="moins-80"><span class="ci-b"><span data-l="en">น้อยกว่า 80 ตร.ม.</span></span></label><label><input type="radio" name="surface" value="80-150" checked><span class="ci-b"><span data-l="en">80 ถึง 150 ตร.ม.</span></span></label><label><input type="radio" name="surface" value="plus-150"><span class="ci-b"><span data-l="en">มากกว่า 150 ตร.ม.</span></span></label></div></fieldset>
+      <fieldset class="ci-q"><legend><span data-l="en">ชั้นที่ต้องจ่ายน้ำ</span></legend><div class="ci-choix"><label><input type="radio" name="etages" value="0" checked><span class="ci-b"><span data-l="en">ชั้นล่างเท่านั้น</span></span></label><label><input type="radio" name="etages" value="1"><span class="ci-b"><span data-l="en">ชั้นบน 1 ชั้น</span></span></label><label><input type="radio" name="etages" value="2"><span class="ci-b"><span data-l="en">2 ชั้นขึ้นไป</span></span></label></div></fieldset>
+      <div class="ci-q"><label for="ci-pers"><span data-l="en">จำนวนคนในบ้าน</span></label><select id="ci-pers" name="pers"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4" selected>4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select></div>
+      <fieldset class="ci-q"><legend><span data-l="en">มีถังเก็บน้ำอยู่แล้วหรือไม่?</span></legend><div class="ci-choix"><label><input type="radio" name="deja" value="0" checked><span class="ci-b"><span data-l="en">ไม่มี</span></span></label><label><input type="radio" name="deja" value="300"><span class="ci-b"><span data-l="en">300 ลิตร</span></span></label><label><input type="radio" name="deja" value="500"><span class="ci-b"><span data-l="en">500 ลิตร</span></span></label><label><input type="radio" name="deja" value="1000"><span class="ci-b"><span data-l="en">1,000 ลิตร</span></span></label><label><input type="radio" name="deja" value="2000"><span class="ci-b"><span data-l="en">2,000 ลิตร</span></span></label></div></fieldset>
+      <fieldset class="ci-q"><legend><span data-l="en">การตัดน้ำตามปกติ</span></legend><div class="ci-choix"><label><input type="radio" name="coupure" value="heures"><span class="ci-b"><span data-l="en">ไม่กี่ชั่วโมง</span></span></label><label><input type="radio" name="coupure" value="jour" checked><span class="ci-b"><span data-l="en">ประมาณ 1 วัน</span></span></label><label><input type="radio" name="coupure" value="jours"><span class="ci-b"><span data-l="en">2 ถึง 3 วัน</span></span></label></div></fieldset>
+    </form>
+    <div class="ci-resultat" id="ci-resultat">
+      <h3 class="ci-etape"><span class="ci-num">2</span> <span data-l="en">รายการที่คุณต้องซื้อ</span></h3>
+      <div id="ci-sortie" aria-live="polite"></div>
+    </div>
   </section>
 
   <section class="carte ci-schema" id="schema">
@@ -176,9 +196,9 @@
       <table class="bareme ci-table" id="ci-table-pompe">
         <thead><tr><th><span data-l="en">บ้านของคุณ</span></th><th><span data-l="en">300 ลิตร</span></th><th><span data-l="en">500 ลิตร</span></th><th><span data-l="en">1,000 ลิตร</span></th></tr></thead>
         <tbody>
-<tr><td><span data-l="en">ครัว + ห้องน้ำ 1 ห้อง</span></td><td class="m"><span data-l="en">0.5 แรงม้า</span></td><td class="m"><span data-l="en">0.5 แรงม้า</span></td><td class="m"><span data-l="en">0.5 แรงม้า</span></td></tr>
-<tr><td><span data-l="en">ห้องน้ำ 2 ห้อง หรือมีชั้นบน</span></td><td class="m"><span data-l="en">0.75 แรงม้า</span></td><td class="m"><span data-l="en">0.75 แรงม้า</span></td><td class="m"><span data-l="en">0.75 แรงม้า</span></td></tr>
-<tr><td><span data-l="en">2 ถึง 3 ชั้น หรือเปิดหลายก๊อกพร้อมกัน</span></td><td class="m"><span data-l="en">1 แรงม้า + วาล์วลดแรงดัน (น้ำในถังหมดเร็ว)</span></td><td class="m"><span data-l="en">1 แรงม้า + วาล์วลดแรงดัน</span></td><td class="m"><span data-l="en">1 แรงม้า + วาล์วลดแรงดัน</span></td></tr>
+<tr><td><span data-l="en">ห้องน้ำ 1 ห้อง ไม่เกิน 1 ชั้น</span></td><td class="m"><span data-l="en">0.5 แรงม้า</span></td><td class="m"><span data-l="en">0.5 แรงม้า</span></td><td class="m"><span data-l="en">0.5 แรงม้า</span></td></tr>
+<tr><td><span data-l="en">ห้องน้ำ 2 ห้อง</span></td><td class="m"><span data-l="en">0.75 แรงม้า</span></td><td class="m"><span data-l="en">0.75 แรงม้า</span></td><td class="m"><span data-l="en">0.75 แรงม้า</span></td></tr>
+<tr><td><span data-l="en">ห้องน้ำ 3 ห้องขึ้นไป หรือ 2 ชั้นขึ้นไป</span></td><td class="m"><span data-l="en">1 แรงม้า + วาล์วลดแรงดัน (น้ำในถังหมดเร็ว)</span></td><td class="m"><span data-l="en">1 แรงม้า + วาล์วลดแรงดัน</span></td><td class="m"><span data-l="en">1 แรงม้า + วาล์วลดแรงดัน</span></td></tr>
         </tbody>
       </table>
       <p class="aide"><span data-l="en">0.5 แรงม้า ≈ 370 วัตต์ ได้ถึงประมาณ 40 ลิตร/นาที; 0.75 แรงม้า ≈ 550 วัตต์; 1 แรงม้า ≈ 750 วัตต์ ได้ถึงประมาณ 90 ลิตร/นาที แรงดันที่ใช้สบาย: 2 ถึง 3 บาร์ ถ้าไม่แน่ใจให้เลือกแรงขึ้นเล็กน้อย ข้อต่อ: ขนาดเท่ากับทางเข้าและทางออกของปั๊ม (มักเป็น 1")</span></p>
@@ -213,6 +233,7 @@
 </script>
 </main>
 <footer id="pied"></footer>
+<script src="../../assets/citerne.js?v=20261205d"></script>
 <script data-goatcounter="https://prix-eaux-tunisie.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
