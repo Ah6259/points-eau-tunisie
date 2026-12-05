@@ -610,5 +610,13 @@ check("robots.txt (IA refusées, sitemap), sitemap avec les pages, LICENSE", /GP
   check(`§ 73 : textes cachés (title, alt, aria-label, placeholder, meta) dans la langue de chaque page (${PAGES.length} pages) ${ko.slice(0, 3).join(" | ")}`, !ko.length);
   check(`§ 73 : aucun texte caché resté en français sur une page d'une autre langue ${nonTraduits.slice(0, 3).join(" | ")}`, !nonTraduits.length);
 }
+// DESIGN.1 (§ 77, 05/12/2026, même règle que voiture.clicvia.com) : liens du pied à 44 px, rangée qui défile estompée au bout
+{
+  const st = lire("assets/style.css"), pj = lire("assets/page.js");
+  check("DESIGN.1 : liens du pied de page à 44 px à toucher", /footer nav a\{min-height:44px/.test(st));
+  check("DESIGN.1 : rangée qui défile estompée au bout (aussi de droite à gauche)", /\.deborde-fin\{[^}]*mask-image/.test(st) && /\[dir="rtl"\] \.deborde-fin/.test(st));
+  check("DESIGN.1 : le menu du haut reçoit « deborde-fin » tant qu'il reste à voir (page.js)", /var SEL = "\.menu \.wrap"/.test(pj) && /classList\.toggle\("deborde-fin"/.test(pj));
+}
+
 console.log(`\n${erreurs ? erreurs + " PROBLÈME(S)" : "TOUT PASSE"} (${total} vérifications)`);
 process.exit(erreurs ? 1 : 0);

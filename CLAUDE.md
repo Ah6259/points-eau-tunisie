@@ -166,3 +166,8 @@ Règles communes : `../../regles communes a tous les sites.md`.
   + sa traduction dans les dictionnaires** (« Fermer », « Carte pour placer le point d'eau » ajoutés). Gabarits : titres et descriptions en français seul.
 - Test `§ 73` de tools/test_site.mjs (toutes les pages construites) : page non arabe sans lettre arabe dans les textes cachés (ourdou non lu),
   page arabe sans phrase française, aucun texte caché resté en français sur une page d'une autre langue ; vérifié par sabotage. VERSION 20261129a.
+
+## 05/12/2026 — DESIGN.1 (§ 77, même amélioration que voiture.clicvia.com)
+- Contrôle commun `audit_accueils.mjs` : avant, liens du pied à 21 px (D6) et menu du haut qui défile sans signe (D5) ; après : 0 défaut (accueil FR et ar/, 390 et 1280 px).
+  Bloc « DESIGN.1 » avant la fin d'assets/style.css (`footer nav a{min-height:44px}`, `.deborde-fin` estompé au bout, aussi en arabe / ourdou) et d'assets/page.js
+  (classe `deborde-fin` sur `.menu .wrap` tant qu'il reste à voir, `window.majDebordement`). Test « DESIGN.1 » de tools/test_site.mjs (vérifié par sabotage). VERSION 20261205a.
