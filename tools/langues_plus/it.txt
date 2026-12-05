@@ -411,3 +411,23 @@
 410	Il galleggiante chiude l'acqua quando il serbatoio è pieno
 411	Il circuito dettagliato (per l'idraulico)
 412	Immagine semplice « Come funziona? » (pagina del serbatoio): l'acqua della rete, il serbatoio e il suo galleggiante, l'autoclave e i rubinetti, in 4 passi, con l'acqua e durante l'interruzione.
+413	In negozio:
+414	esaurito quel giorno
+415	su ordinazione
+416	Montaggio: passaparete + tubo PPR.
+417	<b>Tubi PPR 25/32 + raccordi</b>: collegano tutti i pezzi tra loro.
+418	Tubi PPR 25/32 + raccordi
+419	DT
+420	serbatoi
+421	autoclavi
+422	riduttore di pressione
+423	rubinetto a galleggiante
+424	valvole 3/4"
+425	valvola di non ritorno
+426	vaso da 24 L
+427	differenziale 30 mA
+428	presa con messa a terra
+429	tubi PPR e raccordi
+430	comparatore di prezzi delle pompe d'acqua in Tunisia: vedi i prezzi sul sito.
+431	ferramenta, idraulica ed elettricità: vedi i prezzi sul sito.
+432	Pagina del serbatoio, per ogni pezzo: il nome in francese e in arabo (la parola da dire in ferramenta) e 1 o 2 negozi tunisini con il prezzo visto il 05/12/2026.

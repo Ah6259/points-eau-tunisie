@@ -210,3 +210,15 @@ Règles communes : `../../regles communes a tous les sites.md`.
   (pour le plombier) », REPLIÉ (§ 66, pastille 13), toujours entouré par le calculateur. 10 textes ajoutés (Claude, non relus), ligne « Image simple » dans
   « Comment fonctionne le site ? » + FONCTIONS. Test « citerne, image simple » (21 langues : avant le schéma, flotteur dessiné, aucun texte figé, 4 étapes +
   flotteur traduits), 2 sabotages, scénario du visiteur simulé ; le scénario du schéma arabe l'ouvre d'abord. VERSION 20261205e.
+
+## 05/12/2026 — où acheter CHAQUE pièce, nom français + arabe (Ahmed : « pour chaque pièce, dis où l'acheter en Tunisie, et son nom en arabe et en français »)
+- UNE source : `REGLES.pieces` / `REGLES.numeros` d'assets/citerne.js (fiches produits lues le 05/12/2026, section « Où acheter CHAQUE pièce » de
+  l'étude `points d'eau Tunisie/etude citerne surpresseur 2026-12-05.md` de projets-ahmed) : fr / ar (+ mot du dialecte) = nom à dire au quincaillier,
+  offres {b, u, p (ou {taille: prix}), q, r hors stock, c sur commande}, `somme` (disjoncteur + prise), `horsTotal` (tuyaux). Les prix des fiches
+  remplacent la FAQ Sanitech (1 000 L : 640-659 DT au lieu de 1 290). Liste des pièces : 14 (14 = tuyaux PPR 25/32 + raccords, pas sur le schéma ;
+  5 trop-plein = « montage : passe-paroi + tube PPR » ; 9 avec ballon 24 L), bloc `.ci-mag[data-piece]` (« Au magasin : » + `<bdi lang=fr>` + `<bdi
+  lang=ar>`, les DEUX noms sur toutes les langues) ; calculateur : même bloc (`magasin()`), citerne 300 L = 346,501 DT + offres 350 L ; total =
+  hors stock exclu s'il y a un autre prix (défaut : 1 031,528 à 1 098 DT). « Où acheter ? » : 8 boutiques (+ Bricola, Brico Direct ; Arkan, Primini,
+  Brico Direct sans prix). La liste et « Où acheter ? » du gabarit ont été écrites par un script à partir des mêmes données : changer un prix =
+  assets/citerne.js ET le gabarit (test « où acheter CHAQUE pièce » : 21 langues, liens, prix, noms ; 2 sabotages). 20 textes ajoutés (Claude, non
+  relus), ligne dans « Comment fonctionne le site ? » + FONCTIONS. Noms du dialecte : usage oral, non vérifiés par écrit. VERSION 20261205f.

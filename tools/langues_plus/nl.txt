@@ -411,3 +411,23 @@
 410	De vlotter sluit het water af als de tank vol is
 411	Het circuit in detail (voor de loodgieter)
 412	Eenvoudige afbeelding « Hoe werkt het? » (tankpagina): het leidingwater, de tank met vlotter, de drukpomp en de kranen, in 4 stappen, als het water stroomt en tijdens de onderbreking.
+413	In de winkel:
+414	die dag niet op voorraad
+415	op bestelling
+416	Montage: wanddoorvoer + PPR-buis.
+417	<b>PPR-buizen 25/32 + koppelingen</b>: verbinden alle onderdelen met elkaar.
+418	PPR-buizen 25/32 + koppelingen
+419	DT
+420	tanks
+421	drukpompen
+422	drukverminderaar
+423	vlotterkraan
+424	kranen 3/4"
+425	terugslagklep
+426	drukvat 24 L
+427	aardlekschakelaar 30 mA
+428	geaarde contactdoos
+429	PPR-buizen en koppelingen
+430	prijsvergelijker voor waterpompen in Tunesië: zie de prijzen op de site.
+431	ijzerwaren, sanitair en elektra: zie de prijzen op de site.
+432	Tankpagina, voor elk onderdeel: de naam in het Frans en Arabisch (het woord voor de ijzerwinkel) en 1 of 2 Tunesische winkels met de prijs van 05/12/2026.

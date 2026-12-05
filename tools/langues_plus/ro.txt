@@ -411,3 +411,23 @@
 410	Plutitorul oprește apa când rezervorul e plin
 411	Circuitul detaliat (pentru instalator)
 412	Imagine simplă « Cum funcționează? » (pagina rezervorului): apa de la rețea, rezervorul și plutitorul său, hidroforul și robinetele, în 4 pași, când curge apa și în timpul întreruperii.
+413	La magazin:
+414	stoc epuizat în acea zi
+415	la comandă
+416	Montaj: trecere prin perete + țeavă PPR.
+417	<b>Țevi PPR 25/32 + racorduri</b>: leagă toate piesele între ele.
+418	Țevi PPR 25/32 + racorduri
+419	DT
+420	rezervoare
+421	hidrofoare
+422	reductor de presiune
+423	robinet cu plutitor
+424	robinete 3/4"
+425	clapetă de sens
+426	vas de 24 L
+427	diferențial 30 mA
+428	priză cu împământare
+429	țevi PPR și racorduri
+430	comparator de prețuri pentru pompe de apă în Tunisia: vedeți prețurile pe site.
+431	feronerie, instalații și electrice: vedeți prețurile pe site.
+432	Pagina rezervorului, pentru fiecare piesă: numele în franceză și arabă (cuvântul de spus la magazinul de feronerie) și 1-2 magazine tunisiene cu prețul văzut pe 05/12/2026.

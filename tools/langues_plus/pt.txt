@@ -411,3 +411,23 @@
 410	A boia fecha a água quando a cisterna está cheia
 411	O circuito em detalhe (para o canalizador)
 412	Imagem simples « Como funciona? » (página da cisterna): a água da rede, a cisterna e a sua boia, a bomba de pressão e as torneiras, em 4 passos, com água e durante o corte.
+413	Na loja:
+414	esgotado nesse dia
+415	por encomenda
+416	Montagem: passa-parede + tubo PPR.
+417	<b>Tubos PPR 25/32 + acessórios</b>: ligam todas as peças entre si.
+418	Tubos PPR 25/32 + acessórios
+419	DT
+420	cisternas
+421	bombas de pressão
+422	redutor de pressão
+423	torneira de boia
+424	válvulas 3/4"
+425	válvula de retenção
+426	vaso de 24 L
+427	disjuntor 30 mA
+428	tomada com terra
+429	tubos PPR e acessórios
+430	comparador de preços de bombas de água na Tunísia: veja os preços no site.
+431	ferragens, canalização e eletricidade: veja os preços no site.
+432	Página da cisterna, para cada peça: o nome em francês e em árabe (a palavra a dizer na loja de ferragens) e 1 ou 2 lojas tunisinas com o preço visto a 05/12/2026.

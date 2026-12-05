@@ -411,3 +411,23 @@
 410	Flottören stänger vattnet när tanken är full
 411	Den detaljerade kretsen (för rörmokaren)
 412	Enkel bild « Hur fungerar det? » (tanksidan): kommunalt vatten, tanken och dess flottör, tryckpumpen och kranarna i 4 steg, när vattnet rinner och under avbrottet.
+413	I butiken:
+414	slut i lager den dagen
+415	på beställning
+416	Montering: genomföring + PPR-rör.
+417	<b>PPR-rör 25/32 + kopplingar</b>: förbinder alla delar med varandra.
+418	PPR-rör 25/32 + kopplingar
+419	DT
+420	tankar
+421	tryckpumpar
+422	tryckreducerare
+423	flottörventil
+424	3/4"-ventiler
+425	backventil
+426	tryckkärl 24 L
+427	jordfelsbrytare 30 mA
+428	jordat uttag
+429	PPR-rör och kopplingar
+430	prisjämförelse för vattenpumpar i Tunisien: se priserna på webbplatsen.
+431	järnvaror, VVS och el: se priserna på webbplatsen.
+432	Tanksidan, för varje del: namnet på franska och arabiska (ordet att säga i järnhandeln) och 1 eller 2 tunisiska butiker med priset den 05/12/2026.

@@ -17,15 +17,12 @@
     // surpresseur : 1 salle de bain et au plus 1 étage = 0,5 CV ; 2 salles de bain = 0,75 CV ; 3 salles de bain ou plus, ou 2 étages
     // ou plus = 1 CV + réducteur de pression réglé à 3 bar (une 1 CV peut dépasser 4 bar). Source : Sanitech, KSB.
     date: "05/12/2026",
-    prix: {                                               // [prix en DT, boutique]
-      citerne500: [[515, "Sanitech"]],
-      citerne1000: [[712.8, "La Maison du Chauffage"], [1290, "Sanitech"]],
-      flotteur: [[30, "Aqua Services"]],
-      pompe05: [[175, "Aqua Services"], [269, "Sanitech"]],
-      pompe1: [[360, "Aqua Services"], [619, "Sanitech"]],
-      press: [[59, "Sanitech"], [60, "Aqua Services"]],
-      reducteur: [[49, "Sanitech"]]
-    }
+    // OÙ ACHETER CHAQUE PIÈCE (fiches produits lues le 05/12/2026, étude « etude citerne surpresseur 2026-12-05.md », section « Où acheter CHAQUE pièce ») :
+    // fr / ar = nom à dire au quincaillier (dial = mot du dialecte) ; offres : b boutique, u lien, p prix en DT (ou {taille: prix}), q précision,
+    // r hors stock ce jour-là (jamais compté dans le total s'il y a un autre prix), c sur commande ; somme = pièces achetées ensemble ;
+    // horsTotal = jamais dans le total (longueur selon la maison). La liste des pièces et « Où acheter ? » de la page doivent dire la même chose (test).
+    pieces: {"vanne": {"fr": "Vanne 3/4\"", "ar": "محبس كروي 3/4", "dial": "فانة", "offres": [{"b": "Bricodari", "u": "https://bricodari.tn/produit/vanne-spherique-passage-integral/", "p": 21}, {"b": "La Maison du Chauffage", "u": "https://www.lamaisonduchauffage.com/produit/773111/", "p": 13.876}]}, "clapet": {"fr": "Clapet anti-retour 3/4\"", "ar": "صمام عدم الرجوع", "dial": "كلابي", "offres": [{"b": "Bricodari", "u": "https://bricodari.tn/produit/clapet-anti-retour/", "p": 30}, {"b": "Bricola", "u": "https://bricola.tn/clapets-et-crepines/41590-clapet-anti-retour-2027-fdh-1816020002.html", "p": 19.45, "r": 1}]}, "flotteur": {"fr": "Robinet à flotteur 3/4\"", "ar": "عوامة خزان الماء 20/27", "dial": "فلوتور", "offres": [{"b": "Sanitech", "u": "https://sanitech.com.tn/fr/products/robinet-flotteur-citerne-20-27-ejim", "p": 19.9}, {"b": "Aqua Services", "u": "https://www.aquaservices-tn.com", "p": 30}]}, "citerne": {"fr": "Citerne alimentaire", "ar": "خزان مياه", "dial": "ستيرنة", "offres": [{"b": "Bricodari", "u": "https://bricodari.tn/produit/citerne-deau-triple-couche/", "p": {"350": 350, "500": 410, "1000": 640}}, {"b": "Sanitech", "u": "https://sanitech.com.tn/fr/products/citerne-verticale-rotosat", "p": {"350": 359, "500": 429, "1000": 659}, "c": 1}, {"b": "La Maison du Chauffage", "u": "https://www.lamaisonduchauffage.com/produit/citerne-a-eau-potable-horizontale-12-couches-300-l/", "p": {"300": 346.501}}]}, "tropplein": {"fr": "Trop-plein", "ar": "أنبوب الفائض", "dial": "", "montage": 1, "offres": []}, "pompe": {"fr": "Surpresseur", "ar": "مضخة رفع الضغط", "dial": "بومبة", "offres": [{"b": "Bricodari", "u": "https://bricodari.tn/produit/pompe-leo-fpm37-0-5cv/", "p": {"0.5": 350, "0.75": 450, "1": 490}}, {"b": "Sanitech", "u": "https://sanitech.com.tn", "p": {"0.5": 269, "1": 619}, "r": {"0.5": 1}}]}, "press": {"fr": "Press-control", "ar": "جهاز التحكّم في الضغط", "dial": "براس كونترول", "offres": [{"b": "Sanitech", "u": "https://sanitech.com.tn/fr/products/press-control-electronique-ds-k1", "p": 59}, {"b": "Aqua Services", "u": "https://www.aquaservices-tn.com/boutique/press-contr%C3%B4le-ds", "p": 75}]}, "ballon": {"fr": "Pressostat + ballon 24 L", "ar": "مفتاح الضغط + خزان ضغط 24 لتر", "dial": "بريسوستا، بالون", "offres": [{"b": "Bricodari", "u": "https://bricodari.tn/produit/vase-d-expansion-sanitaire-24l/", "p": 140, "q": "24 L"}, {"b": "Sanitech", "u": "https://sanitech.com.tn", "p": 69, "q": "24 L", "r": 1}]}, "reducteur": {"fr": "Réducteur de pression 3/4\"", "ar": "مخفض ضغط", "dial": "ريديكتور", "offres": [{"b": "Sanitech", "u": "https://sanitech.com.tn/fr/products/reducteur-de-pression-3-4-itap-360", "p": 49}]}, "prise": {"fr": "Disjoncteur différentiel 30 mA + prise avec terre", "ar": "قاطع تفاضلي 30 مللي أمبير + مقبس بالأرضي", "dial": "ديجونكتور، بريز بالتيرا", "somme": 1, "offres": [{"b": "Bricola", "u": "https://bricola.tn/disjoncteur-differentiel/37609-disjoncteur-differentiel-216-30ma-siame-0604050027.html", "p": 84.9, "q": "2×16 A 30 mA"}, {"b": "Bricola", "u": "https://bricola.tn/prises/43130-prise-2pt-etanch-opal-bl-7536-alpha-0602020193.html", "p": 6.1, "q": "2P+T"}]}, "tuyaux": {"fr": "Tuyaux PPR 25/32 + raccords", "ar": "أنابيب PPR + وصلات", "dial": "تيو، ركور", "horsTotal": 1, "offres": [{"b": "La Maison du Chauffage", "u": "https://www.lamaisonduchauffage.com", "p": 4.113, "q": "D25, 4 m"}, {"b": "La Maison du Chauffage", "u": "https://www.lamaisonduchauffage.com", "p": 5.463, "q": "D32, 4 m"}, {"b": "La Maison du Chauffage", "u": "https://www.lamaisonduchauffage.com", "p": 1.029, "q": "D25"}]}},
+    numeros: {"1": "vanne", "2": "clapet", "3": "flotteur", "4": "citerne", "5": "tropplein", "6": "vanne", "7": "vanne", "8": "pompe", "9": "press", "10": "clapet", "11": "reducteur", "12": "vanne", "13": "prise", "14": "tuyaux"}
   };
 
   function besoin(personnes, jours) { return personnes * REGLES.litresParJour * jours; }
@@ -38,6 +35,30 @@
   // « 0.5 » | « 0.75 » | « 1 » (1 = avec réducteur de pression)
   function pompe(sdb, etages) { return sdb >= 3 || etages >= 2 ? "1" : sdb === 2 ? "0.75" : "0.5"; }
 
+  // offres d'une pièce pour une taille (citerne : litres ; surpresseur : « 0.5 » | « 0.75 » | « 1 ») ; citerne de 300 L : aussi les 350 L
+  function offres(cle, taille) {
+    var P = REGLES.pieces[cle], out = [];
+    (P ? P.offres : []).forEach(function (o) {
+      var p = o.p, q = o.q || "", r = !!o.r && o.r === 1;
+      if (typeof p === "object") {
+        var t = taille;
+        if (p[t] === undefined && cle === "citerne" && t === "300" && p["350"] !== undefined) { t = "350"; q = "350 L"; }
+        if (p[t] === undefined) return;
+        r = !!o.r && (o.r === 1 || !!o.r[t]); p = p[t];
+      }
+      out.push({ b: o.b, u: o.u, p: p, q: q, r: r, c: !!o.c });
+    });
+    return out;
+  }
+  // [min, max] du prix d'une pièce (hors stock pas compté s'il y a un autre prix ; « somme » = pièces achetées ensemble) ; null si pas de prix
+  function prixPiece(cle, of) {
+    var P = REGLES.pieces[cle]; if (!P || P.horsTotal || !of.length) return null;
+    var dispo = of.filter(function (o) { return !o.r; }); if (!dispo.length) dispo = of;
+    var v = dispo.map(function (o) { return o.p; });
+    if (P.somme) { var t = v.reduce(function (a, b) { return a + b; }, 0); return [t, t]; }
+    return [Math.min.apply(null, v), Math.max.apply(null, v)];
+  }
+
   function calculer(o) {
     var jours = REGLES.joursCoupure[o.coupure] || 1, b = besoin(o.personnes, jours), sdb = sallesDeBain(o.sdb, o.surface);
     var r = { besoin: b, jours: jours, sdb: sdb, pompe: pompe(sdb, o.etages), acheter: null, existante: null };
@@ -47,24 +68,26 @@
       r.existante = { litres: o.deja, jours: tient, verdict: verdict };
       if (verdict === "ajouter") r.acheter = citerne(b - o.deja);
     } else r.acheter = citerne(b);
-    // liste d'achat = numéros du schéma (mêmes numéros que la liste des pièces de la page)
-    var p = REGLES.prix, L = [];
-    L.push({ no: 1, cle: "arret" }, { no: 2, cle: "clapet" }, { no: 3, cle: "flotteur", prix: p.flotteur });
-    if (r.acheter) L.push({ no: 4, cle: "citerne", prix: r.acheter.litres === 500 ? p.citerne500 : r.acheter.litres === 1000 ? p.citerne1000 : null, fois: r.acheter.nombre });
-    L.push({ no: 7, cle: "sortie" }, { no: 8, cle: "pompe", prix: r.pompe === "0.5" ? p.pompe05 : r.pompe === "1" ? p.pompe1 : null },
-      { no: 9, cle: "press", prix: p.press }, { no: 10, cle: "clapet" });
-    if (r.pompe === "1") L.push({ no: 11, cle: "reducteur", prix: p.reducteur });
-    L.push({ no: 12, cle: "bypass" }, { no: 13, cle: "prise" });
+    // liste d'achat = numéros du schéma (mêmes numéros que la liste des pièces de la page) ; 14 = tuyaux (pas sur le schéma, jamais dans le total)
+    var L = [];
+    function ajoute(no, cle, ex) {
+      var x = { no: no, cle: cle, piece: REGLES.numeros[no] }; for (var k in (ex || {})) x[k] = ex[k];
+      x.offres = offres(x.piece, x.taille); L.push(x);
+    }
+    ajoute(1, "arret"); ajoute(2, "clapet"); ajoute(3, "flotteur");
+    if (r.acheter) ajoute(4, "citerne", { taille: String(r.acheter.litres), fois: r.acheter.nombre });
+    ajoute(7, "sortie"); ajoute(8, "pompe", { taille: r.pompe }); ajoute(9, "press"); ajoute(10, "clapet");
+    if (r.pompe === "1") ajoute(11, "reducteur");
+    ajoute(12, "bypass"); ajoute(13, "prise"); ajoute(14, "tuyaux");
     var min = 0, max = 0, avecPrix = 0;
     L.forEach(function (x) {
-      if (!x.prix || !x.prix.length) return;
-      var v = x.prix.map(function (q) { return q[0]; }), f = x.fois || 1;
-      min += Math.min.apply(null, v) * f; max += Math.max.apply(null, v) * f; avecPrix++;
+      var f = prixPiece(x.piece, x.offres); if (!f) return;
+      min += f[0] * (x.fois || 1); max += f[1] * (x.fois || 1); avecPrix++;
     });
     r.pieces = L; r.total = avecPrix ? [Math.round(min * 1000) / 1000, Math.round(max * 1000) / 1000] : null;
     return r;
   }
-  window.CITERNE_REGLES = { REGLES: REGLES, besoin: besoin, citerne: citerne, pompe: pompe, sallesDeBain: sallesDeBain, calculer: calculer };
+  window.CITERNE_REGLES = { REGLES: REGLES, offres: offres, prixPiece: prixPiece, besoin: besoin, citerne: citerne, pompe: pompe, sallesDeBain: sallesDeBain, calculer: calculer };
 
   // ---- affichage ----
   var T = function (fr, ar, en) { return window.T ? window.T(fr, ar, en) : fr; };
@@ -96,8 +119,26 @@
       case "press": return T("Press-control", "جهاز التحكّم بالضغط", "Press-control");
       case "reducteur": return T("Réducteur de pression 3 bar", "مخفّض ضغط 3 بار", "3 bar pressure reducer");
       case "bypass": return T("Vanne de by-pass", "صمّام التحويلة", "By-pass valve");
+      case "tuyaux": return T("Tuyaux PPR 25/32 + raccords", "أنابيب PPR ‏25/32 + وصلات", "PPR pipes 25/32 + fittings");
       default: return T("Prise avec terre et disjoncteur 30 mA", "مقبس مؤرَّض وقاطع 30 ملي أمبير", "Earthed socket and 30 mA breaker");
     }
+  }
+  // nom à dire au quincaillier (français ET arabe, sur toutes les versions de la page) + boutiques avec lien et prix vus le 05/12/2026
+  function magasin(x) {
+    var P = REGLES.pieces[x.piece], h = "";
+    if (!P) return "";
+    h += "<span class=\"ci-noms\">" + esc(T("Au magasin :", "في المتجر:", "At the shop:")) + " <bdi lang=\"fr\" dir=\"ltr\">" + esc(P.fr) + "</bdi> <bdi lang=\"ar\" dir=\"rtl\">"
+      + esc(P.ar + (P.dial ? " (" + P.dial + ")" : "")) + "</bdi></span>";
+    if (x.offres && x.offres.length) {
+      var px = x.offres.map(function (o) {
+        return "<bdi><a href=\"" + esc(o.u) + "\" target=\"_blank\" rel=\"noopener nofollow\">" + esc(o.b) + "</a> " + (o.q ? esc(o.q) + " " : "") + esc(nb(o.p)) + "\u00a0" + esc(T("DT", "د.ت", "DT"))
+          + (o.r ? " (" + esc(T("hors stock ce jour-là", "غير متوفّر في ذلك اليوم", "out of stock that day")) + ")" : "")
+          + (o.c ? " (" + esc(T("sur commande", "حسب الطلب", "to order")) + ")" : "") + "</bdi>";
+      }).join(" · ");
+      if ((x.fois || 1) > 1) px += " " + esc(T("(prix d'une citerne)", "(سعر الخزّان الواحد)", "(price of one tank)"));
+      h += "<span class=\"ci-prix\">" + esc(T("Prix vus le 05/12/2026 :", "أسعار مسجّلة يوم 05/12/2026:", "Prices seen on 5 Dec 2026:")) + " " + px + "</span>";
+    }
+    return h;
   }
   function lirePage(f) {
     var v = function (n) { var c = f.querySelector('input[name="' + n + '"]:checked'); return c ? c.value : ""; };
@@ -122,15 +163,7 @@
       : r.pompe === "0.75" ? T("2 salles de bain : environ 550 W.", "حمّامان: نحو 550 واط.", "2 bathrooms: about 550 W.")
       : T("3 salles de bain ou plus, ou 2 étages ou plus : environ 750 W, jusqu'à environ 90 L/min, avec un réducteur de pression réglé à 3 bar.", "3 حمّامات أو أكثر، أو طابقان أو أكثر: نحو 750 واط، حتى نحو 90 لترًا في الدقيقة، مع مخفّض ضغط مضبوط على 3 بار.", "3 or more bathrooms, or 2 or more upper floors: about 750 W, up to about 90 L/min, with a pressure reducer set to 3 bar.")) + "</p>");
     h.push("<ol class=\"ci-achats\">" + r.pieces.map(function (x) {
-      var px = "";
-      if (x.prix && x.prix.length) {
-        px = x.prix.map(function (q) {
-          // nom de la boutique isolé (<bdi>) : en arabe, les mots latins ne mélangent plus l'ordre de la phrase
-          return "<bdi>" + esc(T("{n} DT chez {b}", "{n} د.ت عند {b}", "{n} DT at {b}").replace("{n}", nb(q[0]))).replace("{b}", "<bdi>" + esc(q[1]) + "</bdi>") + "</bdi>"; }).join(" · ");
-        if ((x.fois || 1) > 1) px += " " + esc(T("(prix d'une citerne)", "(سعر الخزّان الواحد)", "(price of one tank)"));
-        px = "<span class=\"ci-prix\">" + esc(T("Prix vus le 05/12/2026 :", "أسعار مسجّلة يوم 05/12/2026:", "Prices seen on 5 Dec 2026:")) + " " + px + "</span>";
-      }
-      return "<li data-no=\"" + x.no + "\"><span class=\"ci-no\">" + x.no + "</span><span>" + esc(nom(x, r)) + px + "</span></li>";
+      return "<li data-no=\"" + x.no + "\"><span class=\"ci-no\">" + x.no + "</span><span>" + esc(nom(x, r)) + magasin(x) + "</span></li>";
     }).join("") + "</ol>");
     if (r.total) h.push("<p class=\"ci-total\">" + esc((r.total[0] === r.total[1] ? T("Total indicatif des pièces qui ont un prix : environ {a} DT.", "المجموع التقريبي للقطع التي لها سعر: نحو {a} د.ت.", "Rough total for the parts with a price: about {a} DT.")
       : T("Total indicatif des pièces qui ont un prix : de {a} à {b} DT.", "المجموع التقريبي للقطع التي لها سعر: من {a} إلى {b} د.ت.", "Rough total for the parts with a price: {a} to {b} DT.")).replace("{a}", nb(r.total[0])).replace("{b}", nb(r.total[1]))) + "</p>");

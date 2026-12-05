@@ -411,3 +411,23 @@
 410	Isinasara ng palutang ang tubig kapag puno ang tangke
 411	Ang detalyadong circuit (para sa tubero)
 412	Simpleng larawan « Paano ito gumagana? » (pahina ng tangke): ang tubig ng linya, ang tangke at palutang nito, ang booster pump at ang mga gripo, sa 4 na hakbang, kapag may tubig at habang walang tubig.
+413	Sa tindahan:
+414	ubos noong araw na iyon
+415	kailangang i-order
+416	Pagkabit: passe-paroi na dugtungan + PPR na tubo.
+417	<b>PPR na tubo 25/32 + dugtungan</b>: nagdurugtong sa lahat ng piyesa.
+418	PPR na tubo 25/32 + dugtungan
+419	DT
+420	mga tangke
+421	mga booster pump
+422	pressure reducer
+423	float valve
+424	3/4" na balbula
+425	check valve
+426	24 L na pressure tank
+427	30 mA na breaker
+428	saksakang may ground
+429	PPR na tubo at dugtungan
+430	paghahambing ng presyo ng water pump sa Tunisia: tingnan ang presyo sa site.
+431	hardware, tubero at kuryente: tingnan ang presyo sa site.
+432	Pahina ng tangke, para sa bawat piyesa: ang pangalan nito sa French at Arabic (ang salitang sasabihin sa hardware) at 1 o 2 tindahan sa Tunisia na may presyo noong 05/12/2026.

@@ -411,3 +411,23 @@
 410	Phao đóng nước khi bồn đầy
 411	Sơ đồ chi tiết (cho thợ ống nước)
 412	Hình đơn giản « Hoạt động thế nào? » (trang bồn chứa): nước máy, bồn và phao, máy bơm tăng áp và vòi nước, trong 4 bước, khi có nước và khi mất nước.
+413	Ở cửa hàng:
+414	hết hàng hôm đó
+415	đặt hàng trước
+416	Lắp đặt: khớp xuyên vách + ống PPR.
+417	<b>Ống PPR 25/32 + phụ kiện nối</b>: nối tất cả các bộ phận với nhau.
+418	Ống PPR 25/32 + phụ kiện nối
+419	DT
+420	bồn chứa
+421	máy bơm tăng áp
+422	van giảm áp
+423	van phao
+424	van 3/4"
+425	van một chiều
+426	bình áp 24 L
+427	cầu dao chống giật 30 mA
+428	ổ cắm có tiếp địa
+429	ống PPR và phụ kiện
+430	so sánh giá máy bơm nước ở Tunisia: xem giá trên trang.
+431	đồ kim khí, ống nước và điện: xem giá trên trang.
+432	Trang bồn chứa, cho mỗi bộ phận: tên tiếng Pháp và tiếng Ả Rập (từ để nói ở cửa hàng kim khí) và 1-2 cửa hàng ở Tunisia với giá ngày 05/12/2026.
