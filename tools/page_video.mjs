@@ -38,6 +38,8 @@ export function pagesVideo(root, cfg = JSON.parse(readFileSync(join(root, "tools
       // la page vidéo est UNE seule adresse (?lang=) : on retire ce que la page modèle doit à « une adresse par langue »
       // (liens hreflang, langue fixe) — sinon la vidéo se croyait la page À propos (21/11/2026)
       .replace(/<link rel="alternate" hreflang="[^"]*"[^>]*>\s*/g, "")
+      // LANGUES.LIENS (10/12/2026) : le menu des autres versions de la page modèle (menu_langues de tools/pages_langues.py) ne vaut pas ici
+      .replace(/<!--langues-->[\s\S]*?<!--\/langues-->\s*/g, "")
       .replace(/(<html[^>]*?)\s+data-(?:chemin|langue-fixe|autre-langue)="[^"]*"/g, "$1")
       .replace(/(<html[^>]*?)\s+data-(?:chemin|langue-fixe|autre-langue)="[^"]*"/g, "$1")
       .replace(/(<html[^>]*?)\s+data-fixe(?=[\s>])/, "$1")

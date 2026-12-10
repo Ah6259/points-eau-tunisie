@@ -8,41 +8,13 @@ L'accueil (index.html) est écrit à la main ; sa version ?v= est remplacée ici
 import json, os, re, shutil, sys
 
 ICI = os.path.dirname(os.path.abspath(__file__)); RACINE = os.path.dirname(ICI)
-VERSION = "20261205f"           # à changer à chaque modification des fichiers assets/ (le test vérifie une seule version)
+VERSION = "20261210a"           # à changer à chaque modification des fichiers assets/ (le test vérifie une seule version)
 
 
-def titre_seo(t, maxi=70):
-    """SEO (08/11/2026, plan d'Ahmed pour tous les sites) : Google coupe les titres vers 60-70 caractères : le suffixe « | nom du site »
-    (qui dit la langue) est gardé, la partie qui précède est coupée à un séparateur, sinon au dernier mot entier avec « … »."""
-    if len(t) <= maxi:
-        return t
-    base, _, suffixe = t.rpartition(" | ")
-    if not suffixe or len(suffixe) > 45:
-        base, suffixe = t, ""
-    place = maxi - (len(suffixe) + 3 if suffixe else 0)
-    if len(base) > place:
-        coupe = None
-        for sep in (" : ", ": ", " — ", " (", " – "):
-            i = base.rfind(sep, 0, place)
-            if i >= 25:
-                coupe = base[:i].rstrip(" ,;:—-")
-                break
-        base = coupe if coupe else base[:place - 1].rsplit(" ", 1)[0].rstrip(" ,;:—-(") + "…"
-    return base + (" | " + suffixe if suffixe else "")
-
-
-def desc_seo(d, maxi=165):
-    """Description <= 165 caractères : fin de la dernière phrase entière si possible, sinon dernier mot entier + « … »."""
-    if len(d) <= maxi:
-        return d
-    coupe = d[:maxi]
-    i = max(coupe.rfind(". "), coupe.rfind("۔ "), coupe.rfind("。"))
-    if i >= 60:
-        return coupe[:i + 1]
-    return coupe[:maxi - 1].rsplit(" ", 1)[0].rstrip(" ,;:—-(،") + "…"
 BASE = "https://eau.clicvia.com/"
 sys.path.insert(0, ICI)
 import pages_langues as PL  # noqa: E402
+titre_seo, desc_seo = PL.titre_seo, PL.desc_seo     # LANGUES.LIENS (10/12/2026) : titre <= 60, description <= 155, sans « … »
 import langues_plus  # noqa: E402
 import gouvernorats  # noqa: E402  (28/11/2026 : gouvernorat d’un point d’après sa position, copie de Mosquées)
 LANGUES = PL.LANGUES            # une vraie page par langue : ar/, en/, tr/, id/, ur/, de/, es/ (tools/pages_langues.py, 12/10/2026)
@@ -82,6 +54,7 @@ def page(chemin_page, meta, corps):
 <html lang="fr" dir="ltr" translate="no" data-racine="{r}" data-chemin="{dossier}" data-fixe>
 <head>
 <meta charset="utf-8">
+<meta http-equiv="content-language" content="fr">
 <meta name="google" content="notranslate">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="{CSP}">
@@ -115,7 +88,7 @@ def page(chemin_page, meta, corps):
 <body{attr_corps}>
 <header class="entete" id="entete"></header>
 {corps.strip()}
-<footer id="pied"></footer>
+{PL.menu_langues(BASE, dossier, "fr", LANGUES)}<footer id="pied"></footer>
 {"".join(f'<script src="{r}assets/{s}?v={VERSION}"></script>' + chr(10) for s in bas)}<script data-goatcounter="https://prix-eaux-tunisie.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
@@ -243,6 +216,13 @@ def main():
     t2 = re.sub(r'<b id="pe-total">\d*</b>', f'<b id="pe-total">{total}</b>', t2, count=1)   # même nombre que la carte, lisible sans JavaScript
     t2 = re.sub(r'<html lang="fr" dir="ltr" translate="no"[^>]*>', '<html lang="fr" dir="ltr" translate="no" data-racine="" data-chemin="" data-fixe>', t2, count=1)
     t2 = re.sub(r'(?:<link rel="alternate" hreflang="[^"]*" href="[^"]*">\n)+', lambda m: PL.liens_hreflang(BASE, "", LANGUES), t2, count=1)
+    # LANGUES.LIENS (10/12/2026) : langue déclarée (content-language) et menu des 20 autres versions lisible sans script, comme les autres pages
+    if 'http-equiv="content-language"' not in t2:
+        t2 = t2.replace('<meta charset="utf-8">\n', '<meta charset="utf-8">\n<meta http-equiv="content-language" content="fr">\n', 1)
+    t2 = PL.MENU.sub("", t2)
+    if '<footer id="pied">' not in t2:
+        raise SystemExit('index.html : <footer id="pied"> introuvable (menu des langues)')
+    t2 = t2.replace('<footer id="pied">', PL.menu_langues(BASE, "", "fr", LANGUES) + '<footer id="pied">', 1)
     if t2 != t:
         open(acc, "w", encoding="utf-8", newline="\n").write(t2)
     # une vraie page par langue, tirée de chaque page française ; plan du site avec toutes les adresses
@@ -267,19 +247,19 @@ def main():
     adresses, manque = [], 0
     for c in chemins:
         fr = open(os.path.join(RACINE, c, "index.html"), encoding="utf-8").read()
-        adresses.append(c)
+        adresses.append((c, c))
         for l in LANGUES[1:]:
             texte, m = PL.variante(fr, BASE, c, l, LANGUES, trads.get(l, {}))
             dest = os.path.join(RACINE, l, c, "index.html")
             os.makedirs(os.path.dirname(dest), exist_ok=True)
             open(dest, "w", encoding="utf-8", newline="\n").write(texte)
             manque += m
-            adresses.append(f"{l}/{c}")
+            adresses.append((f"{l}/{c}", c))       # (adresse, page) : LANGUES.LIENS, liens de langue du plan
     maj = f"{VERSION[:4]}-{VERSION[4:6]}-{VERSION[6:8]}"        # date de la dernière modification (tirée de VERSION)
     sm = os.path.join(RACINE, "sitemap.xml")
     video = "".join(re.findall(r"  <url><loc>[^<]*/video/[^<]*</loc>.*?</url>\n", open(sm, encoding="utf-8").read())) if os.path.exists(sm) else ""
-    open(sm, "w", encoding="utf-8", newline="\n").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        + "".join(f"  <url><loc>{BASE}{a}</loc><lastmod>{maj}</lastmod></url>\n" for a in adresses) + video + "</urlset>\n")
+    open(sm, "w", encoding="utf-8", newline="\n").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+        + "".join(f"  <url><loc>{BASE}{a}</loc><lastmod>{maj}</lastmod>{PL.plan_alternes(BASE, c, LANGUES)}</url>\n" for a, c in adresses) + video + "</urlset>\n")
     # plan Google du 25/11/2026 (B.2) : date du dernier VRAI changement de chaque page (empreinte gardée dans donnees/lastmod.json,
     # outil commun tools/lastmod.py) au lieu de la date de VERSION pour toutes ; une page noindex sort du plan
     sys.path.insert(0, ICI)

@@ -121,6 +121,12 @@ html[dir="rtl"] .outil .fleche{transform:scaleX(-1)}
   color:var(--vert);border-radius:999px;padding:2px 8px;margin-inline-start:6px;vertical-align:2px}
 .liens{margin:4px 0 18px}
 
+/* LANGUES.LIENS (10/12/2026) : menu des autres versions de la page, écrit dans le HTML (tools/pages_langues.py menu_langues) :
+   lisible sans script par Bing et Google, replié (§ 66), cibles tactiles de 44 px */
+.langues-pied{margin-top:18px;font-size:14px}
+.langues-pied summary{cursor:pointer;display:flex;justify-content:flex-start;gap:8px;align-items:center;min-height:44px;padding:0 6px;font-weight:600;color:var(--texte)}
+.langues-pied ul{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:4px 6px}
+.langues-pied a{display:inline-flex;align-items:center;min-height:44px;padding:0 10px;color:var(--texte);text-decoration:underline;text-underline-offset:3px}
 /* ---- pied de page ---- */
 footer{background:var(--carte);border-top:1px solid var(--ligne);margin-top:24px;padding:22px 0 30px;color:var(--doux);font-size:13.5px}
 footer .pied-logo{display:flex;align-items:center;gap:8px;font-weight:800;color:var(--texte);margin-bottom:8px}

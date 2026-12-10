@@ -14,35 +14,62 @@ import html, json, os, posixpath, re
 from html.parser import HTMLParser
 
 
-def titre_seo(t, maxi=70):
-    """SEO (08/11/2026, plan d'Ahmed pour tous les sites) : Google coupe les titres vers 60-70 caractères : le suffixe « | nom du site »
-    (qui dit la langue) est gardé, la partie qui précède est coupée à un séparateur, sinon au dernier mot entier avec « … »."""
-    if len(t) <= maxi:
+# LANGUES.LIENS (10/12/2026) : Bing montrait la page d'une autre langue (cas vu sur Documents) ; il veut un titre <= 60 caractères
+# (<= 70 en arabe / ourdou) et une description <= 155, SANS « … » (une coupe au milieu ne dit plus ce qu'est la page).
+SEPARATEURS = (" : ", ": ", "：", " — ", " – ", " (", "، ", ", ", "、")
+ECRITURE_LONGUE = re.compile("[؀-ۿ]")          # arabe et ourdou : jusqu'à 70 caractères
+
+
+def _coupe(t, place):
+    """t raccourci à <= place caractères : à un séparateur (« : », « — », « ( »…), sinon au dernier mot entier ; jamais « … »."""
+    t = t.replace("…", "").rstrip(" .")
+    if len(t) <= place:
+        return t
+    for sep in SEPARATEURS:
+        i = t.rfind(sep, 0, place + (1 if sep.endswith(" ") else 0))
+        if i >= min(25, place // 2):
+            return t[:i].rstrip(" ,;:—-(،、")
+    c = t[:place + 1]
+    c = c.rsplit(" ", 1)[0] if " " in c[place // 2:] else t[:place]
+    return c.rstrip(" ,;:—-(،、")
+
+
+def titre_seo(t, maxi=60):
+    """Titre <= 60 caractères (70 en arabe / ourdou), sans « … ». « Nom de la page | nom du site » : d'abord la page coupée à un séparateur avec le nom du site (le nom
+    du site garde la langue), puis la page seule, sinon la page coupée seule."""
+    t = re.sub(r"\s+", " ", t).strip()
+    if ECRITURE_LONGUE.search(t):
+        maxi = max(maxi, 70)
+    if len(t) <= maxi and "…" not in t:
         return t
     base, _, suffixe = t.rpartition(" | ")
-    if not suffixe or len(suffixe) > 45:
+    if not base:
         base, suffixe = t, ""
-    place = maxi - (len(suffixe) + 3 if suffixe else 0)
-    if len(base) > place:
-        coupe = None
-        for sep in (" : ", ": ", " — ", " (", " – "):
-            i = base.rfind(sep, 0, place)
-            if i >= 25:
-                coupe = base[:i].rstrip(" ,;:—-")
-                break
-        base = coupe if coupe else base[:place - 1].rsplit(" ", 1)[0].rstrip(" ,;:—-(") + "…"
-    return base + (" | " + suffixe if suffixe else "")
+    base = base.replace("…", "").strip()
+    if suffixe:
+        place = maxi - len(suffixe) - 3
+        for sep in SEPARATEURS:
+            i = base.rfind(sep, 0, place + 1)
+            if i >= 15:
+                return base[:i].rstrip(" ,;:—-(،、") + " | " + suffixe
+    if len(base) <= maxi:
+        return base
+    return _coupe(base, maxi)
 
 
-def desc_seo(d, maxi=165):
-    """Description <= 165 caractères : fin de la dernière phrase entière si possible, sinon dernier mot entier + « … »."""
+def desc_seo(d, maxi=155):
+    """Description <= 155 caractères : fin de la dernière phrase entière si possible, sinon dernier mot entier (jamais « … »)."""
+    d = re.sub(r"\s+", " ", d).strip()
+    if len(d) <= maxi and "…" not in d:
+        return d
+    d = d.replace("…", "").strip()
     if len(d) <= maxi:
         return d
     coupe = d[:maxi]
-    i = max(coupe.rfind(". "), coupe.rfind("۔ "), coupe.rfind("。"))
+    i = max(coupe.rfind(". "), coupe.rfind("۔ "), coupe.rfind("。"), coupe.rfind("। "), coupe.rfind("! "), coupe.rfind("? "))
     if i >= 60:
         return coupe[:i + 1]
-    return coupe[:maxi - 1].rsplit(" ", 1)[0].rstrip(" ,;:—-(،") + "…"
+    return _coupe(d, maxi)
 
 LANGUES = ["fr", "ar", "en", "tr", "id", "ur", "de", "es", "it", "pt", "nl", "zh", "ja", "ko", "hi", "ru", "vi", "th", "tl", "sv", "ro"]
 NOUVELLES = ["tr", "id", "ur", "de", "es", "it", "pt", "nl", "zh", "ja", "ko", "hi", "ru", "vi", "th", "tl", "sv", "ro"]
@@ -71,6 +98,38 @@ def liens_hreflang(base, chemin, langues):
     defaut = "en" if "en" in langues else "fr"
     return ("".join(f'<link rel="alternate" hreflang="{l}" href="{adresse(base, chemin, l)}">\n' for l in LANGUES if l in langues)
             + f'<link rel="alternate" hreflang="x-default" href="{adresse(base, chemin, defaut)}">\n')
+
+
+# ---------- LANGUES.LIENS (10/12/2026) : menu des langues écrit DANS la page (lisible sans script) ----------
+# Cause : le seul menu de langue était fabriqué par assets/page.js ; Bing (qui ne prend hreflang du <head> que comme indice faible)
+# ne voyait aucun lien <a> d'une version à l'autre et montrait la page d'une autre langue (cas vu sur Documents). Chaque page porte
+# donc, avant le pied de page, un menu replié (§ 66) avec un vrai lien <a href hreflang rel="alternate"> vers CHACUNE de ses autres
+# versions — exactement celles des <link rel="alternate" hreflang> du <head>. Noms des langues dans leur propre langue (lang="xx"),
+# comme le menu de assets/page.js (convention acceptée par le test § 73) ; le mot « Langue » dans la langue de la page.
+NOMS_NATIFS = {"fr": "Français", "ar": "العربية", "en": "English", "tr": "Türkçe", "id": "Bahasa Indonesia", "ur": "اردو", "de": "Deutsch",
+               "es": "Español", "it": "Italiano", "pt": "Português", "nl": "Nederlands", "zh": "中文", "ja": "日本語", "ko": "한국어",
+               "hi": "हिन्दी", "ru": "Русский", "vi": "Tiếng Việt", "th": "ไทย", "tl": "Filipino", "sv": "Svenska", "ro": "Română"}
+MOT_LANGUE = {"fr": "Langue", "ar": "اللغة", "en": "Language"}       # les autres langues : traduction de « Langue » (assets/langues.js)
+MENU = re.compile(r"<!--langues-->.*?<!--/langues-->\n?", re.S)
+
+
+def menu_langues(base, chemin, l, langues, trad=None):
+    """Menu des autres versions de la page « chemin » (dossier depuis la racine) vue dans la langue l ; « » si elle n'en a pas."""
+    autres = [x for x in LANGUES if x in (langues or []) and x != l]
+    if not autres:
+        return ""
+    mot = MOT_LANGUE.get(l) or (trad or {}).get("Langue") or "Language"
+    sens = lambda x: ' dir="rtl"' if x in DROITE else ""
+    liens = "".join(f'<li><a href="{adresse(base, chemin, x)}" hreflang="{x}" lang="{x}"{sens(x)} rel="alternate">{NOMS_NATIFS[x]}</a></li>'
+                    for x in autres)
+    return (f'<!--langues--><nav class="langues-pied wrap" aria-label="{html.escape(mot, quote=True)}"><details><summary>'
+            f'{html.escape(mot, quote=False)} : <span lang="{l}"{sens(l)}>{NOMS_NATIFS[l]}</span></summary><ul>{liens}</ul></details></nav><!--/langues-->\n')
+
+
+def plan_alternes(base, chemin, langues):
+    """Lignes xhtml:link du plan du site pour une page : exactement les mêmes adresses que les <link rel="alternate"> de son <head>."""
+    return "".join(f'<xhtml:link rel="alternate" hreflang="{h}" href="{u}"/>'
+                   for h, u in re.findall(r'hreflang="([^"]+)" href="([^"]+)"', liens_hreflang(base, chemin, langues)))
 
 
 # ---------- petit arbre HTML (bibliothèque standard), qui réécrit la page à l'identique sauf ce qu'on change ----------
@@ -342,6 +401,8 @@ def variante(page_fr, base, chemin, l, langues, trad, meta=None, indexer=True):
     titre, desc, og = (tuple(meta or ()) + (None, None, None))[:3]
     titre = titre_seo(titre or (texte_propre(h1) + " | " + SITE[l]))
     desc = desc_seo(cle(desc or texte_propre(intro) or titre))
+    if len(desc) < 40:          # LANGUES.LIENS (10/12/2026) : description trop courte (< 40 caractères) : complétée par le titre
+        desc = desc_seo(desc.rstrip(" .。") + " · " + titre)
     og = og or titre
     for e in tete.tous():
         if e.balise == "title":
@@ -356,11 +417,15 @@ def variante(page_fr, base, chemin, l, langues, trad, meta=None, indexer=True):
             e.poser("content", adresse(base, chemin, l))
         elif e.balise == "meta" and e.get("property") == "og:locale":
             e.poser("content", LOCALE.get(l, "fr_FR"))
+        elif e.balise == "meta" and (e.get("http-equiv") or "").lower() == "content-language":
+            e.poser("content", l)                    # LANGUES.LIENS (10/12/2026) : Bing lit d'abord la langue déclarée
         elif e.balise == "link" and e.get("rel") == "canonical":
             e.poser("href", adresse(base, chemin, l))
         elif e.balise == "meta" and e.get("name") == "robots" and not indexer:
             e.poser("content", "noindex, " + (e.get("content") or "").replace("noindex, ", ""))
     sortie = racine.ecrire()
+    # LANGUES.LIENS (10/12/2026) : menu des autres versions dans la langue de la page (aucun si la version n'est pas proposée à Google)
+    sortie = MENU.sub(lambda m: menu_langues(base, chemin, l, langues, trad) if indexer else "", sortie, count=1)
     # mêmes liens hreflang que la page française (déjà au bon format) : rien à changer ; version sans contenu propre : pas de lien
     if not indexer:
         sortie = re.sub(r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">\n', "", sortie)

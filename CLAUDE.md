@@ -222,3 +222,16 @@ Règles communes : `../../regles communes a tous les sites.md`.
   Brico Direct sans prix). La liste et « Où acheter ? » du gabarit ont été écrites par un script à partir des mêmes données : changer un prix =
   assets/citerne.js ET le gabarit (test « où acheter CHAQUE pièce » : 21 langues, liens, prix, noms ; 2 sabotages). 20 textes ajoutés (Claude, non
   relus), ligne dans « Comment fonctionne le site ? » + FONCTIONS. Noms du dialecte : usage oral, non vérifiés par écrit. VERSION 20261205f.
+
+## 10/12/2026 — LANGUES.LIENS (liens de langue lisibles sans script, cause vue sur Documents : Bing montrait la page d'une autre langue)
+- Cause : le seul menu de langue était fabriqué par `assets/page.js` ; sans script, aucune page n'avait de lien `<a>` vers ses 20 autres
+  versions (Bing ne prend hreflang du `<head>` que comme indice faible) ; pas de `content-language` ; plan du site sans `xhtml:link` ;
+  titres coupés par « … » ou > 60 caractères (suffixe « | nom du site »), quelques descriptions > 155.
+- Réparation (générateur) : `tools/pages_langues.py` — `menu_langues()` (menu replié `nav.langues-pied` avant le pied de page, un lien
+  `<a href hreflang rel="alternate" lang>` par autre version du `<head>`, noms des langues dans leur langue comme le menu de page.js,
+  mot « Langue » dans la langue de la page, 44 px), `<meta http-equiv="content-language">` mis à la langue de chaque version,
+  `titre_seo()` (≤ 60, ≤ 70 ar/ur, nom du site retiré d'abord, jamais « … ») et `desc_seo()` (≤ 155, complétée par le titre si < 40),
+  `plan_alternes()` ; `tools/construire.py` (page française + accueil + plan du site avec `xmlns:xhtml`), `tools/page_video.mjs` (retire
+  le menu de la page modèle), titre et description de l'accueil raccourcis dans `index.html`, CSS `.langues-pied`. Version 20261210a.
+- Test qui bloque : bloc « LANGUES.LIENS » de `tools/test_site.mjs` (toutes les pages proposées à Google + le plan), vérifié par sabotage.
+  Contrôle en ligne : `python "outils visibilite/liens_langues.py" eau --pages 4` (dépôt projets-ahmed) -> « LIENS LANGUES : OK ».

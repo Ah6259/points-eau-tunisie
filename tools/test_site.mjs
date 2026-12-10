@@ -796,5 +796,53 @@ check("robots.txt (IA refusées, sitemap), sitemap avec les pages, LICENSE", /GP
   check("DESIGN.1 : le menu du haut reçoit « deborde-fin » tant qu'il reste à voir (page.js)", /var SEL = "\.menu \.wrap"/.test(pj) && /classList\.toggle\("deborde-fin"/.test(pj));
 }
 
+// LANGUES.LIENS (10/12/2026, cause vue sur Documents : Bing montrait la page d'une autre langue ; il ne prend hreflang du <head> que comme
+// indice faible et le seul menu de langue était fabriqué par assets/page.js) : dans le HTML SERVI (sans script), chaque page proposée à
+// Google a un vrai lien <a href hreflang rel="alternate"> vers CHACUNE des autres versions de son <head> (menu .langues-pied, avant le
+// pied de page), <meta http-equiv="content-language"> = <html lang>, un titre <= 60 caractères (70 en arabe / ourdou) sans « … », une
+// description de 40 à 155 caractères ; le plan du site donne pour chaque adresse les mêmes liens de langue (xhtml:link) que son <head>.
+{
+  const att = b => Object.fromEntries([...b.matchAll(/([\w:-]+)="([^"]*)"/g)].map(m => [m[1].toLowerCase(), m[2]]));
+  const dec = s => s.replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+  const alternes = h => { const tete = h.split("</head>")[0], a = {};
+    for (const m of tete.matchAll(/<link\b[^>]*>/g)) { const x = att(m[0]); if (x.rel === "alternate" && x.hreflang) a[x.hreflang] = x.href; }
+    return a; };
+  const ko = [], koPlan = [];
+  let vues = 0;
+  for (const p of PAGES) {
+    if (/^(?:[a-z]{2}\/)?(?:video|404)\//.test(p)) continue;
+    const h = lire(p);
+    if (/<meta name="robots" content="[^"]*noindex/.test(h)) continue;
+    vues++;
+    const url = BASE + p.replace(/index\.html$/, ""), lang = (h.match(/<html[^>]*\slang="([^"]+)"/) || [])[1] || "";
+    const tete = h.split("</head>")[0], corps = h.replace(/<(script|template|noscript)\b[\s\S]*?<\/\1>/g, "");
+    const cl = (tete.match(/<meta http-equiv="content-language" content="([^"]*)">/) || [])[1];
+    if (cl !== lang) ko.push(`${p} content-language « ${cl} » (lang ${lang})`);
+    const liens = [...corps.matchAll(/<a\b[^>]*>/g)].map(m => att(m[0])).filter(a => a.href);
+    for (const [L, u] of Object.entries(alternes(h))) {
+      if (L === "x-default" || u === url) continue;
+      if (!liens.some(a => a.hreflang === L && a.rel === "alternate" && new URL(a.href, url).href === u)) ko.push(`${p} sans lien <a hreflang="${L}"> vers ${u}`);
+    }
+    const titre = dec((tete.match(/<title>([^<]*)<\/title>/) || [])[1] || "").trim(), maxi = ["ar", "ur"].includes(lang) ? 70 : 60;
+    if (!titre || titre.length > maxi || /…|\.\.\./.test(titre)) ko.push(`${p} titre ${titre.length} « ${titre} »`);
+    const desc = dec((tete.match(/<meta name="description" content="([^"]*)">/) || [])[1] || "").trim();
+    if (desc.length < 40 || desc.length > 155) ko.push(`${p} description ${desc.length}`);
+  }
+  const plan = lire("sitemap.xml"), blocs = [...plan.matchAll(/<url>([\s\S]*?)<\/url>/g)].map(m => m[1]);
+  for (const b of blocs) {
+    const loc = b.match(/<loc>([^<]*)<\/loc>/)[1];
+    if (/\/video\//.test(loc)) continue;
+    const f = loc.slice(BASE.length) + "index.html";
+    if (!existsSync(join(root, f))) { koPlan.push(loc + " sans page"); continue; }
+    const voulu = Object.entries(alternes(lire(f))).map(([L, u]) => `${L} ${u}`).sort().join("|");
+    const dans = [...b.matchAll(/<xhtml:link rel="alternate" hreflang="([^"]+)" href="([^"]+)"\/>/g)].map(m => `${m[1]} ${m[2]}`).sort().join("|");
+    if (!voulu || dans !== voulu) koPlan.push(loc);
+  }
+  check(`LANGUES.LIENS : ${vues} pages proposées à Google, chacune avec un lien <a hreflang> lisible sans script vers chaque autre version, content-language, titre <= 60 (70 ar/ur) sans « … », description 40-155 ${ko.slice(0, 4).join(" | ")}${ko.length > 4 ? " … (" + ko.length + ")" : ""}`,
+    vues > 0 && !ko.length);
+  check(`LANGUES.LIENS : plan du site avec xmlns:xhtml et, pour chaque adresse, les mêmes liens de langue (xhtml:link) que son <head> ${koPlan.slice(0, 4).join(" | ")}`,
+    /xmlns:xhtml="http:\/\/www\.w3\.org\/1999\/xhtml"/.test(plan) && blocs.length > 20 && !koPlan.length);
+  check("LANGUES.LIENS : menu des langues à 44 px à toucher (assets/style.css)", /\.langues-pied a\{[^}]*min-height:44px/.test(lire("assets/style.css")));
+}
 console.log(`\n${erreurs ? erreurs + " PROBLÈME(S)" : "TOUT PASSE"} (${total} vérifications)`);
 process.exit(erreurs ? 1 : 0);
