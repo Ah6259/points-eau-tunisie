@@ -49,7 +49,7 @@
 48	Cunoașteți un majel, o cișmea sau un izvor deschis tuturor? <a href="../#signaler">Adăugați-l pe hartă</a>, pentru ca și alții să poată bea de acolo.
 49	Foto
 50	Unde găsiți apă: izvoare, cișmele și cisterne
-51	Harta gratuită a punctelor de apă, în Tunisia și peste tot în lume. Găsiți-l pe cel mai apropiat și adăugați-le pe cele pe care le cunoașteți, ca să-i ajutați pe alții.
+51	Harta gratuită a punctelor de apă, în Tunisia și peste tot în lume.
 52	puncte de apă în Tunisia · și lumea întreagă
 53	<b>Apă necontrolată.</b> Izvoarele, fântânile și cisternele nu sunt analizate: apa se poate să nu fie potabilă. Fierbeți-o sau filtrați-o dacă aveți îndoieli și nu o dați bebelușilor.
 54	În jurul meu

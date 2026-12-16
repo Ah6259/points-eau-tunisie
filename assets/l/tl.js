@@ -169,7 +169,7 @@ window.TRADUCTIONS.tl = {
 "L'eau du réseau remplit la citerne ; un robinet à flotteur la ferme quand elle est pleine. Le surpresseur reprend l'eau de la citerne et l'envoie sous pression dans la maison, même quand le réseau est coupé.": "Pinupuno ng tubig mula sa linya ang tangke; isinasara ito ng gripo na may boya kapag puno na. Kinukuha ng booster pump ang tubig sa tangke at ipinapadala ito nang may presyon sa bahay, kahit putol ang linya.",
 "La Manouba": "La Manouba",
 "La Mecque": "Mecca",
-"La carte gratuite des points d'eau, en Tunisie et partout dans le monde. Trouvez le plus proche, et ajoutez ceux que vous connaissez pour aider les autres.": "Ang libreng mapa ng mga mapagkukunan ng tubig, sa Tunisia at saanman sa mundo. Hanapin ang pinakamalapit, at idagdag ang mga alam ninyo para matulungan ang iba.",
+"La carte gratuite des points d'eau, en Tunisie et partout dans le monde.": "Ang libreng mapa ng mga mapagkukunan ng tubig, sa Tunisia at saanman sa mundo.",
 "La citerne garde l'eau en réserve": "Nag-iipon ng tubig ang tangke",
 "La position automatique n'est pas toujours exacte : déplacez le repère (ou touchez la carte) pour le mettre sur l'endroit précis du point d'eau, puis confirmez.": "Hindi laging tumpak ang awtomatikong lokasyon: ilipat ang marker (o pindutin ang mapa) para ilagay ito sa eksaktong kinalalagyan ng mapagkukunan ng tubig, saka kumpirmahin.",
 "La puissance dépend surtout de la maison (robinets ouverts en même temps, étages), pas de la citerne. La citerne décide combien de temps vous tenez.": "Ang lakas ay nakadepende higit sa lahat sa bahay (mga gripong sabay na bukas, mga palapag), hindi sa tangke. Ang tangke ang nagpapasya kung gaano katagal kayo tatagal.",

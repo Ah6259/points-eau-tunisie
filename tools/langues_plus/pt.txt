@@ -49,7 +49,7 @@
 48	Conhece um majel, uma fonte ou uma nascente aberta a todos? <a href="../#signaler">Acrescente-o ao mapa</a>, para que outros possam lá beber.
 49	Foto
 50	Onde encontrar água: nascentes, fontes e majels
-51	O mapa gratuito dos pontos de água, na Tunísia e em todo o mundo. Encontre o mais próximo e acrescente os que conhece para ajudar os outros.
+51	O mapa gratuito dos pontos de água, na Tunísia e em todo o mundo.
 52	pontos de água na Tunísia · e o mundo inteiro
 53	<b>Água não controlada.</b> As nascentes, os poços e os majels não são analisados: a água pode não ser potável. Em caso de dúvida, ferva-a ou filtre-a, e não a dê a bebés.
 54	À minha volta

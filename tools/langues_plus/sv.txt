@@ -49,7 +49,7 @@
 48	Känner du till en majel, en fontän eller en källa som är öppen för alla? <a href="../#signaler">Lägg till den på kartan</a>, så att andra kan dricka där.
 49	Foto
 50	Var man hittar vatten: källor, fontäner och majel
-51	Den kostnadsfria kartan över vattenställen, i Tunisien och i hela världen. Hitta det närmaste, och lägg till dem du känner till för att hjälpa andra.
+51	Den kostnadsfria kartan över vattenställen, i Tunisien och i hela världen.
 52	vattenställen i Tunisien · och hela världen
 53	<b>Okontrollerat vatten.</b> Källor, brunnar och majel analyseras inte: vattnet kan vara otjänligt att dricka. Koka eller filtrera det om du är osäker, och ge det inte till spädbarn.
 54	Nära mig

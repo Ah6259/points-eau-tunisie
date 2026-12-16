@@ -169,7 +169,7 @@ window.TRADUCTIONS.tr = {
 "L'eau du réseau remplit la citerne ; un robinet à flotteur la ferme quand elle est pleine. Le surpresseur reprend l'eau de la citerne et l'envoie sous pression dans la maison, même quand le réseau est coupé.": "Şebeke suyu depoyu doldurur; depo dolunca şamandıralı vana suyu keser. Hidrofor suyu depodan alır ve şebeke kesik olsa bile basınçla eve gönderir.",
 "La Manouba": "La Manouba",
 "La Mecque": "Mekke",
-"La carte gratuite des points d'eau, en Tunisie et partout dans le monde. Trouvez le plus proche, et ajoutez ceux que vous connaissez pour aider les autres.": "Tunus'ta ve dünyanın her yerinde su noktalarının ücretsiz haritası. En yakınını bulun, bildiklerinizi ekleyerek başkalarına yardım edin.",
+"La carte gratuite des points d'eau, en Tunisie et partout dans le monde.": "Tunus'ta ve dünyanın her yerinde su noktalarının ücretsiz haritası.",
 "La citerne garde l'eau en réserve": "Depo suyu yedekte tutar",
 "La position automatique n'est pas toujours exacte : déplacez le repère (ou touchez la carte) pour le mettre sur l'endroit précis du point d'eau, puis confirmez.": "Otomatik konum her zaman doğru değildir: işaretçiyi sürükleyerek (veya haritaya dokunarak) su noktasının tam yerine koyun, sonra onaylayın.",
 "La puissance dépend surtout de la maison (robinets ouverts en même temps, étages), pas de la citerne. La citerne décide combien de temps vous tenez.": "Güç, depodan çok evin özelliklerine bağlıdır (aynı anda açık musluklar, kat sayısı). Ne kadar dayanacağınızı ise depo belirler.",

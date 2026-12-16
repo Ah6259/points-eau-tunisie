@@ -169,7 +169,7 @@ window.TRADUCTIONS.ur = {
 "L'eau du réseau remplit la citerne ; un robinet à flotteur la ferme quand elle est pleine. Le surpresseur reprend l'eau de la citerne et l'envoie sous pression dans la maison, même quand le réseau est coupé.": "نلکے کا پانی ٹنکی بھرتا ہے؛ ٹنکی بھر جائے تو فلوٹ والو اسے بند کر دیتا ہے۔ پریشر پمپ ٹنکی سے پانی لے کر دباؤ کے ساتھ گھر میں بھیجتا ہے، چاہے نلکے کا پانی بند ہو۔",
 "La Manouba": "La Manouba",
 "La Mecque": "مکہ مکرمہ",
-"La carte gratuite des points d'eau, en Tunisie et partout dans le monde. Trouvez le plus proche, et ajoutez ceux que vous connaissez pour aider les autres.": "پانی کے مقامات کا مفت نقشہ، تیونس میں اور پوری دنیا میں۔ سب سے قریبی تلاش کریں، اور جو آپ جانتے ہیں انہیں شامل کر کے دوسروں کی مدد کریں۔",
+"La carte gratuite des points d'eau, en Tunisie et partout dans le monde.": "پانی کے مقامات کا مفت نقشہ، تیونس میں اور پوری دنیا میں۔",
 "La citerne garde l'eau en réserve": "ٹنکی پانی ذخیرہ رکھتی ہے",
 "La position automatique n'est pas toujours exacte : déplacez le repère (ou touchez la carte) pour le mettre sur l'endroit précis du point d'eau, puis confirmez.": "خودکار مقام ہمیشہ درست نہیں ہوتا: نشان کو کھسکائیں (یا نقشے کو چھوئیں) تاکہ وہ پانی کے مقام کی صحیح جگہ پر آ جائے، پھر تصدیق کریں۔",
 "La puissance dépend surtout de la maison (robinets ouverts en même temps, étages), pas de la citerne. La citerne décide combien de temps vous tenez.": "طاقت کا انحصار زیادہ تر گھر پر ہے (ایک ساتھ کھلے نلکے، منزلیں)، ٹنکی پر نہیں۔ ٹنکی طے کرتی ہے کہ آپ کتنی دیر گزارا کر سکتے ہیں۔",

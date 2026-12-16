@@ -169,7 +169,7 @@ window.TRADUCTIONS.ru = {
 "L'eau du réseau remplit la citerne ; un robinet à flotteur la ferme quand elle est pleine. Le surpresseur reprend l'eau de la citerne et l'envoie sous pression dans la maison, même quand le réseau est coupé.": "Вода из водопровода наполняет бак; поплавковый клапан закрывается, когда бак полон. Насос берёт воду из бака и подаёт её под давлением в дом, даже когда водопровод отключён.",
 "La Manouba": "La Manouba",
 "La Mecque": "Мекка",
-"La carte gratuite des points d'eau, en Tunisie et partout dans le monde. Trouvez le plus proche, et ajoutez ceux que vous connaissez pour aider les autres.": "Бесплатная карта источников воды в Тунисе и по всему миру. Найдите ближайший и добавьте те, которые знаете, чтобы помочь другим.",
+"La carte gratuite des points d'eau, en Tunisie et partout dans le monde.": "Бесплатная карта источников воды в Тунисе и по всему миру.",
 "La citerne garde l'eau en réserve": "Бак хранит запас воды",
 "La position automatique n'est pas toujours exacte : déplacez le repère (ou touchez la carte) pour le mettre sur l'endroit précis du point d'eau, puis confirmez.": "Автоматическое определение не всегда точно: передвиньте метку (или нажмите на карту), чтобы поставить её точно на место источника воды, затем подтвердите.",
 "La puissance dépend surtout de la maison (robinets ouverts en même temps, étages), pas de la citerne. La citerne décide combien de temps vous tenez.": "Мощность зависит прежде всего от дома (сколько кранов открыто одновременно, этажи), а не от бака. Бак определяет, сколько вы продержитесь.",

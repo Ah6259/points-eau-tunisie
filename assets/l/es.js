@@ -169,7 +169,7 @@ window.TRADUCTIONS.es = {
 "L'eau du réseau remplit la citerne ; un robinet à flotteur la ferme quand elle est pleine. Le surpresseur reprend l'eau de la citerne et l'envoie sous pression dans la maison, même quand le réseau est coupé.": "El agua de la red llena el depósito; un grifo de boya lo cierra cuando está lleno. La bomba de presión toma el agua del depósito y la envía con presión a la casa, incluso cuando la red está cortada.",
 "La Manouba": "La Manouba",
 "La Mecque": "La Meca",
-"La carte gratuite des points d'eau, en Tunisie et partout dans le monde. Trouvez le plus proche, et ajoutez ceux que vous connaissez pour aider les autres.": "El mapa gratuito de los puntos de agua, en Túnez y en todo el mundo. Encuentre el más cercano y añada los que conozca para ayudar a los demás.",
+"La carte gratuite des points d'eau, en Tunisie et partout dans le monde.": "El mapa gratuito de los puntos de agua, en Túnez y en todo el mundo.",
 "La citerne garde l'eau en réserve": "El depósito guarda agua de reserva",
 "La position automatique n'est pas toujours exacte : déplacez le repère (ou touchez la carte) pour le mettre sur l'endroit précis du point d'eau, puis confirmez.": "La posición automática no siempre es exacta: arrastre el marcador (o toque el mapa) hasta el lugar preciso del punto de agua y luego confirme.",
 "La puissance dépend surtout de la maison (robinets ouverts en même temps, étages), pas de la citerne. La citerne décide combien de temps vous tenez.": "La potencia depende sobre todo de la casa (grifos abiertos a la vez, plantas), no del depósito. El depósito decide cuánto tiempo aguanta.",

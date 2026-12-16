@@ -169,7 +169,7 @@ window.TRADUCTIONS.th = {
 "L'eau du réseau remplit la citerne ; un robinet à flotteur la ferme quand elle est pleine. Le surpresseur reprend l'eau de la citerne et l'envoie sous pression dans la maison, même quand le réseau est coupé.": "น้ำประปาไหลเข้าเติมถัง และลูกลอยจะปิดน้ำเมื่อถังเต็ม ปั๊มน้ำจะดูดน้ำจากถังแล้วส่งเข้าบ้านด้วยแรงดัน แม้ในเวลาที่น้ำประปาไม่ไหล",
 "La Manouba": "La Manouba",
 "La Mecque": "มักกะฮ์",
-"La carte gratuite des points d'eau, en Tunisie et partout dans le monde. Trouvez le plus proche, et ajoutez ceux que vous connaissez pour aider les autres.": "แผนที่แหล่งน้ำฟรี ในตูนิเซียและทั่วโลก ค้นหาแหล่งที่ใกล้ที่สุด และเพิ่มแหล่งที่คุณรู้จักเพื่อช่วยผู้อื่น",
+"La carte gratuite des points d'eau, en Tunisie et partout dans le monde.": "แผนที่แหล่งน้ำฟรี ในตูนิเซียและทั่วโลก",
 "La citerne garde l'eau en réserve": "แท็งก์เก็บน้ำสำรองไว้",
 "La position automatique n'est pas toujours exacte : déplacez le repère (ou touchez la carte) pour le mettre sur l'endroit précis du point d'eau, puis confirmez.": "ตำแหน่งอัตโนมัติอาจไม่แม่นยำเสมอไป: เลื่อนหมุด (หรือแตะแผนที่) ให้อยู่ตรงตำแหน่งของแหล่งน้ำพอดี แล้วยืนยัน",
 "La puissance dépend surtout de la maison (robinets ouverts en même temps, étages), pas de la citerne. La citerne décide combien de temps vous tenez.": "กำลังปั๊มขึ้นอยู่กับบ้านเป็นหลัก (จำนวนก๊อกที่เปิดพร้อมกัน จำนวนชั้น) ไม่ใช่ขนาดถัง ส่วนถังเป็นตัวกำหนดว่าจะใช้น้ำได้นานแค่ไหน",

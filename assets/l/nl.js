@@ -169,7 +169,7 @@ window.TRADUCTIONS.nl = {
 "L'eau du réseau remplit la citerne ; un robinet à flotteur la ferme quand elle est pleine. Le surpresseur reprend l'eau de la citerne et l'envoie sous pression dans la maison, même quand le réseau est coupé.": "Het leidingwater vult de tank; een vlotterkraan sluit als hij vol is. De drukpomp haalt het water uit de tank en stuurt het onder druk het huis in, ook als de leiding is afgesloten.",
 "La Manouba": "La Manouba",
 "La Mecque": "Mekka",
-"La carte gratuite des points d'eau, en Tunisie et partout dans le monde. Trouvez le plus proche, et ajoutez ceux que vous connaissez pour aider les autres.": "De gratis kaart van waterpunten, in Tunesië en overal ter wereld. Vind het dichtstbijzijnde, en voeg de punten toe die u kent om anderen te helpen.",
+"La carte gratuite des points d'eau, en Tunisie et partout dans le monde.": "De gratis kaart van waterpunten, in Tunesië en overal ter wereld.",
 "La citerne garde l'eau en réserve": "De tank houdt water in reserve",
 "La position automatique n'est pas toujours exacte : déplacez le repère (ou touchez la carte) pour le mettre sur l'endroit précis du point d'eau, puis confirmez.": "De automatische positie is niet altijd nauwkeurig: verplaats de markering (of tik op de kaart) om ze precies op het waterpunt te zetten, en bevestig daarna.",
 "La puissance dépend surtout de la maison (robinets ouverts en même temps, étages), pas de la citerne. La citerne décide combien de temps vous tenez.": "Het vermogen hangt vooral af van het huis (kranen die tegelijk openstaan, verdiepingen), niet van de tank. De tank bepaalt hoelang u het volhoudt.",

@@ -169,7 +169,7 @@ window.TRADUCTIONS.vi = {
 "L'eau du réseau remplit la citerne ; un robinet à flotteur la ferme quand elle est pleine. Le surpresseur reprend l'eau de la citerne et l'envoie sous pression dans la maison, même quand le réseau est coupé.": "Nước máy chảy vào bồn; van phao tự đóng khi bồn đầy. Máy bơm tăng áp hút nước từ bồn và đẩy nước có áp lực vào nhà, kể cả khi nước máy bị cắt.",
 "La Manouba": "La Manouba",
 "La Mecque": "Mecca",
-"La carte gratuite des points d'eau, en Tunisie et partout dans le monde. Trouvez le plus proche, et ajoutez ceux que vous connaissez pour aider les autres.": "Bản đồ miễn phí các điểm lấy nước, ở Tunisia và khắp nơi trên thế giới. Hãy tìm điểm gần nhất, và thêm những điểm bạn biết để giúp người khác.",
+"La carte gratuite des points d'eau, en Tunisie et partout dans le monde.": "Bản đồ miễn phí các điểm lấy nước, ở Tunisia và khắp nơi trên thế giới.",
 "La citerne garde l'eau en réserve": "Bồn giữ nước dự trữ",
 "La position automatique n'est pas toujours exacte : déplacez le repère (ou touchez la carte) pour le mettre sur l'endroit précis du point d'eau, puis confirmez.": "Vị trí tự động không phải lúc nào cũng chính xác: hãy di chuyển điểm đánh dấu (hoặc chạm vào bản đồ) để đặt nó đúng chỗ của điểm lấy nước, rồi xác nhận.",
 "La puissance dépend surtout de la maison (robinets ouverts en même temps, étages), pas de la citerne. La citerne décide combien de temps vous tenez.": "Công suất bơm chủ yếu tùy vào ngôi nhà (số vòi mở cùng lúc, số tầng), không tùy vào bồn. Bồn quyết định bạn cầm cự được bao lâu.",

@@ -49,7 +49,7 @@
 48	May alam ba kayong majel, inuman o bukal na bukas sa lahat? <a href="../#signaler">Idagdag ito sa mapa</a>, para makainom din doon ang iba.
 49	Larawan
 50	Saan makakahanap ng tubig: mga bukal, inuman at majel
-51	Ang libreng mapa ng mga mapagkukunan ng tubig, sa Tunisia at saanman sa mundo. Hanapin ang pinakamalapit, at idagdag ang mga alam ninyo para matulungan ang iba.
+51	Ang libreng mapa ng mga mapagkukunan ng tubig, sa Tunisia at saanman sa mundo.
 52	mapagkukunan ng tubig sa Tunisia · at ang buong mundo
 53	<b>Hindi kontroladong tubig.</b> Hindi sinusuri ang mga bukal, balon at majel: maaaring hindi ligtas inumin ang tubig. Pakuluan o salain ito kung may alinlangan, at huwag itong ipainom sa mga sanggol.
 54	Malapit sa akin

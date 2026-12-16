@@ -169,7 +169,7 @@ window.TRADUCTIONS.sv = {
 "L'eau du réseau remplit la citerne ; un robinet à flotteur la ferme quand elle est pleine. Le surpresseur reprend l'eau de la citerne et l'envoie sous pression dans la maison, même quand le réseau est coupé.": "Vattnet från ledningen fyller tanken; en flottörventil stänger när den är full. Pumpen tar vattnet från tanken och skickar det med tryck in i huset, även när ledningsvattnet är avstängt.",
 "La Manouba": "La Manouba",
 "La Mecque": "Mecka",
-"La carte gratuite des points d'eau, en Tunisie et partout dans le monde. Trouvez le plus proche, et ajoutez ceux que vous connaissez pour aider les autres.": "Den kostnadsfria kartan över vattenställen, i Tunisien och i hela världen. Hitta det närmaste, och lägg till dem du känner till för att hjälpa andra.",
+"La carte gratuite des points d'eau, en Tunisie et partout dans le monde.": "Den kostnadsfria kartan över vattenställen, i Tunisien och i hela världen.",
 "La citerne garde l'eau en réserve": "Tanken sparar vatten i reserv",
 "La position automatique n'est pas toujours exacte : déplacez le repère (ou touchez la carte) pour le mettre sur l'endroit précis du point d'eau, puis confirmez.": "Den automatiska positionen är inte alltid exakt: flytta markören (eller tryck på kartan) så att den hamnar precis där vattenstället ligger, och bekräfta sedan.",
 "La puissance dépend surtout de la maison (robinets ouverts en même temps, étages), pas de la citerne. La citerne décide combien de temps vous tenez.": "Effekten beror främst på huset (kranar som är öppna samtidigt, våningar), inte på tanken. Tanken avgör hur länge ni klarar er.",

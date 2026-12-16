@@ -169,7 +169,7 @@ window.TRADUCTIONS.ro = {
 "L'eau du réseau remplit la citerne ; un robinet à flotteur la ferme quand elle est pleine. Le surpresseur reprend l'eau de la citerne et l'envoie sous pression dans la maison, même quand le réseau est coupé.": "Apa de la rețea umple rezervorul; un robinet cu flotor îl închide când este plin. Pompa de presiune ia apa din rezervor și o trimite sub presiune în casă, chiar și când rețeaua este oprită.",
 "La Manouba": "La Manouba",
 "La Mecque": "Mecca",
-"La carte gratuite des points d'eau, en Tunisie et partout dans le monde. Trouvez le plus proche, et ajoutez ceux que vous connaissez pour aider les autres.": "Harta gratuită a punctelor de apă, în Tunisia și peste tot în lume. Găsiți-l pe cel mai apropiat și adăugați-le pe cele pe care le cunoașteți, ca să-i ajutați pe alții.",
+"La carte gratuite des points d'eau, en Tunisie et partout dans le monde.": "Harta gratuită a punctelor de apă, în Tunisia și peste tot în lume.",
 "La citerne garde l'eau en réserve": "Rezervorul păstrează apă de rezervă",
 "La position automatique n'est pas toujours exacte : déplacez le repère (ou touchez la carte) pour le mettre sur l'endroit précis du point d'eau, puis confirmez.": "Poziția automată nu este întotdeauna exactă: mutați reperul (sau atingeți harta) pentru a-l pune pe locul precis al punctului de apă, apoi confirmați.",
 "La puissance dépend surtout de la maison (robinets ouverts en même temps, étages), pas de la citerne. La citerne décide combien de temps vous tenez.": "Puterea depinde mai ales de casă (robinete deschise în același timp, etaje), nu de rezervor. Rezervorul hotărăște cât timp rezistați.",

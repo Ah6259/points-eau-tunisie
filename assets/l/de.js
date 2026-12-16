@@ -169,7 +169,7 @@ window.TRADUCTIONS.de = {
 "L'eau du réseau remplit la citerne ; un robinet à flotteur la ferme quand elle est pleine. Le surpresseur reprend l'eau de la citerne et l'envoie sous pression dans la maison, même quand le réseau est coupé.": "Das Leitungswasser füllt den Tank; ein Schwimmerventil schließt, sobald er voll ist. Die Druckerhöhungspumpe nimmt das Wasser aus dem Tank und schickt es mit Druck ins Haus, auch wenn die Leitung abgestellt ist.",
 "La Manouba": "La Manouba",
 "La Mecque": "Mekka",
-"La carte gratuite des points d'eau, en Tunisie et partout dans le monde. Trouvez le plus proche, et ajoutez ceux que vous connaissez pour aider les autres.": "Die kostenlose Karte der Wasserstellen, in Tunesien und auf der ganzen Welt. Finden Sie die nächste und tragen Sie die ein, die Sie kennen, um anderen zu helfen.",
+"La carte gratuite des points d'eau, en Tunisie et partout dans le monde.": "Die kostenlose Karte der Wasserstellen, in Tunesien und auf der ganzen Welt.",
 "La citerne garde l'eau en réserve": "Der Tank hält Wasser in Reserve",
 "La position automatique n'est pas toujours exacte : déplacez le repère (ou touchez la carte) pour le mettre sur l'endroit précis du point d'eau, puis confirmez.": "Die automatische Position ist nicht immer genau: Ziehen Sie die Markierung (oder tippen Sie auf die Karte) genau auf die Wasserstelle und bestätigen Sie dann.",
 "La puissance dépend surtout de la maison (robinets ouverts en même temps, étages), pas de la citerne. La citerne décide combien de temps vous tenez.": "Die Leistung hängt vor allem vom Haus ab (gleichzeitig offene Hähne, Etagen), nicht vom Tank. Der Tank bestimmt, wie lange Sie durchhalten.",

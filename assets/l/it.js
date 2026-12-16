@@ -169,7 +169,7 @@ window.TRADUCTIONS.it = {
 "L'eau du réseau remplit la citerne ; un robinet à flotteur la ferme quand elle est pleine. Le surpresseur reprend l'eau de la citerne et l'envoie sous pression dans la maison, même quand le réseau est coupé.": "L'acqua di rete riempie il serbatoio; un rubinetto a galleggiante lo chiude quando è pieno. L'autoclave prende l'acqua dal serbatoio e la manda in pressione in casa, anche quando la rete è interrotta.",
 "La Manouba": "La Manouba",
 "La Mecque": "La Mecca",
-"La carte gratuite des points d'eau, en Tunisie et partout dans le monde. Trouvez le plus proche, et ajoutez ceux que vous connaissez pour aider les autres.": "La mappa gratuita dei punti d'acqua, in Tunisia e in tutto il mondo. Trovate il più vicino e aggiungete quelli che conoscete per aiutare gli altri.",
+"La carte gratuite des points d'eau, en Tunisie et partout dans le monde.": "La mappa gratuita dei punti d'acqua, in Tunisia e in tutto il mondo.",
 "La citerne garde l'eau en réserve": "Il serbatoio tiene l'acqua di riserva",
 "La position automatique n'est pas toujours exacte : déplacez le repère (ou touchez la carte) pour le mettre sur l'endroit précis du point d'eau, puis confirmez.": "La posizione automatica non è sempre esatta: spostate il segnaposto (o toccate la mappa) per metterlo sul punto preciso dell'acqua, poi confermate.",
 "La puissance dépend surtout de la maison (robinets ouverts en même temps, étages), pas de la citerne. La citerne décide combien de temps vous tenez.": "La potenza dipende soprattutto dalla casa (rubinetti aperti insieme, piani), non dal serbatoio. Il serbatoio decide per quanto tempo resistete.",

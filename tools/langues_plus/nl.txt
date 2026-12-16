@@ -49,7 +49,7 @@
 48	Kent u een majel, een fontein of een bron die voor iedereen open is? <a href="../#signaler">Zet hem op de kaart</a>, zodat anderen er kunnen drinken.
 49	Foto
 50	Waar vindt u water: bronnen, fonteinen en majels
-51	De gratis kaart van waterpunten, in Tunesië en overal ter wereld. Vind het dichtstbijzijnde, en voeg de punten toe die u kent om anderen te helpen.
+51	De gratis kaart van waterpunten, in Tunesië en overal ter wereld.
 52	waterpunten in Tunesië · en de hele wereld
 53	<b>Niet-gecontroleerd water.</b> Bronnen, putten en majels worden niet onderzocht: het water is mogelijk niet drinkbaar. Kook of filter het bij twijfel, en geef het niet aan baby's.
 54	In mijn buurt

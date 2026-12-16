@@ -49,7 +49,7 @@
 48	Conoscete un majel, una fontana o una sorgente aperta a tutti? <a href="../#signaler">Aggiungetelo sulla mappa</a>, perché altri possano bervi.
 49	Foto
 50	Dove trovare acqua: sorgenti, fontane e majel
-51	La mappa gratuita dei punti d'acqua, in Tunisia e in tutto il mondo. Trovate il più vicino e aggiungete quelli che conoscete per aiutare gli altri.
+51	La mappa gratuita dei punti d'acqua, in Tunisia e in tutto il mondo.
 52	punti d'acqua in Tunisia · e il mondo intero
 53	<b>Acqua non controllata.</b> Sorgenti, pozzi e majel non sono analizzati: l'acqua può non essere potabile. In caso di dubbio fatela bollire o filtratela, e non datela ai neonati.
 54	Intorno a me

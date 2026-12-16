@@ -169,7 +169,7 @@ window.TRADUCTIONS.ja = {
 "L'eau du réseau remplit la citerne ; un robinet à flotteur la ferme quand elle est pleine. Le surpresseur reprend l'eau de la citerne et l'envoie sous pression dans la maison, même quand le réseau est coupé.": "水道水がタンクを満たし、満水になるとボールタップが閉じます。加圧ポンプがタンクの水をくみ上げ、断水中でも圧力をかけて家の中へ送ります。",
 "La Manouba": "La Manouba",
 "La Mecque": "メッカ",
-"La carte gratuite des points d'eau, en Tunisie et partout dans le monde. Trouvez le plus proche, et ajoutez ceux que vous connaissez pour aider les autres.": "チュニジアと世界中の水場を載せた無料の地図です。最寄りの水場を探し、ご存じの水場を追加して、ほかの人を助けてください。",
+"La carte gratuite des points d'eau, en Tunisie et partout dans le monde.": "チュニジアと世界中の水場を載せた無料の地図です。",
 "La citerne garde l'eau en réserve": "タンクが水をためておく",
 "La position automatique n'est pas toujours exacte : déplacez le repère (ou touchez la carte) pour le mettre sur l'endroit précis du point d'eau, puis confirmez.": "自動で取得した位置は正確とは限りません。マーカーを動かして（または地図をタップして）水場の正確な場所に合わせてから、確認してください。",
 "La puissance dépend surtout de la maison (robinets ouverts en même temps, étages), pas de la citerne. La citerne décide combien de temps vous tenez.": "ポンプの出力は主に家（同時に使う蛇口の数、階数）で決まり、タンクではありません。タンクはどれだけ持ちこたえられるかを決めます。",

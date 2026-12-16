@@ -169,7 +169,7 @@ window.TRADUCTIONS.zh = {
 "L'eau du réseau remplit la citerne ; un robinet à flotteur la ferme quand elle est pleine. Le surpresseur reprend l'eau de la citerne et l'envoie sous pression dans la maison, même quand le réseau est coupé.": "自来水注满水箱；水满时浮球阀自动关闭。增压泵从水箱抽水，加压送到家里，即使停水也能用。",
 "La Manouba": "La Manouba",
 "La Mecque": "麦加",
-"La carte gratuite des points d'eau, en Tunisie et partout dans le monde. Trouvez le plus proche, et ajoutez ceux que vous connaissez pour aider les autres.": "免费的饮水点地图，覆盖突尼斯和世界各地。找到离您最近的饮水点，并添加您知道的饮水点来帮助他人。",
+"La carte gratuite des points d'eau, en Tunisie et partout dans le monde.": "免费的饮水点地图，覆盖突尼斯和世界各地。",
 "La citerne garde l'eau en réserve": "水箱储存备用水",
 "La position automatique n'est pas toujours exacte : déplacez le repère (ou touchez la carte) pour le mettre sur l'endroit précis du point d'eau, puis confirmez.": "自动定位并不总是准确：请移动标记（或点击地图），把它放在饮水点的确切位置，然后确认。",
 "La puissance dépend surtout de la maison (robinets ouverts en même temps, étages), pas de la citerne. La citerne décide combien de temps vous tenez.": "泵的功率主要看房子（同时开几个龙头、几层楼），而不是看水箱。水箱决定能撑多久。",

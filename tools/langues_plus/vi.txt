@@ -49,7 +49,7 @@
 48	Bạn biết một majel, một vòi nước hay một con suối mở cho mọi người? <a href="../#signaler">Hãy thêm vào bản đồ</a>, để người khác cũng có thể uống ở đó.
 49	Ảnh
 50	Tìm nước ở đâu: suối, vòi nước và majel
-51	Bản đồ miễn phí các điểm lấy nước, ở Tunisia và khắp nơi trên thế giới. Hãy tìm điểm gần nhất, và thêm những điểm bạn biết để giúp người khác.
+51	Bản đồ miễn phí các điểm lấy nước, ở Tunisia và khắp nơi trên thế giới.
 52	điểm lấy nước ở Tunisia · và cả thế giới
 53	<b>Nước không được kiểm soát.</b> Suối, giếng và majel không được xét nghiệm: nước có thể không uống được. Hãy đun sôi hoặc lọc nếu nghi ngờ, và đừng cho trẻ sơ sinh uống.
 54	Quanh tôi

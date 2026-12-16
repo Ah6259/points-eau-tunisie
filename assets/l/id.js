@@ -169,7 +169,7 @@ window.TRADUCTIONS.id = {
 "L'eau du réseau remplit la citerne ; un robinet à flotteur la ferme quand elle est pleine. Le surpresseur reprend l'eau de la citerne et l'envoie sous pression dans la maison, même quand le réseau est coupé.": "Air PDAM mengisi tangki; keran pelampung menutup aliran saat tangki penuh. Pompa pendorong mengambil air dari tangki dan mengirimnya bertekanan ke dalam rumah, bahkan saat air PDAM mati.",
 "La Manouba": "La Manouba",
 "La Mecque": "Mekah",
-"La carte gratuite des points d'eau, en Tunisie et partout dans le monde. Trouvez le plus proche, et ajoutez ceux que vous connaissez pour aider les autres.": "Peta gratis titik air, di Tunisia dan di seluruh dunia. Temukan yang terdekat, dan tambahkan yang Anda ketahui untuk membantu orang lain.",
+"La carte gratuite des points d'eau, en Tunisie et partout dans le monde.": "Peta gratis titik air, di Tunisia dan di seluruh dunia.",
 "La citerne garde l'eau en réserve": "Tangki menyimpan cadangan air",
 "La position automatique n'est pas toujours exacte : déplacez le repère (ou touchez la carte) pour le mettre sur l'endroit précis du point d'eau, puis confirmez.": "Posisi otomatis tidak selalu tepat: geser penanda (atau ketuk peta) ke lokasi persis titik air, lalu konfirmasi.",
 "La puissance dépend surtout de la maison (robinets ouverts en même temps, étages), pas de la citerne. La citerne décide combien de temps vous tenez.": "Daya pompa terutama bergantung pada rumah (keran yang terbuka bersamaan, jumlah lantai), bukan pada tangki. Tangki menentukan berapa lama Anda bisa bertahan.",
