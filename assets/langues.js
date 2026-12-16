@@ -1802,7 +1802,7 @@ window.TRADUCTIONS = {
  "Vous connaissez un majel, une fontaine ou une source ouverte à tous ? <a href=\"../#signaler\">Ajoutez-le sur la carte</a>, pour que d'autres puissent y boire.": "¿Conoce un majel, una fuente o un manantial abierto a todos? <a href=\"../#signaler\">Añádalo al mapa</a>, para que otros puedan beber de él.",
  "Photo": "Foto",
  "Où trouver de l'eau : sources, fontaines et majels": "Dónde encontrar agua: manantiales, fuentes y majels",
- "La carte gratuite des points d'eau, en Tunisie et partout dans le monde.": "El mapa gratuito de los puntos de agua, en Túnez y en todo el mundo.",
+ "La carte gratuite des points d'eau, en Tunisie et partout dans le monde.": "El mapa gratuito de puntos de agua, en Túnez y en todo el mundo.",
  "points d'eau en Tunisie · et le monde entier": "puntos de agua en Túnez · y en todo el mundo",
  "<b>Eau non contrôlée.</b> Les sources, puits et majels ne sont pas analysés : l'eau peut ne pas être potable. Faites-la bouillir ou filtrez-la en cas de doute, et ne la donnez pas aux bébés.": "<b>Agua no controlada.</b> Los manantiales, pozos y majels no se analizan: el agua puede no ser potable. Hiérvala o fíltrela en caso de duda, y no se la dé a los bebés.",
  "Autour de moi": "Cerca de mí",
