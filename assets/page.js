@@ -115,8 +115,8 @@ const MENU_SITE = [
           <a href="${rp}coran-et-eau/">${T("Le Coran et la Sunna sur l'eau", "الماء في القرآن والسنة", "Water in the Quran and Sunnah")}</a>
           <a href="${rp}a-propos/">${T("Comment fonctionne le site ?", "كيف يعمل الموقع؟", "How does the site work?")}</a>
           <a href="${rp}#avis">${T("Votre avis", "رأيك", "Your feedback")}</a>
-          <a href="https://prix-eau.clicvia.com/" target="_blank" rel="noopener" data-compteur="lien-site/prix-eaux">${T("Prix de l'eau en bouteille", "أسعار الماء المعدني", "Bottled water prices (Tunisia)")}</a>
-        <a href="https://clicvia.com/" rel="noopener" target="_blank">${T("Tous nos services", "كل خدماتنا", "All our services")}</a>
+          <a href="https://prix-eau.clicvia.com/${html.lang === "ar" ? "ar/" : ""}" target="_blank" rel="noopener" data-compteur="lien-site/prix-eaux">${T("Prix de l'eau en bouteille", "أسعار الماء المعدني", "Bottled water prices (Tunisia)")}</a>
+        <a href="https://clicvia.com/${html.lang === "ar" ? "ar/" : ""}" rel="noopener" target="_blank">${T("Tous nos services", "كل خدماتنا", "All our services")}</a>
         <a href="https://clicvia.com/${PAGES_COMMUNES}confidentialite/" rel="noopener" target="_blank">${T("Confidentialité", "الخصوصية", "Privacy")}</a>
         <a href="https://clicvia.com/${PAGES_COMMUNES}conditions/" rel="noopener" target="_blank">${T("Conditions d'utilisation", "شروط الاستعمال", "Terms of use")}</a>
         </nav>
