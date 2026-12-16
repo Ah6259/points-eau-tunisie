@@ -428,6 +428,7 @@ window.TRADUCTIONS.ur = {
 "À remplir": "بھریں",
 "Échec de l'envoi — vérifiez votre connexion et réessayez plus tard.": "بھیجا نہ جا سکا — اپنا کنکشن چیک کریں اور بعد میں دوبارہ کوشش کریں۔",
 "Échec de l'envoi — vérifiez votre connexion et réessayez.": "بھیجا نہ جا سکا — اپنا کنکشن چیک کریں اور دوبارہ کوشش کریں۔",
+"Écrivez le nom d'une ville, puis touchez Chercher.": "کسی شہر کا نام لکھیں، پھر تلاش کریں کو چھوئیں۔",
 "Écrivez votre adresse e-mail (obligatoire) pour que nous puissions vous répondre.": "اپنا ای میل پتہ لکھیں (لازمی) تاکہ ہم آپ کو جواب دے سکیں۔",
 "Écrivez votre message avant d'envoyer.": "بھیجنے سے پہلے اپنا پیغام لکھیں۔",
 "Étages alimentés": "پانی والی منزلیں",

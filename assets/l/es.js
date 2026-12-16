@@ -428,6 +428,7 @@ window.TRADUCTIONS.es = {
 "À remplir": "Para rellenar",
 "Échec de l'envoi — vérifiez votre connexion et réessayez plus tard.": "Error al enviar: compruebe su conexión y vuelva a intentarlo más tarde.",
 "Échec de l'envoi — vérifiez votre connexion et réessayez.": "Error al enviar: compruebe su conexión y vuelva a intentarlo.",
+"Écrivez le nom d'une ville, puis touchez Chercher.": "Escriba el nombre de una ciudad y luego toque Buscar.",
 "Écrivez votre adresse e-mail (obligatoire) pour que nous puissions vous répondre.": "Escriba su correo electrónico (obligatorio) para que podamos responderle.",
 "Écrivez votre message avant d'envoyer.": "Escriba su mensaje antes de enviar.",
 "Étages alimentés": "Plantas abastecidas",

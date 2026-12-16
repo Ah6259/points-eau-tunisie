@@ -428,6 +428,7 @@ window.TRADUCTIONS.ru = {
 "À remplir": "Заполните",
 "Échec de l'envoi — vérifiez votre connexion et réessayez plus tard.": "Не удалось отправить — проверьте соединение и повторите попытку позже.",
 "Échec de l'envoi — vérifiez votre connexion et réessayez.": "Не удалось отправить — проверьте соединение и повторите попытку.",
+"Écrivez le nom d'une ville, puis touchez Chercher.": "Введите название города, затем нажмите «Искать».",
 "Écrivez votre adresse e-mail (obligatoire) pour que nous puissions vous répondre.": "Укажите ваш адрес e-mail (обязательно), чтобы мы могли ответить.",
 "Écrivez votre message avant d'envoyer.": "Напишите сообщение перед отправкой.",
 "Étages alimentés": "Этажи с водой",

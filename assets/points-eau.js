@@ -193,7 +193,9 @@
   async function chercherVille(q) {
     q = String(q || "").trim().slice(0, 60);
     const info = $("pe-monde-info");
-    if (!q || villeEnCours || !info) return;
+    if (!info || villeEnCours) return;
+    // 16/12/2026 (cliquer_tout : « Chercher » sans effet, champ vide) : on le dit au visiteur et on l'aide à écrire
+    if (!q) { info.textContent = L2("Écrivez le nom d'une ville, puis touchez Chercher.", "اكتب اسم مدينة، ثم المس ابحث.", "Type a town name, then tap Search."); if ($("pe-monde-q")) $("pe-monde-q").focus(); return; }
     villeEnCours = true;
     info.textContent = L2("Recherche de la ville dans le monde…", "جارٍ البحث عن المدينة في العالم…", "Looking for the town in the world…");
     try {

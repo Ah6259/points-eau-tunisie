@@ -428,6 +428,7 @@ window.TRADUCTIONS.pt = {
 "À remplir": "Para preencher",
 "Échec de l'envoi — vérifiez votre connexion et réessayez plus tard.": "Falha no envio — verifique a ligação e tente mais tarde.",
 "Échec de l'envoi — vérifiez votre connexion et réessayez.": "Falha no envio — verifique a ligação e tente de novo.",
+"Écrivez le nom d'une ville, puis touchez Chercher.": "Escreva o nome de uma cidade e toque em Pesquisar.",
 "Écrivez votre adresse e-mail (obligatoire) pour que nous puissions vous répondre.": "Escreva o seu endereço de e-mail (obrigatório) para podermos responder.",
 "Écrivez votre message avant d'envoyer.": "Escreva a sua mensagem antes de enviar.",
 "Étages alimentés": "Andares abastecidos",

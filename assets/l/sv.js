@@ -428,6 +428,7 @@ window.TRADUCTIONS.sv = {
 "À remplir": "Att fylla i",
 "Échec de l'envoi — vérifiez votre connexion et réessayez plus tard.": "Det gick inte att skicka — kontrollera din anslutning och försök igen senare.",
 "Échec de l'envoi — vérifiez votre connexion et réessayez.": "Det gick inte att skicka — kontrollera din anslutning och försök igen.",
+"Écrivez le nom d'une ville, puis touchez Chercher.": "Skriv namnet på en stad och tryck sedan på Sök.",
 "Écrivez votre adresse e-mail (obligatoire) pour que nous puissions vous répondre.": "Skriv din e-postadress (obligatorisk) så att vi kan svara dig.",
 "Écrivez votre message avant d'envoyer.": "Skriv ditt meddelande innan du skickar.",
 "Étages alimentés": "Våningar som försörjs",

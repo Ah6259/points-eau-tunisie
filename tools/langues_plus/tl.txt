@@ -431,3 +431,4 @@
 430	paghahambing ng presyo ng water pump sa Tunisia: tingnan ang presyo sa site.
 431	hardware, tubero at kuryente: tingnan ang presyo sa site.
 432	Pahina ng tangke, para sa bawat piyesa: ang pangalan nito sa French at Arabic (ang salitang sasabihin sa hardware) at 1 o 2 tindahan sa Tunisia na may presyo noong 05/12/2026.
+433	Isulat ang pangalan ng isang bayan, saka pindutin ang Hanapin.

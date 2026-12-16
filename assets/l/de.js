@@ -428,6 +428,7 @@ window.TRADUCTIONS.de = {
 "À remplir": "Auszufüllen",
 "Échec de l'envoi — vérifiez votre connexion et réessayez plus tard.": "Senden fehlgeschlagen — prüfen Sie Ihre Verbindung und versuchen Sie es später erneut.",
 "Échec de l'envoi — vérifiez votre connexion et réessayez.": "Senden fehlgeschlagen — prüfen Sie Ihre Verbindung und versuchen Sie es erneut.",
+"Écrivez le nom d'une ville, puis touchez Chercher.": "Geben Sie einen Ortsnamen ein und tippen Sie dann auf Suchen.",
 "Écrivez votre adresse e-mail (obligatoire) pour que nous puissions vous répondre.": "Bitte geben Sie Ihre E-Mail-Adresse ein (Pflichtfeld), damit wir Ihnen antworten können.",
 "Écrivez votre message avant d'envoyer.": "Schreiben Sie Ihre Nachricht, bevor Sie senden.",
 "Étages alimentés": "Versorgte Etagen",

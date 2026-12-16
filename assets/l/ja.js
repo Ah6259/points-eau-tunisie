@@ -428,6 +428,7 @@ window.TRADUCTIONS.ja = {
 "À remplir": "入力してください",
 "Échec de l'envoi — vérifiez votre connexion et réessayez plus tard.": "送信に失敗しました — 接続を確認し、あとでもう一度お試しください。",
 "Échec de l'envoi — vérifiez votre connexion et réessayez.": "送信に失敗しました — 接続を確認して、もう一度お試しください。",
+"Écrivez le nom d'une ville, puis touchez Chercher.": "町の名前を入力してから「検索」をタップしてください。",
 "Écrivez votre adresse e-mail (obligatoire) pour que nous puissions vous répondre.": "返信のため、メールアドレスを入力してください（必須）。",
 "Écrivez votre message avant d'envoyer.": "送信する前にメッセージを入力してください。",
 "Étages alimentés": "給水する階",

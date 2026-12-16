@@ -431,3 +431,4 @@
 430	prisjämförelse för vattenpumpar i Tunisien: se priserna på webbplatsen.
 431	järnvaror, VVS och el: se priserna på webbplatsen.
 432	Tanksidan, för varje del: namnet på franska och arabiska (ordet att säga i järnhandeln) och 1 eller 2 tunisiska butiker med priset den 05/12/2026.
+433	Skriv namnet på en stad och tryck sedan på Sök.

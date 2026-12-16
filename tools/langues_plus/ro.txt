@@ -431,3 +431,4 @@
 430	comparator de prețuri pentru pompe de apă în Tunisia: vedeți prețurile pe site.
 431	feronerie, instalații și electrice: vedeți prețurile pe site.
 432	Pagina rezervorului, pentru fiecare piesă: numele în franceză și arabă (cuvântul de spus la magazinul de feronerie) și 1-2 magazine tunisiene cu prețul văzut pe 05/12/2026.
+433	Scrieți numele unui oraș, apoi atingeți Caută.

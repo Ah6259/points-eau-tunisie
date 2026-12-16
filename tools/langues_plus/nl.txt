@@ -431,3 +431,4 @@
 430	prijsvergelijker voor waterpompen in Tunesië: zie de prijzen op de site.
 431	ijzerwaren, sanitair en elektra: zie de prijzen op de site.
 432	Tankpagina, voor elk onderdeel: de naam in het Frans en Arabisch (het woord voor de ijzerwinkel) en 1 of 2 Tunesische winkels met de prijs van 05/12/2026.
+433	Typ de naam van een stad en tik dan op Zoeken.

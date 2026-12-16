@@ -428,6 +428,7 @@ window.TRADUCTIONS.tr = {
 "À remplir": "Doldurulacak",
 "Échec de l'envoi — vérifiez votre connexion et réessayez plus tard.": "Gönderilemedi — bağlantınızı kontrol edip daha sonra tekrar deneyin.",
 "Échec de l'envoi — vérifiez votre connexion et réessayez.": "Gönderilemedi — bağlantınızı kontrol edip tekrar deneyin.",
+"Écrivez le nom d'une ville, puis touchez Chercher.": "Bir şehir adı yazın, sonra Ara'ya dokunun.",
 "Écrivez votre adresse e-mail (obligatoire) pour que nous puissions vous répondre.": "Size cevap verebilmemiz için e-posta adresinizi yazın (zorunlu).",
 "Écrivez votre message avant d'envoyer.": "Göndermeden önce mesajınızı yazın.",
 "Étages alimentés": "Su verilen katlar",

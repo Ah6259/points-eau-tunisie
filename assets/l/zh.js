@@ -428,6 +428,7 @@ window.TRADUCTIONS.zh = {
 "À remplir": "请填写",
 "Échec de l'envoi — vérifiez votre connexion et réessayez plus tard.": "发送失败 — 请检查网络连接，稍后再试。",
 "Échec de l'envoi — vérifiez votre connexion et réessayez.": "发送失败 — 请检查网络连接后重试。",
+"Écrivez le nom d'une ville, puis touchez Chercher.": "请输入城市名称，然后点击“搜索”。",
 "Écrivez votre adresse e-mail (obligatoire) pour que nous puissions vous répondre.": "请填写您的电子邮箱（必填），以便我们回复您。",
 "Écrivez votre message avant d'envoyer.": "请先填写留言再发送。",
 "Étages alimentés": "供水楼层",

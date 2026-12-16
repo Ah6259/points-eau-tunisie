@@ -428,6 +428,7 @@ window.TRADUCTIONS.vi = {
 "À remplir": "Điền vào",
 "Échec de l'envoi — vérifiez votre connexion et réessayez plus tard.": "Gửi không thành công — hãy kiểm tra kết nối và thử lại sau.",
 "Échec de l'envoi — vérifiez votre connexion et réessayez.": "Gửi không thành công — hãy kiểm tra kết nối và thử lại.",
+"Écrivez le nom d'une ville, puis touchez Chercher.": "Hãy nhập tên một thành phố, rồi chạm Tìm.",
 "Écrivez votre adresse e-mail (obligatoire) pour que nous puissions vous répondre.": "Hãy nhập địa chỉ email (bắt buộc) để chúng tôi có thể trả lời bạn.",
 "Écrivez votre message avant d'envoyer.": "Hãy viết tin nhắn trước khi gửi.",
 "Étages alimentés": "Số tầng cấp nước",

@@ -428,6 +428,7 @@ window.TRADUCTIONS.tl = {
 "À remplir": "Punan",
 "Échec de l'envoi — vérifiez votre connexion et réessayez plus tard.": "Hindi naipadala — suriin ang inyong koneksyon at subukang muli mamaya.",
 "Échec de l'envoi — vérifiez votre connexion et réessayez.": "Hindi naipadala — suriin ang inyong koneksyon at subukang muli.",
+"Écrivez le nom d'une ville, puis touchez Chercher.": "Isulat ang pangalan ng isang bayan, saka pindutin ang Hanapin.",
 "Écrivez votre adresse e-mail (obligatoire) pour que nous puissions vous répondre.": "Isulat ang iyong email (kailangan) para makasagot kami sa iyo.",
 "Écrivez votre message avant d'envoyer.": "Isulat muna ang inyong mensahe bago ipadala.",
 "Étages alimentés": "Mga palapag na may tubig",

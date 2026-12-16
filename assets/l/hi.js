@@ -428,6 +428,7 @@ window.TRADUCTIONS.hi = {
 "À remplir": "भरें",
 "Échec de l'envoi — vérifiez votre connexion et réessayez plus tard.": "भेजना विफल रहा — अपना कनेक्शन जाँचें और बाद में फिर कोशिश करें।",
 "Échec de l'envoi — vérifiez votre connexion et réessayez.": "भेजना विफल रहा — अपना कनेक्शन जाँचें और फिर कोशिश करें।",
+"Écrivez le nom d'une ville, puis touchez Chercher.": "किसी शहर का नाम लिखें, फिर खोजें दबाएँ।",
 "Écrivez votre adresse e-mail (obligatoire) pour que nous puissions vous répondre.": "अपना ईमेल पता लिखें (अनिवार्य) ताकि हम आपको जवाब दे सकें।",
 "Écrivez votre message avant d'envoyer.": "भेजने से पहले अपना संदेश लिखें।",
 "Étages alimentés": "जिन मंज़िलों में पानी जाता है",

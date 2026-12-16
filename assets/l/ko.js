@@ -428,6 +428,7 @@ window.TRADUCTIONS.ko = {
 "À remplir": "입력하기",
 "Échec de l'envoi — vérifiez votre connexion et réessayez plus tard.": "전송 실패 — 연결을 확인하고 나중에 다시 시도해 주세요.",
 "Échec de l'envoi — vérifiez votre connexion et réessayez.": "전송 실패 — 연결을 확인하고 다시 시도해 주세요.",
+"Écrivez le nom d'une ville, puis touchez Chercher.": "도시 이름을 입력한 다음 검색을 누르세요.",
 "Écrivez votre adresse e-mail (obligatoire) pour que nous puissions vous répondre.": "답변을 드릴 수 있도록 이메일 주소를 입력하세요 (필수).",
 "Écrivez votre message avant d'envoyer.": "보내기 전에 메시지를 입력해 주세요.",
 "Étages alimentés": "물을 공급할 층",

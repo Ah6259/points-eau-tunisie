@@ -431,3 +431,4 @@
 430	comparador de preços de bombas de água na Tunísia: veja os preços no site.
 431	ferragens, canalização e eletricidade: veja os preços no site.
 432	Página da cisterna, para cada peça: o nome em francês e em árabe (a palavra a dizer na loja de ferragens) e 1 ou 2 lojas tunisinas com o preço visto a 05/12/2026.
+433	Escreva o nome de uma cidade e toque em Pesquisar.

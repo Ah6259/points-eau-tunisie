@@ -431,3 +431,4 @@
 430	comparatore di prezzi delle pompe d'acqua in Tunisia: vedi i prezzi sul sito.
 431	ferramenta, idraulica ed elettricità: vedi i prezzi sul sito.
 432	Pagina del serbatoio, per ogni pezzo: il nome in francese e in arabo (la parola da dire in ferramenta) e 1 o 2 negozi tunisini con il prezzo visto il 05/12/2026.
+433	Scrivi il nome di una città, poi tocca Cerca.

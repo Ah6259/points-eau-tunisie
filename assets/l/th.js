@@ -428,6 +428,7 @@ window.TRADUCTIONS.th = {
 "À remplir": "กรอกข้อมูล",
 "Échec de l'envoi — vérifiez votre connexion et réessayez plus tard.": "ส่งไม่สำเร็จ — โปรดตรวจสอบการเชื่อมต่อแล้วลองใหม่ภายหลัง",
 "Échec de l'envoi — vérifiez votre connexion et réessayez.": "ส่งไม่สำเร็จ — โปรดตรวจสอบการเชื่อมต่อแล้วลองใหม่",
+"Écrivez le nom d'une ville, puis touchez Chercher.": "พิมพ์ชื่อเมือง แล้วแตะค้นหา",
 "Écrivez votre adresse e-mail (obligatoire) pour que nous puissions vous répondre.": "กรุณาใส่อีเมลของคุณ (จำเป็น) เพื่อให้เราตอบกลับได้",
 "Écrivez votre message avant d'envoyer.": "โปรดเขียนข้อความก่อนส่ง",
 "Étages alimentés": "ชั้นที่ต้องจ่ายน้ำ",

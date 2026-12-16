@@ -428,6 +428,7 @@ window.TRADUCTIONS.ro = {
 "À remplir": "De completat",
 "Échec de l'envoi — vérifiez votre connexion et réessayez plus tard.": "Trimiterea a eșuat — verificați conexiunea și încercați din nou mai târziu.",
 "Échec de l'envoi — vérifiez votre connexion et réessayez.": "Trimiterea a eșuat — verificați conexiunea și încercați din nou.",
+"Écrivez le nom d'une ville, puis touchez Chercher.": "Scrieți numele unui oraș, apoi atingeți Caută.",
 "Écrivez votre adresse e-mail (obligatoire) pour que nous puissions vous répondre.": "Scrieți adresa de e-mail (obligatorie) ca să vă putem răspunde.",
 "Écrivez votre message avant d'envoyer.": "Scrieți mesajul înainte de a trimite.",
 "Étages alimentés": "Etaje alimentate",

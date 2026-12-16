@@ -428,6 +428,7 @@ window.TRADUCTIONS.nl = {
 "À remplir": "In te vullen",
 "Échec de l'envoi — vérifiez votre connexion et réessayez plus tard.": "Versturen mislukt — controleer uw verbinding en probeer het later opnieuw.",
 "Échec de l'envoi — vérifiez votre connexion et réessayez.": "Versturen mislukt — controleer uw verbinding en probeer het opnieuw.",
+"Écrivez le nom d'une ville, puis touchez Chercher.": "Typ de naam van een stad en tik dan op Zoeken.",
 "Écrivez votre adresse e-mail (obligatoire) pour que nous puissions vous répondre.": "Vul uw e-mailadres in (verplicht) zodat we u kunnen antwoorden.",
 "Écrivez votre message avant d'envoyer.": "Schrijf uw bericht voordat u verstuurt.",
 "Étages alimentés": "Verdiepingen met water",
