@@ -87,8 +87,8 @@
   // affichée sont lus EN DIRECT (zoom ≥ 11), auprès des 5 copies d'OpenStreetMap (règle commune), avec les mêmes règles que le robot.
   // les 2 premiers serveurs sont interrogés EN MÊME TEMPS (le plus rapide gagne), puis les autres un par un ; 25 s au plus chacun
   const OVERPASS = ["https://maps.mail.ru/osm/tools/overpass/api/interpreter", "https://overpass-api.de/api/interpreter",
-    "https://overpass.kumi.systems/api/interpreter", "https://overpass.private.coffee/api/interpreter",
-    "https://overpass.openstreetmap.fr/api/interpreter"];
+    "https://overpass.kumi.systems/api/interpreter", "https://overpass.private.coffee/api/interpreter"];
+  // 16/12/2026 : overpass.openstreetmap.fr retiré (403 sans en-tête CORS : jamais lisible depuis un navigateur ; gardé par le robot points_eau_osm.py)
   const ETIQUETTES = [["natural", "spring", "source"], ["amenity", "drinking_water", "fontaine"], ["man_made", "water_tap", "robinet"],
     ["amenity", "water_point", "robinet"], ["man_made", "cistern", "majel"], ["man_made", "water_well", "puits"]];
   const TUNISIE = { s: 30.2, n: 37.6, o: 7.5, e: 11.7 };
