@@ -235,3 +235,13 @@ Règles communes : `../../regles communes a tous les sites.md`.
   le menu de la page modèle), titre et description de l'accueil raccourcis dans `index.html`, CSS `.langues-pied`. Version 20261210a.
 - Test qui bloque : bloc « LANGUES.LIENS » de `tools/test_site.mjs` (toutes les pages proposées à Google + le plan), vérifié par sabotage.
   Contrôle en ligne : `python "outils visibilite/liens_langues.py" eau --pages 4` (dépôt projets-ahmed) -> « LIENS LANGUES : OK ».
+
+## 17/12/2026 — design system commun clicvia-ds (règle § 91, lot 4, accord d'Ahmed « continue avec les lots 2 à 5 »)
+- Module copié dans `assets/clicvia-ds/` par `python "outils communs/design-system/synchroniser.py" --site points-eau` (projets-ahmed ; jamais modifié
+  ici). `<html class="ds">`, `<link>` du module AVANT style.css (même ?v=), Google Fonts retiré (pages, CSP `font-src 'self'`, gabarit coran-et-eau) :
+  `tools/construire.py` (tête des pages, accueil) et `tools/pages_langues.py` (préchargement de la police de l'écriture : Figtree ; ar/ur Noto Kufi
+  Arabic ; zh, ja, ko, hi, th, ru : police du téléphone, le module n'a pas leurs écritures). `tools/page_video.mjs` relancé pour video/.
+- style.css : polices = `var(--ds-police)` / `var(--ds-police-ar)` (`--police-page` pour les bulles de la carte), arrondis et ombre = jetons,
+  `--p` = `--vert` (couleur du site inchangée), pied signé Clicvia (`.ds-signature`, assets/page.js). Coran et hadiths : Amiri Quran HÉBERGÉE
+  (`assets/fonts/amiri-quran-arabic.woff2`, OFL, 45 Ko, chargée seulement sur coran-et-eau/). Photos de l'accueil 600 -> 400 px (288 -> 114 Ko).
+- Test « clicvia-ds (§ 91) » de tools/test_site.mjs (toutes les pages). VERSION 20261217a.

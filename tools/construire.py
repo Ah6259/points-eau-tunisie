@@ -8,7 +8,7 @@ L'accueil (index.html) est écrit à la main ; sa version ?v= est remplacée ici
 import json, os, re, shutil, sys
 
 ICI = os.path.dirname(os.path.abspath(__file__)); RACINE = os.path.dirname(ICI)
-VERSION = "20261216c"           # à changer à chaque modification des fichiers assets/ (le test vérifie une seule version)
+VERSION = "20261217a"           # à changer à chaque modification des fichiers assets/ (le test vérifie une seule version)
 
 
 BASE = "https://eau.clicvia.com/"
@@ -18,8 +18,8 @@ titre_seo, desc_seo = PL.titre_seo, PL.desc_seo     # LANGUES.LIENS (10/12/2026)
 import langues_plus  # noqa: E402
 import gouvernorats  # noqa: E402  (28/11/2026 : gouvernorat d’un point d’après sa position, copie de Mosquées)
 LANGUES = PL.LANGUES            # une vraie page par langue : ar/, en/, tr/, id/, ur/, de/, es/ (tools/pages_langues.py, 12/10/2026)
-CSP = ("default-src 'self'; script-src 'self' https://gc.zgo.at https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; "
-       "font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://tile.openstreetmap.org https://*.tile.openstreetmap.org https://cdnjs.cloudflare.com https://prix-eaux-tunisie.goatcounter.com; "
+CSP = ("default-src 'self'; script-src 'self' https://gc.zgo.at https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; "
+       "font-src 'self'; img-src 'self' data: https://tile.openstreetmap.org https://*.tile.openstreetmap.org https://cdnjs.cloudflare.com https://prix-eaux-tunisie.goatcounter.com; "
        "connect-src 'self' https://data.waterpointdata.org https://overpass-api.de https://maps.mail.ru https://overpass.kumi.systems https://overpass.private.coffee https://overpass.openstreetmap.fr https://prix-eaux-tunisie.goatcounter.com https://formspree.io https://docs.google.com; object-src 'none'; base-uri 'self'; "
        "form-action 'self' https://formspree.io https://docs.google.com")
 
@@ -51,7 +51,7 @@ def page(chemin_page, meta, corps):
     attr_corps = (" " + meta["corps"]) if meta.get("corps") else ""
     robots = '<meta name="robots" content="noai, noimageai">' if meta.get("index", "oui") == "oui" else '<meta name="robots" content="noindex, noai, noimageai">'
     return f"""<!doctype html>
-<html lang="fr" dir="ltr" translate="no" data-racine="{r}" data-chemin="{dossier}" data-fixe>
+<html lang="fr" dir="ltr" translate="no" data-racine="{r}" data-chemin="{dossier}" data-fixe class="ds">
 <head>
 <meta charset="utf-8">
 <meta http-equiv="content-language" content="fr">
@@ -80,8 +80,9 @@ def page(chemin_page, meta, corps):
 <meta property="og:url" content="{BASE}{chemin_page.rsplit('index.html', 1)[0]}">
 <meta property="og:site_name" content="Points d'eau Tunisie">
 <meta property="og:locale" content="fr_FR">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&family=Noto+Kufi+Arabic:wght@400;600;700;800&display=swap" rel="stylesheet">
+<!-- clicvia-ds (§ 91, 17/12/2026) : design system commun de tous les sites Clicvia, police hébergée dans le site (plus de Google Fonts) -->
+<link rel="preload" href="{r}assets/clicvia-ds/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{r}assets/clicvia-ds/clicvia-ds.css?v={VERSION}">
 <link rel="stylesheet" href="{r}assets/style.css?v={VERSION}">
 {faq}{chr(10).join(f'<script src="{r}assets/{s}?v={VERSION}"></script>' for s in tete)}
 </head>
@@ -214,7 +215,7 @@ def main():
         raise SystemExit("index.html : repères <!--chiffres--> … <!--/chiffres--> absents")
     t2 = re.sub(r"<!--chiffres-->.*?<!--/chiffres-->", lambda m: bloc, t2, count=1, flags=re.S)
     t2 = re.sub(r'<b id="pe-total">\d*</b>', f'<b id="pe-total">{total}</b>', t2, count=1)   # même nombre que la carte, lisible sans JavaScript
-    t2 = re.sub(r'<html lang="fr" dir="ltr" translate="no"[^>]*>', '<html lang="fr" dir="ltr" translate="no" data-racine="" data-chemin="" data-fixe>', t2, count=1)
+    t2 = re.sub(r'<html lang="fr" dir="ltr" translate="no"[^>]*>', '<html lang="fr" dir="ltr" translate="no" data-racine="" data-chemin="" data-fixe class="ds">', t2, count=1)
     t2 = re.sub(r'(?:<link rel="alternate" hreflang="[^"]*" href="[^"]*">\n)+', lambda m: PL.liens_hreflang(BASE, "", LANGUES), t2, count=1)
     # LANGUES.LIENS (10/12/2026) : langue déclarée (content-language) et menu des 20 autres versions lisible sans script, comme les autres pages
     if 'http-equiv="content-language"' not in t2:

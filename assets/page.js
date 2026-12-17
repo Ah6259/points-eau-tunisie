@@ -104,8 +104,10 @@ const MENU_SITE = [
     const p = document.getElementById("pied");
     // pages communes de clicvia.com (17/11/2026) : Confidentialité / Conditions d'utilisation en français, en arabe (ar/), sinon en anglais (en/)
     const PAGES_COMMUNES = html.lang === "fr" ? "" : html.lang === "ar" ? "ar/" : "en/";
+    // clicvia-ds (§ 91, 17/12/2026) : pied signé Clicvia (.ds-signature), identique sur tous les sites
     if (p) p.innerHTML = `
       <div class="wrap">
+        <a class="ds-signature" href="https://clicvia.com/${html.lang === "ar" ? "ar/" : ""}" rel="noopener" target="_blank" data-compteur="lien-site/portail">Clicvia</a>
         <div class="pied-logo"><img src="${racine}assets/logo.svg" alt="" width="24" height="24"> ${T("Points d'eau de Tunisie et du monde", "نقاط الماء في تونس والعالم", "Water points of Tunisia and the world")}</div>
         <nav>
           <a href="${rp || "./"}">${T("Carte des points d'eau", "خريطة نقاط الماء", "Water points map")}</a>

@@ -875,5 +875,28 @@ check("robots.txt (IA refusées, sitemap), sitemap avec les pages, LICENSE", /GP
   check(`§ 73 : liens vers nos autres sites dans la langue de la page (${mal73.length} : ${mal73.slice(0, 3).join(" ; ")})`, !mal73.length);
 }
 
+// clicvia-ds (§ 91, lot 4 du 17/12/2026) : design system commun chargé AVANT style.css (même ?v=), <html class="ds">, police hébergée dans le
+// site (aucun Google Fonts : pages, CSP, gabarits), préchargement de la police de l'écriture de chaque page, --p = couleur du site, pied signé Clicvia
+{ const pagesDs = []; const tour = d => { for (const n of readdirSync(join(root, d))) { const c = d ? d + "/" + n : n;
+      if (["node_modules", "tools", "assets", "donnees", ".git", "video"].includes(n)) continue;
+      if (statSync(join(root, c)).isDirectory()) tour(c); else if (n === "index.html") pagesDs.push(c); } };
+  tour("");
+  const sansDs = pagesDs.filter(p => { const h = lire(p); const v = (h.match(/assets\/style\.css\?v=(\w+)/) || [])[1];
+    return !/<html [^>]*class="ds"/.test(h) || !new RegExp(`<link rel="stylesheet" href="[^"]*assets/clicvia-ds/clicvia-ds\\.css\\?v=${v}">\\n<link rel="stylesheet" href="[^"]*assets/style\\.css\\?v=${v}">`).test(h)
+      || /fonts\.(googleapis|gstatic)\.com/.test(h) || !/font-src 'self'[;"]/.test(h); });
+  check(`clicvia-ds (§ 91) : ${pagesDs.length} pages avec <html class="ds">, module avant style.css (même ?v=), aucun Google Fonts, CSP font-src 'self' (${sansDs.length} : ${sansDs.slice(0, 3).join(" ; ")})`,
+    pagesDs.length > 20 && !sansDs.length);
+  const pre = p => (lire(p).match(/<link rel="preload" href="[^"]*fonts\/([\w-]+)\.woff2" as="font"/) || [])[1] || "aucune";
+  check("clicvia-ds (§ 91) : chaque page précharge la police de son écriture (fr Figtree, ar/ur Noto Kufi Arabic, ja aucune)",
+    pre("index.html") === "figtree-latin" && pre("ar/index.html") === "noto-kufi-arabic" && pre("ur/index.html") === "noto-kufi-arabic" && pre("ja/index.html") === "aucune");
+  check("clicvia-ds (§ 91) : fichiers du module copiés tels quels (clicvia-ds.css + 3 polices) ; aucun Google Fonts dans les gabarits ni le générateur",
+    ["clicvia-ds.css", "fonts/figtree-latin.woff2", "fonts/figtree-latin-ext.woff2", "fonts/noto-kufi-arabic.woff2"].every(f => existsSync(join(root, "assets/clicvia-ds", f)))
+    && !readdirSync(join(root, "tools/gabarits")).some(f => /fonts\.googleapis/.test(lire("tools/gabarits/" + f))) && !/fonts\.googleapis/.test(lire("tools/construire.py")));
+  const stDs = lire("assets/style.css").replace(/\/\*[\s\S]*?\*\//g, "");
+  check("clicvia-ds (§ 91) : style.css prend les polices et arrondis du module (aucun Figtree / Noto Kufi écrit, aucun arrondi ≥ 8 px inventé) et définit --p, --p-fonce, --sur-p",
+    !/Figtree|"Noto Kufi Arabic"/.test(stDs) && !/border-radius:(?:[89]|\d\d+)px/.test(stDs) && /--p:var\(--\w+\);--p-fonce:var\(--[\w-]+\);--sur-p:var\(--[\w-]+\)/.test(stDs));
+  check("clicvia-ds (§ 91) : pied signé Clicvia (.ds-signature) dans le pied de page commun (assets/page.js)", /class="ds-signature" href="https:\/\/clicvia\.com\//.test(lire("assets/page.js")));
+}
+
 console.log(`\n${erreurs ? erreurs + " PROBLÈME(S)" : "TOUT PASSE"} (${total} vérifications)`);
 process.exit(erreurs ? 1 : 0);

@@ -461,6 +461,12 @@ def variante(page_fr, base, chemin, l, langues, trad, meta=None, indexer=True):
         elif e.balise == "meta" and e.get("name") == "robots" and not indexer:
             e.poser("content", "noindex, " + (e.get("content") or "").replace("noindex, ", ""))
     sortie = racine.ecrire()
+    # clicvia-ds (§ 91, 17/12/2026) : chaque page précharge la police de SON écriture : arabe et ourdou = Noto Kufi Arabic ;
+    # écritures que le module ne couvre pas (chinois, japonais, coréen, hindi, thaï, russe) = police du téléphone, rien à précharger
+    if l in ("ar", "ur"):
+        sortie = sortie.replace('fonts/figtree-latin.woff2" as="font"', 'fonts/noto-kufi-arabic.woff2" as="font"', 1)
+    elif l in ("zh", "ja", "ko", "hi", "th", "ru"):
+        sortie = re.sub(r'<link rel="preload" href="[^"]*clicvia-ds/fonts/figtree-latin\.woff2" as="font" type="font/woff2" crossorigin>\n?', "", sortie, count=1)
     # LANGUES.LIENS (10/12/2026) : menu des autres versions dans la langue de la page (aucun si la version n'est pas proposée à Google)
     sortie = MENU.sub(lambda m: menu_langues(base, chemin, l, langues, trad) if indexer else "", sortie, count=1)
     # mêmes liens hreflang que la page française (déjà au bon format) : rien à changer ; version sans contenu propre : pas de lien
