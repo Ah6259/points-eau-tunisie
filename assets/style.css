@@ -725,3 +725,9 @@ html:not([dir="rtl"]) .ci-noms bdi[lang="ar"]{text-align:left}
 
 /* clicvia-ds (§ 91, 17/12/2026) : pied signé Clicvia, identique sur tous les sites */
 footer .ds-signature{display:inline-flex;min-height:44px;margin-bottom:4px}
+/* clicvia-ds (§ 91, 17/12/2026) : place de l'en-tête gardée avant que assets/page.js le remplisse (sans Google Fonts, la page s'affiche plus tôt :
+   le contenu descendait ensuite, CLS 0,37 mesuré par Lighthouse) ; noms des langues du menu du pied en police du téléphone sur les pages non
+   arabes (sinon 120 Ko de police arabe téléchargés pour deux mots) */
+.entete:empty{min-height:108px}
+@media (min-width:760px){.entete:empty{min-height:145px}}
+html:not([lang="ar"]):not([lang="ur"]) .langues-pied [lang="ar"],html:not([lang="ar"]):not([lang="ur"]) .langues-pied [lang="ur"]{font-family:system-ui,sans-serif}
