@@ -83,7 +83,7 @@ def page(chemin_page, meta, corps):
 <!-- clicvia-ds (§ 91, 17/12/2026) : design system commun de tous les sites Clicvia, police hébergée dans le site (plus de Google Fonts) -->
 <link rel="preload" href="{r}assets/clicvia-ds/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{r}assets/clicvia-ds/clicvia-ds.css?v={VERSION}">
-<link rel="stylesheet" href="{r}assets/style.css?v={VERSION}">
+<link rel="stylesheet" href="{r}assets/style.css?v={VERSION}"><script defer src="{r}assets/clicvia-ds/theme.js?v={VERSION}"></script>
 {faq}{chr(10).join(f'<script src="{r}assets/{s}?v={VERSION}"></script>' for s in tete)}
 </head>
 <body{attr_corps}>
